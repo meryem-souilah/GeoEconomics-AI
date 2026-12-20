@@ -1,0 +1,20 @@
+# Raw datasets
+Data_Collection/*.zip
+Data_Collection/*.xlsx
+
+# Processed datasets
+*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env

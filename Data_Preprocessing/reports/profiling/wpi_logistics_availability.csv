@@ -1,0 +1,55 @@
+column,explicit_missing,implicit_missing,total_missing,missing_percentage,availability_percentage
+Maximum Vessel Length (m),0,0,0,0.0,100.0
+Offshore Maximum Vessel Beam (m),0,0,0,0.0,100.0
+Maximum Vessel Draft (m),0,0,0,0.0,100.0
+Entrance Width (m),0,0,0,0.0,100.0
+Cargo Pier Depth (m),0,0,0,0.0,100.0
+Anchorage Depth (m),0,0,0,0.0,100.0
+Offshore Maximum Vessel Length (m),0,0,0,0.0,100.0
+Maximum Vessel Beam (m),0,0,0,0.0,100.0
+Liquified Natural Gas Terminal Depth (m),0,0,0,0.0,100.0
+Oil Terminal Depth (m),0,0,0,0.0,100.0
+Offshore Maximum Vessel Draft (m),0,0,0,0.0,100.0
+Channel Depth (m),0,0,0,0.0,100.0
+Harbor Size,0,127,127,3.336,96.664
+Harbor Type,0,179,179,4.7019,95.2981
+Supplies - Potable Water,0,650,650,17.0738,82.9262
+Entrance Restriction - Other,0,764,764,20.0683,79.9317
+Entrance Restriction - Heavy Swell,0,981,981,25.7683,74.2317
+Medical Facilities,0,988,988,25.9522,74.0478
+Facilities - Wharves,0,1044,1044,27.4232,72.57679999999999
+Entrance Restriction - Tide,0,1070,1070,28.1061,71.8939
+Supplies - Fuel Oil,0,1096,1096,28.7891,71.2109
+Entrance Restriction - Ice,0,1132,1132,29.7347,70.2653
+Supplies - Diesel Oil,0,1531,1531,40.2154,59.7846
+Supplies - Provisions,0,1544,1544,40.5569,59.4431
+Services - Longshoremen,0,1857,1857,48.7786,51.2214
+Facilities - Anchorage,0,2033,2033,53.4016,46.5984
+Cranes - Mobile,0,2141,2141,56.2385,43.7615
+Railway,40,2285,2325,61.0717,38.9283
+Cranes - Fixed,0,2420,2420,63.5671,36.4329
+Supplies - Engine,0,2486,2486,65.3008,34.699200000000005
+Supplies - Deck,0,2491,2491,65.4321,34.567899999999995
+Services - Electricity,0,2796,2796,73.4437,26.556299999999993
+Services - Electrical Repair,0,2904,2904,76.2805,23.719499999999996
+Services - Navigation Equipment,0,3035,3035,79.7216,20.278400000000005
+Facilities - Breakbulk,0,3127,3127,82.1382,17.861800000000002
+Cranes - Floating,0,3145,3145,82.611,17.388999999999996
+Facilities - Liquid Bulk,0,3180,3180,83.5303,16.469700000000003
+Facilities - Solid Bulk,0,3196,3196,83.9506,16.049400000000006
+Facilities - Container,0,3233,3233,84.9225,15.0775
+Facilities - Ro-Ro,0,3258,3258,85.5792,14.4208
+Services -Steam,0,3262,3262,85.6843,14.315700000000007
+Facilities - Med Mooring,0,3392,3392,89.099,10.900999999999996
+Facilities - LNG Terminal,0,3420,3420,89.8345,10.165499999999994
+Facilities - Oil Terminal,0,3438,3438,90.3073,9.692700000000002
+Harbor Use,0,3473,3473,91.2267,8.773300000000006
+Facilities - Other,0,3656,3656,96.0336,3.966399999999993
+Facilities - Beach Mooring,0,3673,3673,96.4802,3.5198000000000036
+Vessel Traffic Service,0,3711,3711,97.4783,2.5216999999999956
+Facilities - Ice Mooring,0,3740,3740,98.2401,1.7599000000000018
+Cranes Container,0,3764,3764,98.8705,1.129499999999993
+Facilities - Dangerous Cargo Anchorage,0,3770,3770,99.0281,0.9719000000000051
+Services - Ice Breaking,0,3773,3773,99.1069,0.893100000000004
+Supplies - Aviation Fuel,0,3774,3774,99.1332,0.8667999999999978
+Services -Diving,0,3779,3779,99.2645,0.7355000000000018

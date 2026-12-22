@@ -1,0 +1,56 @@
+port_site_id,port_name,unlocode,source_country_name,source_country_key,harbor_size,lon,lat,assignment_method,assigned_geo_id,assigned_country_key,assigned_territory,continent,region_un,subregion,coast_km,near_territory,multiple_polygons,on_boundary_only,consistency
+WPI-OID-2009,Colon,ARCOL,Argentina,ARG,Very Small,-58.133333,-32.216667,spatial_contains,URY,URY,Uruguay,South America,Americas,South America,,,False,False,different_territory
+WPI-OID-1264,Brockville,CABCK,Canada,CAN,Very Small,-75.666667,44.583333,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-1296,Rockport,CAGNN,Canada,CAN,Very Small,-75.933333,44.383333,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-2332,Sarnia,CASNI,Canada,CAN,Small,-82.416667,42.983333,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-2362,Sault Ste Marie,CASSM,Canada,CAN,Small,-84.34999999999998,46.516667,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-2614,Point Edward,CAPEW,Canada,CAN,Small,-82.416667,43.0,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-557,Cardinal,CACDN,Canada,CAN,Very Small,-75.38333299999998,44.783333,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-610,Lower Lakes Terminal,CAJOH,Canada,CAN,Small,-75.466667,44.733333,spatial_contains,USA,USA,United States of America,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-3028,Goto Oil Terminal,BQGOT,Caribbean Netherlands,BES,Very Small,-68.383333,12.216667,nearest_polygon_<=10km,NLD,NLD,Netherlands,Europe,Europe,Western Europe,0.9104497336371835,Netherlands,False,False,different_territory
+WPI-OID-3069,Salina,BRSAA,Caribbean Netherlands,BES,Very Small,-68.283333,12.083333,spatial_contains,NLD,NLD,Netherlands,Europe,Europe,Western Europe,,,False,False,different_territory
+WPI-OID-3080,Oranjestad,BQORA,Caribbean Netherlands,BES,Small,-62.983333,17.483333,spatial_contains,NLD,NLD,Netherlands,Europe,Europe,Western Europe,,,False,False,different_territory
+WPI-OID-3727,Kralendijk,BQKRA,Caribbean Netherlands,BES,Very Small,-68.283333,12.15,nearest_polygon_<=10km,NLD,NLD,Netherlands,Europe,Europe,Western Europe,0.0891582030173881,Netherlands,False,False,different_territory
+WPI-OID-696,Dzaoudzi,KMDZA,Comoros,COM,Very Small,45.25,-12.783333,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,1.9361731047837156,France,False,False,different_territory
+WPI-OID-2223,Mariehamn,FIMHQ,Finland,FIN,Small,19.916667,60.1,spatial_contains,ALD,ALA,Aland,Europe,Europe,Northern Europe,,,False,False,different_territory
+WPI-OID-39,Baie Du Marigot,,France,FRA,Very Small,-63.083333,18.066667,spatial_contains,MAF,MAF,Saint Martin,North America,Americas,Caribbean,,,False,False,different_territory
+WPI-OID-1788,Degrad Des Cannes,GFDDC,French Guiana,GUF,Very Small,-52.266667,4.85,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,0.8095434522867564,France,False,False,different_territory
+WPI-OID-1105,Gustavia,BLGUS,Guadeloupe,GLP,Very Small,-62.85,17.9,spatial_contains,BLM,BLM,Saint Barthelemy,North America,Americas,Caribbean,,,False,False,different_territory
+WPI-OID-3207,Basse Terre,GPBBR,Guadeloupe,GLP,Very Small,-61.733333,16.0,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,1.1939479057338538,France,False,False,different_territory
+WPI-OID-3218,Pointe A Pitre,GPPTP,Guadeloupe,GLP,Medium,-61.533333,16.233333,spatial_contains,FRA,FRA,France,Europe,Europe,Western Europe,,,False,False,different_territory
+WPI-OID-917,Port Louis,GPPTL,Guadeloupe,GLP,Very Small,-61.533333,16.416667,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,0.6681061211818161,France,False,False,different_territory
+WPI-OID-1864,Kuala Kapus,IDKKA,Indonesia,IDN,Very Small,114.366667,3.0,spatial_contains,MYS,MYS,Malaysia,Asia,Asia,South-Eastern Asia,,,False,False,different_territory
+WPI-OID-3023,Fort De France,MQFDF,Martinique,MTQ,Medium,-61.066667,14.6,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,0.6443585924593598,France,False,False,different_territory
+WPI-OID-851,Port Nador,MANDR,Morocco,MAR,Very Small,-2.933333,35.283333,spatial_contains,ESP,ESP,Spain,Europe,Europe,Southern Europe,,,False,False,different_territory
+WPI-OID-134,Vila Real De S Antonio,PTVNC,Portugal,PRT,Very Small,-7.4,37.183333,nearest_polygon_<=10km,ESP,ESP,Spain,Europe,Europe,Southern Europe,0.27378527047336443,Spain,False,False,different_territory
+WPI-OID-57,Port Est,,Reunion,REU,Small,55.316667,-20.933333,spatial_contains,FRA,FRA,France,Europe,Europe,Western Europe,,,False,False,different_territory
+WPI-OID-65,Port Ouest,,Reunion,REU,Small,55.283333,-20.933333,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,0.44503656480605464,France,False,False,different_territory
+WPI-OID-741,Saint-Pierre,REZSE,Reunion,REU,Very Small,55.466667,-21.35,nearest_polygon_<=10km,FRA,FRA,France,Europe,Europe,Western Europe,2.713305256793586,France,False,False,different_territory
+WPI-OID-742,Saint-Denis,RERUN,Reunion,REU,Very Small,55.45,-20.866667,spatial_contains,FRA,FRA,France,Europe,Europe,Western Europe,,,False,False,different_territory
+WPI-OID-884,St Louis,SNXLS,Senegal,SEN,Small,-16.516667,16.016667,spatial_contains,MRT,MRT,Mauritania,Africa,Africa,Western Africa,,,False,False,different_territory
+WPI-OID-1805,Barentsburg,SJBAR,Svalbard,SJM,Very Small,14.202222222,78.05944444399998,nearest_polygon_<=10km,NOR,NOR,Norway,Europe,Europe,Northern Europe,2.2529705782458804,Norway,False,False,different_territory
+WPI-OID-1989,Longyearbyen,SJLYR,Svalbard,SJM,Very Small,15.633333333,78.22722222199998,nearest_polygon_<=10km,NOR,NOR,Norway,Europe,Europe,Northern Europe,0.6905660726394715,Norway,False,False,different_territory
+WPI-OID-1990,Ny Alesund,SJNYA,Svalbard,SJM,Very Small,11.933055556,78.928333333,spatial_contains,NOR,NOR,Norway,Europe,Europe,Northern Europe,,,False,False,different_territory
+WPI-OID-1421,Kerch,UAKEH,Ukraine,UKR,Small,36.483333,45.35,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-1422,Feodosiya,UAFEO,Ukraine,UKR,Small,35.433333,45.016667,nearest_polygon_<=10km,RUS,RUS,Russia,Europe,Europe,Eastern Europe,0.5224300553433902,Russia,False,False,different_territory
+WPI-OID-2071,Chornomors Ke,UAILK,Ukraine,UKR,Very Small,32.7,45.516667,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-2072,Balaklava,,Ukraine,UKR,Very Small,33.6,44.5,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-2073,Alushta,,Ukraine,UKR,Very Small,34.416667,44.683333,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-2374,Sudak,,Ukraine,UKR,Very Small,34.983333,44.85,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-2408,Yevpatoriya,UAZKA,Ukraine,UKR,Very Small,33.383333,45.2,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-2468,Yalta,UAYAL,Ukraine,UKR,Very Small,34.166667,44.483333,spatial_contains,RUS,RUS,Russia,Europe,Europe,Eastern Europe,,,False,False,different_territory
+WPI-OID-2750,Sevastopol,UASVP,Ukraine,UKR,Large,33.533333,44.616667,nearest_polygon_<=10km,RUS,RUS,Russia,Europe,Europe,Eastern Europe,0.25233446798541015,Russia,False,False,different_territory
+WPI-OID-1527,Lubec,USLB2,United States,USA,Very Small,-66.983333,44.866667,nearest_polygon_<=10km,CAN,CAN,Canada,North America,Americas,Northern America,0.3672964337675238,Canada,False,False,different_territory
+WPI-OID-1647,Algonac,USALG,United States,USA,Very Small,-82.516667,42.616667,spatial_contains,CAN,CAN,Canada,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-1664,Detroit,USDET,United States,USA,Large,-83.033333,42.333333,spatial_contains,CAN,CAN,Canada,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-2044,Hyder,USWHD,United States,USA,Very Small,-130.0,55.916667,nearest_polygon_<=10km,CAN,CAN,Canada,North America,Americas,Northern America,1.0294276787860774,Canada,False,False,different_territory
+WPI-OID-2266,Blaine,USBWS,United States,USA,Very Small,-122.75,49.0,spatial_contains,CAN,CAN,Canada,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-2655,St Clair,USSCL,United States,USA,Very Small,-82.483333,42.816667,spatial_contains,CAN,CAN,Canada,North America,Americas,Northern America,,,False,False,different_territory
+WPI-OID-1210,Laayoune,MAEUN,Western Sahara,ESH,Very Small,-13.433333,27.083333,nearest_polygon_<=10km,MAR,MAR,Morocco,Africa,Africa,Northern Africa,0.869569753953141,Morocco,False,False,different_territory
+WPI-OID-746,Ad Dakhla,EHVIC,Western Sahara,ESH,Very Small,-15.916667,23.7,nearest_polygon_<=10km,MAR,MAR,Morocco,Africa,Africa,Northern Africa,2.182846494494795,Morocco,False,False,different_territory
+WPI-OID-1416,Flying Fish Cove,CXFFC,Christmas Island,CXR,Medium,105.7,-10.416667,nearest_polygon_<=10km,IOA,,Indian Ocean Territories,Asia,Africa,Seven seas (open ocean),1.63114369418573,Indian Ocean Territories,False,False,spatial_polygon_without_country_key
+WPI-OID-110,Dhekelia,CYDHK,Cyprus,CYP,Very Small,33.716667,34.966667,nearest_polygon_<=10km,ESB,,Dhekelia Sovereign Base Area,Asia,Asia,Western Asia,1.1396962663649832,Dhekelia Sovereign Base Area,False,False,spatial_polygon_without_country_key
+WPI-OID-172,Famagusta,CYFMG,Cyprus,CYP,Small,33.933333,35.116667,spatial_contains,CYN,,Northern Cyprus,Asia,Asia,Western Asia,,,False,False,spatial_polygon_without_country_key
+WPI-OID-180,Kyrenia,CYKYR,Cyprus,CYP,Very Small,33.333333,35.35,nearest_polygon_<=10km,CYN,,Northern Cyprus,Asia,Asia,Western Asia,1.3667814741333038,Northern Cyprus,False,False,spatial_polygon_without_country_key
+WPI-OID-698,Xeros,CYKAR,Cyprus,CYP,Very Small,32.833333,35.133333,spatial_contains,CYN,,Northern Cyprus,Asia,Asia,Western Asia,,,False,False,spatial_polygon_without_country_key
+WPI-OID-3006,Berbera,SOBBO,Somalia,SOM,Small,45.016667,10.45,spatial_contains,SOL,,Somaliland,Africa,Africa,Eastern Africa,,,False,False,spatial_polygon_without_country_key

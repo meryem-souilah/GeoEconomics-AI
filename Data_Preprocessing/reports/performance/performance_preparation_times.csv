@@ -1,0 +1,8 @@
+step,seconds
+lecture + cache polygones,2.346
+lecture + cache points,0.766
+subdivision polygones (≤ 256 sommets),4.646
+réplication points x1 + cache,0.24
+réplication points x10 + cache,0.222
+réplication points x50 + cache,0.253
+initialisation Spark + Sedona,7.541

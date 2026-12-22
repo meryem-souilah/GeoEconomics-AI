@@ -1,0 +1,23 @@
+zone_id,source_country_name,ports
+bab_el_mandeb,Djibouti,2
+bab_el_mandeb,Yemen,2
+bab_el_mandeb,Eritrea,1
+bosphorus,Turkey,16
+english_channel,United Kingdom,41
+english_channel,France,26
+english_channel,Guernsey,3
+english_channel,Jersey,1
+gibraltar,Spain,10
+gibraltar,Morocco,4
+gibraltar,Gibraltar,1
+gibraltar,Portugal,1
+hormuz,United Arab Emirates,13
+hormuz,Iran,5
+hormuz,Oman,2
+malacca,Indonesia,18
+malacca,Malaysia,16
+malacca,Singapore,5
+malacca,Thailand,1
+panama,Panama,5
+suez,Egypt,22
+suez,Israel,1

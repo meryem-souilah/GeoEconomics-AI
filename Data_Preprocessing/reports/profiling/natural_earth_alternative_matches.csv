@@ -1,0 +1,6 @@
+dataset,unmatched_code,matched_field,entity,ADM0_A3,ISO_A3,ISO_A3_EH
+WDI,CHI,WB_A3,Jersey,JEY,JEY,JEY
+WDI,CHI,WB_A3,Guernsey,GGY,GGY,GGY
+GeoDist,ROM,WB_A3,Romania,ROU,ROU,ROU
+GeoDist,TMP,WB_A3,East Timor,TLS,TLS,TLS
+GeoDist,ZAR,WB_A3,Democratic Republic of the Congo,COD,COD,COD

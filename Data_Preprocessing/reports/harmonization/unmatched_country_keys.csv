@@ -1,0 +1,37 @@
+dataset,source_key,records
+BACI exporter,490,164480
+BACI importer,490,87340
+WDI,CHI | unresolved,5
+GeoDist origin,ANT | unresolved,224
+GeoDist origin,PAL | unresolved,224
+GeoDist origin,YUG | unresolved,224
+GeoDist destination,ANT | unresolved,224
+GeoDist destination,PAL | unresolved,224
+GeoDist destination,YUG | unresolved,224
+Natural Earth,ESB | Dhekelia Sovereign Base Area | unresolved_geography,1
+Natural Earth,SOL | Somaliland | unresolved_geography,1
+Natural Earth,USG | US Naval Base Guantanamo Bay | unresolved_geography,1
+Natural Earth,BRI | Brazilian Island | unresolved_geography,1
+Natural Earth,CYN | Northern Cyprus | unresolved_geography,1
+Natural Earth,CNM | Cyprus No Mans Area | unresolved_geography,1
+Natural Earth,KAS | Siachen Glacier | unresolved_geography,1
+Natural Earth,KAB | Baykonur Cosmodrome | unresolved_geography,1
+Natural Earth,WSB | Akrotiri Sovereign Base Area | unresolved_geography,1
+Natural Earth,SPI | Southern Patagonian Ice Field | unresolved_geography,1
+Natural Earth,BRT | Bir Tawil | unresolved_geography,1
+Natural Earth,IOA | Indian Ocean Territories | unresolved_geography,1
+Natural Earth,CSI | Coral Sea Islands | unresolved_geography,1
+Natural Earth,PGA | Spratly Islands | unresolved_geography,1
+Natural Earth,CLP | Clipperton Island | unresolved_geography,1
+Natural Earth,ATC | Ashmore and Cartier Islands | unresolved_geography,1
+Natural Earth,BJN | Bajo Nuevo Bank (Petrel Is.) | unresolved_geography,1
+Natural Earth,SER | Serranilla Bank | unresolved_geography,1
+Natural Earth,SCR | Scarborough Reef | unresolved_geography,1
+WPI records,South Georgia and South Sandwich Islands | <missing> | missing,3
+WPI records,Johnson Atoll | <missing> | missing,1
+WPI records,Wake Island | <missing> | missing,1
+WPI records,Midway Islands | <missing> | missing,1
+WPI sites,South Georgia and South Sandwich Islands | <missing> | missing,3
+WPI sites,Johnson Atoll | <missing> | missing,1
+WPI sites,Wake Island | <missing> | missing,1
+WPI sites,Midway Islands | <missing> | missing,1

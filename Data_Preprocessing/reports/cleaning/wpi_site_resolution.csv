@@ -1,0 +1,3 @@
+wpi_number,port_site_id,records,decision
+400,WPI-SITE-400-ISSEY,WPI-OID-2519;WPI-OID-2914,same site candidate; retain all source records
+46135,,WPI-OID-3451;WPI-OID-3579,identifier collision; retain distinct sites

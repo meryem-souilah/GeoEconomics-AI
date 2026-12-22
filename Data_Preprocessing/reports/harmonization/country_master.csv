@@ -1,0 +1,249 @@
+country_key,country_name,key_standard,has_baci,has_wgi,has_wdi,has_geodist,has_natural_earth,has_wpi,source_count,wgi_available_dimensions,wdi_available_indicators,geo_id
+ABW,Aruba,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,ABW
+AFG,Afghanistan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,AFG
+AGO,Angola,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,AGO
+AIA,Anguilla,ISO3166-1-alpha3,True,True,False,True,True,False,4,5,0,AIA
+ALA,Åland Islands,ISO3166-1-alpha3,False,False,False,False,True,False,1,0,0,ALD
+ALB,Albania,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ALB
+AND,Andorra,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,3,AND
+ARE,United Arab Emirates,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ARE
+ARG,Argentina,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ARG
+ARM,Armenia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,ARM
+ASM,American Samoa,ISO3166-1-alpha3,True,True,True,False,True,True,5,6,0,ASM
+ATA,Antarctica,ISO3166-1-alpha3,False,False,False,False,True,True,2,0,0,ATA
+ATF,French Southern Territories,ISO3166-1-alpha3,True,False,False,False,True,False,2,0,0,ATF
+ATG,Antigua and Barbuda,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ATG
+AUS,Australia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,AUS
+AUT,Austria,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,AUT
+AZE,Azerbaijan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,AZE
+BDI,Burundi,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,BDI
+BEL,Belgium,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BEL
+BEN,Benin,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BEN
+BES,"Bonaire, Sint Eustatius and Saba",ISO3166-1-alpha3,True,False,False,False,False,True,2,0,0,
+BFA,Burkina Faso,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,BFA
+BGD,Bangladesh,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BGD
+BGR,Bulgaria,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BGR
+BHR,Bahrain,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BHR
+BHS,Bahamas,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BHS
+BIH,Bosnia and Herzegovina,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BIH
+BLM,Saint Barthélemy,ISO3166-1-alpha3,True,False,False,False,True,False,2,0,0,BLM
+BLR,Belarus,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,BLR
+BLZ,Belize,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,BLZ
+BMU,Bermuda,ISO3166-1-alpha3,True,True,True,True,True,True,6,5,3,BMU
+BOL,"Bolivia, Plurinational State of",ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,BOL
+BRA,Brazil,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,BRA
+BRB,Barbados,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,BRB
+BRN,Brunei Darussalam,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,BRN
+BTN,Bhutan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,BTN
+BWA,Botswana,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,BWA
+CAF,Central African Republic,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,CAF
+CAN,Canada,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,CAN
+CCK,Cocos (Keeling) Islands,ISO3166-1-alpha3,True,False,False,True,False,False,2,0,0,
+CHE,Switzerland,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,CHE
+CHL,Chile,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,CHL
+CHN,China,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,CHN
+CIV,Côte d'Ivoire,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,CIV
+CMR,Cameroon,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,CMR
+COD,"Congo, The Democratic Republic of the",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,COD
+COG,Congo,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,COG
+COK,Cook Islands,ISO3166-1-alpha3,True,True,False,True,True,True,5,6,0,COK
+COL,Colombia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,COL
+COM,Comoros,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,COM
+CPV,Cabo Verde,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,CPV
+CRI,Costa Rica,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,CRI
+CUB,Cuba,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,CUB
+CUW,Curaçao,ISO3166-1-alpha3,True,False,True,False,True,True,4,0,3,CUW
+CXR,Christmas Island,ISO3166-1-alpha3,True,False,False,True,False,True,3,0,0,
+CYM,Cayman Islands,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,CYM
+CYP,Cyprus,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,CYP
+CZE,Czechia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,CZE
+DEU,Germany,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,DEU
+DJI,Djibouti,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,DJI
+DMA,Dominica,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,DMA
+DNK,Denmark,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,DNK
+DOM,Dominican Republic,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,DOM
+DZA,Algeria,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,DZA
+ECU,Ecuador,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,ECU
+EGY,Egypt,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,EGY
+ERI,Eritrea,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,1,ERI
+ESH,Western Sahara,ISO3166-1-alpha3,False,False,False,True,True,True,3,0,0,SAH
+ESP,Spain,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ESP
+EST,Estonia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,EST
+ETH,Ethiopia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,ETH
+FIN,Finland,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,FIN
+FJI,Fiji,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,FJI
+FLK,Falkland Islands (Malvinas),ISO3166-1-alpha3,True,False,False,True,True,True,4,0,0,FLK
+FRA,France,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,FRA
+FRO,Faroe Islands,ISO3166-1-alpha3,False,False,True,True,True,True,4,0,2,FRO
+FSM,"Micronesia, Federated States of",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,2,FSM
+GAB,Gabon,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GAB
+GBR,United Kingdom,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GBR
+GEO,Georgia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GEO
+GGY,Guernsey,ISO3166-1-alpha3,False,False,False,False,True,True,2,0,0,GGY
+GHA,Ghana,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GHA
+GIB,Gibraltar,ISO3166-1-alpha3,True,False,True,True,True,True,5,0,0,GIB
+GIN,Guinea,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GIN
+GLP,Guadeloupe,ISO3166-1-alpha3,False,False,False,True,False,True,2,0,0,
+GMB,Gambia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GMB
+GNB,Guinea-Bissau,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GNB
+GNQ,Equatorial Guinea,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,GNQ
+GRC,Greece,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GRC
+GRD,Grenada,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GRD
+GRL,Greenland,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,0,GRL
+GTM,Guatemala,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GTM
+GUF,French Guiana,ISO3166-1-alpha3,False,True,False,True,False,True,3,6,0,
+GUM,Guam,ISO3166-1-alpha3,True,True,True,False,True,True,5,6,0,GUM
+GUY,Guyana,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,GUY
+HKG,Hong Kong,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,HKG
+HMD,Heard Island and McDonald Islands,ISO3166-1-alpha3,False,False,False,False,True,False,1,0,0,HMD
+HND,Honduras,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,HND
+HRV,Croatia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,HRV
+HTI,Haiti,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,HTI
+HUN,Hungary,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,HUN
+IDN,Indonesia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,IDN
+IMN,Isle of Man,ISO3166-1-alpha3,False,False,True,False,True,True,3,0,0,IMN
+IND,India,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,IND
+IOT,British Indian Ocean Territory,ISO3166-1-alpha3,True,False,False,False,True,True,3,0,0,IOT
+IRL,Ireland,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,IRL
+IRN,"Iran, Islamic Republic of",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,IRN
+IRQ,Iraq,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,IRQ
+ISL,Iceland,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ISL
+ISR,Israel,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ISR
+ITA,Italy,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ITA
+JAM,Jamaica,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,JAM
+JEY,Jersey,ISO3166-1-alpha3,False,True,False,False,True,True,3,6,0,JEY
+JOR,Jordan,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,JOR
+JPN,Japan,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,JPN
+KAZ,Kazakhstan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,KAZ
+KEN,Kenya,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,KEN
+KGZ,Kyrgyzstan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,KGZ
+KHM,Cambodia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,KHM
+KIR,Kiribati,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,KIR
+KNA,Saint Kitts and Nevis,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,KNA
+KOR,"Korea, Republic of",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,KOR
+KWT,Kuwait,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,KWT
+LAO,Lao People's Democratic Republic,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,LAO
+LBN,Lebanon,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,LBN
+LBR,Liberia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,LBR
+LBY,Libya,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,LBY
+LCA,Saint Lucia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,LCA
+LIE,Liechtenstein,ISO3166-1-alpha3,False,True,True,False,True,False,3,6,1,LIE
+LKA,Sri Lanka,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,LKA
+LSO,Lesotho,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,LSO
+LTU,Lithuania,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,LTU
+LUX,Luxembourg,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,LUX
+LVA,Latvia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,LVA
+MAC,Macao,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,MAC
+MAF,Saint Martin (French part),ISO3166-1-alpha3,False,False,True,False,True,False,2,0,0,MAF
+MAR,Morocco,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,MAR
+MCO,Monaco,ISO3166-1-alpha3,False,True,True,False,True,True,4,6,2,MCO
+MDA,"Moldova, Republic of",ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,MDA
+MDG,Madagascar,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,MDG
+MDV,Maldives,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,MDV
+MEX,Mexico,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,MEX
+MHL,Marshall Islands,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,MHL
+MKD,North Macedonia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,MKD
+MLI,Mali,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,MLI
+MLT,Malta,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,MLT
+MMR,Myanmar,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,MMR
+MNE,Montenegro,ISO3166-1-alpha3,True,True,True,False,True,True,5,6,5,MNE
+MNG,Mongolia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,MNG
+MNP,Northern Mariana Islands,ISO3166-1-alpha3,True,False,True,True,True,True,5,0,0,MNP
+MOZ,Mozambique,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,MOZ
+MRT,Mauritania,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,MRT
+MSR,Montserrat,ISO3166-1-alpha3,True,False,False,True,True,False,3,0,0,MSR
+MTQ,Martinique,ISO3166-1-alpha3,False,True,False,True,False,True,3,5,0,
+MUS,Mauritius,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,MUS
+MWI,Malawi,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,MWI
+MYS,Malaysia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,MYS
+NAM,Namibia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,NAM
+NCL,New Caledonia,ISO3166-1-alpha3,True,True,True,True,True,True,6,4,3,NCL
+NER,Niger,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,NER
+NFK,Norfolk Island,ISO3166-1-alpha3,True,False,False,True,True,True,4,0,0,NFK
+NGA,Nigeria,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,NGA
+NIC,Nicaragua,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,NIC
+NIU,Niue,ISO3166-1-alpha3,True,True,False,True,True,True,5,6,0,NIU
+NLD,Netherlands,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,NLD
+NOR,Norway,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,NOR
+NPL,Nepal,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,3,NPL
+NRU,Nauru,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,NRU
+NZL,New Zealand,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,NZL
+OMN,Oman,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,OMN
+PAK,Pakistan,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,PAK
+PAN,Panama,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,PAN
+PCN,Pitcairn,ISO3166-1-alpha3,True,False,False,True,True,False,3,0,0,PCN
+PER,Peru,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,PER
+PHL,Philippines,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,PHL
+PLW,Palau,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,PLW
+PNG,Papua New Guinea,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,PNG
+POL,Poland,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,POL
+PRI,Puerto Rico,ISO3166-1-alpha3,False,True,True,True,True,True,5,6,2,PRI
+PRK,"Korea, Democratic People's Republic of",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,1,PRK
+PRT,Portugal,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,PRT
+PRY,Paraguay,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,PRY
+PSE,"Palestine, State of",ISO3166-1-alpha3,True,True,True,False,True,False,4,6,4,PSX
+PYF,French Polynesia,ISO3166-1-alpha3,True,True,True,True,True,True,6,4,3,PYF
+QAT,Qatar,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,QAT
+REU,Réunion,ISO3166-1-alpha3,False,True,False,True,False,True,3,5,0,
+ROU,Romania,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ROU
+RUS,Russian Federation,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,RUS
+RWA,Rwanda,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,RWA
+SAU,Saudi Arabia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,SAU
+SDN,Sudan,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,SDN
+SEN,Senegal,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,SEN
+SGP,Singapore,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,SGP
+SGS,South Georgia and the South Sandwich Islands,ISO3166-1-alpha3,False,False,False,False,True,False,1,0,0,SGS
+SHN,"Saint Helena, Ascension and Tristan da Cunha",ISO3166-1-alpha3,True,False,False,True,True,True,4,0,0,SHN
+SJM,Svalbard and Jan Mayen,ISO3166-1-alpha3,False,False,False,False,False,True,1,0,0,
+SLB,Solomon Islands,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,SLB
+SLE,Sierra Leone,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,SLE
+SLV,El Salvador,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,SLV
+SMR,San Marino,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,2,SMR
+SOM,Somalia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,SOM
+SPM,Saint Pierre and Miquelon,ISO3166-1-alpha3,True,False,False,True,True,True,4,0,0,SPM
+SRB,Serbia,ISO3166-1-alpha3,True,True,True,False,True,False,4,6,5,SRB
+SSD,South Sudan,ISO3166-1-alpha3,True,True,True,False,True,False,4,6,2,SDS
+STP,Sao Tome and Principe,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,STP
+SUR,Suriname,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,SUR
+SVK,Slovakia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,SVK
+SVN,Slovenia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,SVN
+SWE,Sweden,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,SWE
+SWZ,Eswatini,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,3,SWZ
+SXM,Sint Maarten (Dutch part),ISO3166-1-alpha3,True,False,True,False,True,True,4,0,3,SXM
+SYC,Seychelles,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,SYC
+SYR,Syrian Arab Republic,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,1,SYR
+TCA,Turks and Caicos Islands,ISO3166-1-alpha3,True,False,True,True,True,True,5,0,3,TCA
+TCD,Chad,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,TCD
+TGO,Togo,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,TGO
+THA,Thailand,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,THA
+TJK,Tajikistan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,TJK
+TKL,Tokelau,ISO3166-1-alpha3,True,False,False,True,False,False,2,0,0,
+TKM,Turkmenistan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,3,TKM
+TLS,Timor-Leste,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,TLS
+TON,Tonga,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,TON
+TTO,Trinidad and Tobago,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,TTO
+TUN,Tunisia,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,TUN
+TUR,Türkiye,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,TUR
+TUV,Tuvalu,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,3,TUV
+TWN,"Taiwan, Province of China",ISO3166-1-alpha3,False,True,False,True,True,True,4,6,0,TWN
+TZA,"Tanzania, United Republic of",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,TZA
+UGA,Uganda,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,UGA
+UKR,Ukraine,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,UKR
+UMI,United States Minor Outlying Islands,ISO3166-1-alpha3,False,False,False,False,True,False,1,0,0,UMI
+URY,Uruguay,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,URY
+USA,United States,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,USA
+UZB,Uzbekistan,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,5,UZB
+VAT,Holy See (Vatican City State),ISO3166-1-alpha3,False,False,False,False,True,False,1,0,0,VAT
+VCT,Saint Vincent and the Grenadines,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,VCT
+VEN,"Venezuela, Bolivarian Republic of",ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,VEN
+VGB,"Virgin Islands, British",ISO3166-1-alpha3,True,False,True,True,True,True,5,0,1,VGB
+VIR,"Virgin Islands, U.S.",ISO3166-1-alpha3,False,True,True,False,True,True,4,5,0,VIR
+VNM,Viet Nam,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,VNM
+VUT,Vanuatu,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,VUT
+WLF,Wallis and Futuna,ISO3166-1-alpha3,True,False,False,True,True,True,4,0,0,WLF
+WSM,Samoa,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,4,WSM
+XKX,Kosovo,project_non_iso,False,True,True,False,True,False,3,6,4,KOS
+YEM,Yemen,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,2,YEM
+ZAF,South Africa,ISO3166-1-alpha3,True,True,True,True,True,True,6,6,5,ZAF
+ZMB,Zambia,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,ZMB
+ZWE,Zimbabwe,ISO3166-1-alpha3,True,True,True,True,True,False,5,6,4,ZWE

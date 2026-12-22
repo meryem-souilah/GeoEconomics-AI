@@ -1,0 +1,197 @@
+zone_id,zone_name,port_site_id,port_name,source_country_key,source_country_name,harbor_size,container_facility,lon,lat
+hormuz,Détroit d'Ormuz,WPI-OID-1015,Port Of Sohar,OMN,Oman,Small,Yes,56.633333,24.516667
+suez,Canal de Suez et golfe de Suez,WPI-OID-1025,Bur Sa'id,EGY,Egypt,Large,,32.3,31.266667
+suez,Canal de Suez et golfe de Suez,WPI-OID-1026,Nuwaybi',EGY,Egypt,Very Small,,34.65,28.966667
+suez,Canal de Suez et golfe de Suez,WPI-OID-1027,At Tur,EGY,Egypt,Very Small,,33.616667,28.233333
+suez,Canal de Suez et golfe de Suez,WPI-OID-1028,Marsa az Zaytiyah,EGY,Egypt,Very Small,,33.6,27.85
+suez,Canal de Suez et golfe de Suez,WPI-OID-1122,North Ain Sukhna Port,EGY,Egypt,Small,,32.366667,29.65
+bab_el_mandeb,Bab el-Mandeb,WPI-OID-1131,Assab,ERI,Eritrea,Small,,42.75,13.0
+suez,Canal de Suez et golfe de Suez,WPI-OID-1134,El-Adabiya,EGY,Egypt,Small,,32.466667,29.866667
+suez,Canal de Suez et golfe de Suez,WPI-OID-1135,Ain Sukhna Terminal,EGY,Egypt,Large,,32.366667,29.583333
+bab_el_mandeb,Bab el-Mandeb,WPI-OID-1144,Aden,YEM,Yemen,Medium,Yes,44.95,12.783333
+hormuz,Détroit d'Ormuz,WPI-OID-1156,Khawr Khasab,OMN,Oman,Small,,56.233333,26.216667
+hormuz,Détroit d'Ormuz,WPI-OID-1157,Bandar Abbas,IRN,Iran,Medium,Yes,56.2,27.15
+malacca,Détroit de Malacca et Singapour,WPI-OID-118,Kuantan New Port,MYS,Malaysia,Small,,103.433333,3.966667
+hormuz,Détroit d'Ormuz,WPI-OID-1180,Hulaylah Oil Terminal,ARE,United Arab Emirates,Very Small,,55.933333,25.983333
+hormuz,Détroit d'Ormuz,WPI-OID-1184,Mina Saqr,ARE,United Arab Emirates,Very Small,,56.05,25.983333
+hormuz,Détroit d'Ormuz,WPI-OID-1186,Sharjah Offshore Terminal,ARE,United Arab Emirates,Small,,55.4,25.583333
+hormuz,Détroit d'Ormuz,WPI-OID-1187,Umm Al Qaywayn,ARE,United Arab Emirates,Small,,55.583333,25.583333
+hormuz,Détroit d'Ormuz,WPI-OID-1188,Al Jazeera Port,ARE,United Arab Emirates,Small,,55.783333,25.716667
+hormuz,Détroit d'Ormuz,WPI-OID-1189,Mina Jabal Ali,ARE,United Arab Emirates,Large,,55.05,25.016667
+hormuz,Détroit d'Ormuz,WPI-OID-1190,Ash Shariqah,ARE,United Arab Emirates,Small,,55.383333333,25.366666667
+hormuz,Détroit d'Ormuz,WPI-OID-1191,Dubayy,ARE,United Arab Emirates,Small,,55.3,25.266666667
+hormuz,Détroit d'Ormuz,WPI-OID-1193,Ajman,ARE,United Arab Emirates,Very Small,,55.433333,25.416667
+hormuz,Détroit d'Ormuz,WPI-OID-1194,Al Hamriyah Lpg Terminal,ARE,United Arab Emirates,Small,,55.483333,25.466667
+bab_el_mandeb,Bab el-Mandeb,WPI-OID-1195,Doraleh,DJI,Djibouti,Small,,43.088611111,11.602777778
+hormuz,Détroit d'Ormuz,WPI-OID-1322,Fateh Oil Terminal,ARE,United Arab Emirates,Very Small,,54.416667,25.583333
+malacca,Détroit de Malacca et Singapour,WPI-OID-1334,Port Dickson,MYS,Malaysia,Medium,,101.783333,2.533333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-134,Vila Real De S Antonio,PRT,Portugal,Very Small,,-7.4,37.183333
+english_channel,Manche et Pas de Calais,WPI-OID-1380,Lezardrieux,FRA,France,Very Small,,-3.098863445,48.790299727
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-140,Tanger,MAR,Morocco,Medium,,-5.816667,35.783333
+bosphorus,Bosphore et Dardanelles,WPI-OID-1414,Haydarpasa,TUR,Turkey,Medium,,29.016667,41.0
+bosphorus,Bosphore et Dardanelles,WPI-OID-1427,Istanbul,TUR,Turkey,Large,,28.966667,41.016667
+english_channel,Manche et Pas de Calais,WPI-OID-1451,Gravesend,GBR,United Kingdom,Small,,0.366667,51.45
+english_channel,Manche et Pas de Calais,WPI-OID-1491,Dieppe,FRA,France,Small,,1.083333,49.933333
+english_channel,Manche et Pas de Calais,WPI-OID-1492,Calais,FRA,France,Small,,1.85,50.966667
+english_channel,Manche et Pas de Calais,WPI-OID-1493,Gravelines,FRA,France,Very Small,,2.116667,51.0
+english_channel,Manche et Pas de Calais,WPI-OID-1494,Dunkerque Port Ouest,FRA,France,Medium,,2.35,51.066667
+english_channel,Manche et Pas de Calais,WPI-OID-1495,Dunkerque Port Est,FRA,France,Medium,,2.383333,51.05
+english_channel,Manche et Pas de Calais,WPI-OID-1496,Dover Harbor,GBR,United Kingdom,Small,,1.333333,51.116667
+english_channel,Manche et Pas de Calais,WPI-OID-1497,Newhaven Harbour,GBR,United Kingdom,Very Small,,0.0500000000001,50.783333
+english_channel,Manche et Pas de Calais,WPI-OID-1498,Littlehampton Harbour,GBR,United Kingdom,Very Small,,-0.533333,50.783333
+english_channel,Manche et Pas de Calais,WPI-OID-1499,Cowes Harbour,GBR,United Kingdom,Small,,-1.3,50.766667
+english_channel,Manche et Pas de Calais,WPI-OID-1500,Brixham Harbour,GBR,United Kingdom,Very Small,,-3.516667,50.4
+english_channel,Manche et Pas de Calais,WPI-OID-1501,Dartmouth Harbour,GBR,United Kingdom,Small,,-3.616667,50.35
+english_channel,Manche et Pas de Calais,WPI-OID-1502,Fowey Harbour,GBR,United Kingdom,Small,,-4.633333,50.333333
+english_channel,Manche et Pas de Calais,WPI-OID-1503,Falmouth Harbour,GBR,United Kingdom,Medium,,-5.066667,50.15
+english_channel,Manche et Pas de Calais,WPI-OID-1504,Hayle,GBR,United Kingdom,Very Small,,-5.416667,50.183333
+english_channel,Manche et Pas de Calais,WPI-OID-1505,Bideford,GBR,United Kingdom,Small,,-4.2,51.033333
+english_channel,Manche et Pas de Calais,WPI-OID-1506,Bristol,GBR,United Kingdom,Medium,,-2.633333,51.466667
+english_channel,Manche et Pas de Calais,WPI-OID-1508,Cardiff,GBR,United Kingdom,Medium,,-3.166667,51.45
+english_channel,Manche et Pas de Calais,WPI-OID-1509,Barry,GBR,United Kingdom,Medium,,-3.266667,51.4
+suez,Canal de Suez et golfe de Suez,WPI-OID-151,Ras Gharib,EGY,Egypt,Very Small,,33.1,28.35
+english_channel,Manche et Pas de Calais,WPI-OID-1705,Boulogne-Sur-Mer,FRA,France,Medium,,1.6,50.733333
+english_channel,Manche et Pas de Calais,WPI-OID-1836,Isle Of Grain,GBR,United Kingdom,Small,,0.7,51.433333
+bosphorus,Bosphore et Dardanelles,WPI-OID-1852,Ambarli,TUR,Turkey,Very Small,,28.7,40.966667
+bosphorus,Bosphore et Dardanelles,WPI-OID-1853,Istinye,TUR,Turkey,Very Small,,29.05,41.116667
+malacca,Détroit de Malacca et Singapour,WPI-OID-1865,Dumai,IDN,Indonesia,Medium,,101.45,1.683333
+suez,Canal de Suez et golfe de Suez,WPI-OID-190,Ras Shukhier,EGY,Egypt,Medium,,33.283333,28.133333
+suez,Canal de Suez et golfe de Suez,WPI-OID-191,Ras Badran Oil Terminal,EGY,Egypt,Very Small,,33.166667,28.95
+english_channel,Manche et Pas de Calais,WPI-OID-1929,Fawley Marine Terminal,GBR,United Kingdom,Small,,-1.333333,50.816667
+suez,Canal de Suez et golfe de Suez,WPI-OID-193,Wadi Feiran,EGY,Egypt,Small,,33.2,28.75
+english_channel,Manche et Pas de Calais,WPI-OID-1930,Le Treport,FRA,France,Very Small,,1.366667,50.066667
+suez,Canal de Suez et golfe de Suez,WPI-OID-194,Sharm El Sheikh,EGY,Egypt,Very Small,,34.283333,27.85
+suez,Canal de Suez et golfe de Suez,WPI-OID-195,Ras Sudr,EGY,Egypt,Very Small,,32.7,29.583333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-199,Ceuta,ESP,Spain,Medium,,-5.316667,35.9
+bosphorus,Bosphore et Dardanelles,WPI-OID-2015,Botas Natural Gas Terminal,TUR,Turkey,Very Small,,27.983333,41.0
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-202,Cadiz,ESP,Spain,Medium,,-6.3,36.533333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-203,Huelva,ESP,Spain,Medium,,-6.95,37.25
+english_channel,Manche et Pas de Calais,WPI-OID-209,Deauville,FRA,France,Very Small,,0.083333,49.366667
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-210,Algeciras,ESP,Spain,Small,,-5.433333,36.133333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-212,Motril,ESP,Spain,Very Small,,-3.516667,36.75
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-213,Almeria,ESP,Spain,Small,,-2.466667,36.833333
+english_channel,Manche et Pas de Calais,WPI-OID-2132,Bridgwater,GBR,United Kingdom,Very Small,,-3.0,51.133333
+english_channel,Manche et Pas de Calais,WPI-OID-2133,Mevagissey,GBR,United Kingdom,Very Small,,-4.783333,50.266667
+english_channel,Manche et Pas de Calais,WPI-OID-2134,Charlestown,GBR,United Kingdom,Very Small,,-4.75,50.333333
+english_channel,Manche et Pas de Calais,WPI-OID-2135,Bridport Harbour,GBR,United Kingdom,Very Small,,-2.766667,50.716667
+english_channel,Manche et Pas de Calais,WPI-OID-2136,Folkestone Harbour,GBR,United Kingdom,Small,,1.2,51.083333
+english_channel,Manche et Pas de Calais,WPI-OID-2137,Alderney Harbour,GGY,Guernsey,Very Small,,-2.2,49.733333
+english_channel,Manche et Pas de Calais,WPI-OID-2174,Chatham Docks,GBR,United Kingdom,Small,,0.55,51.4
+english_channel,Manche et Pas de Calais,WPI-OID-218,Fecamp,FRA,France,Small,,0.366667,49.766667
+bosphorus,Bosphore et Dardanelles,WPI-OID-2188,Defterdar Burnu,TUR,Turkey,Very Small,,29.033333,41.05
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-220,Adra,ESP,Spain,Very Small,,-3.033333,36.733333
+english_channel,Manche et Pas de Calais,WPI-OID-223,Port De Caen,FRA,France,Small,,-0.35,49.183333
+english_channel,Manche et Pas de Calais,WPI-OID-2278,Saint Sampson,GGY,Guernsey,Very Small,,-2.516667,49.483333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-228,Rota,ESP,Spain,Very Small,,-6.333333,36.616667
+english_channel,Manche et Pas de Calais,WPI-OID-229,Ouistreham,FRA,France,Very Small,,-0.25,49.283333
+english_channel,Manche et Pas de Calais,WPI-OID-2303,Plymouth,GBR,United Kingdom,Medium,,-4.15,50.366667
+english_channel,Manche et Pas de Calais,WPI-OID-2322,Ramsgate,GBR,United Kingdom,Small,,1.416667,51.333333
+english_channel,Manche et Pas de Calais,WPI-OID-2327,Portsmouth Harbour,GBR,United Kingdom,Medium,,-1.1,50.8
+english_channel,Manche et Pas de Calais,WPI-OID-2377,Shoreham Harbour,GBR,United Kingdom,Very Small,,-0.25,50.816667
+english_channel,Manche et Pas de Calais,WPI-OID-2402,Torquay Harbour,GBR,United Kingdom,Very Small,,-3.533333,50.466667
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-2411,Sevilla,ESP,Spain,Medium,,-6.0,37.366667
+english_channel,Manche et Pas de Calais,WPI-OID-2451,Tilbury,GBR,United Kingdom,Small,,0.333333,51.466667
+english_channel,Manche et Pas de Calais,WPI-OID-2455,Thamesport,GBR,United Kingdom,Small,,0.7,51.433333
+english_channel,Manche et Pas de Calais,WPI-OID-2489,Saint Peter Port,GGY,Guernsey,Small,,-2.533333,49.45
+english_channel,Manche et Pas de Calais,WPI-OID-2494,Portland Harbour,GBR,United Kingdom,Medium,,-2.433333,50.583333
+english_channel,Manche et Pas de Calais,WPI-OID-2523,Rye Harbour,GBR,United Kingdom,Very Small,,0.766667,50.933333
+english_channel,Manche et Pas de Calais,WPI-OID-2557,Teignmouth Harbour,GBR,United Kingdom,Very Small,,-3.5,50.55
+english_channel,Manche et Pas de Calais,WPI-OID-2565,Padstow,GBR,United Kingdom,Very Small,,-4.933333,50.55
+english_channel,Manche et Pas de Calais,WPI-OID-2580,Whitstable,GBR,United Kingdom,Small,,1.033333,51.366667
+english_channel,Manche et Pas de Calais,WPI-OID-2593,Saint-Valery-Sur-Somme,FRA,France,Very Small,,1.616667,50.183333
+english_channel,Manche et Pas de Calais,WPI-OID-2625,Par,GBR,United Kingdom,Very Small,,-4.7,50.35
+english_channel,Manche et Pas de Calais,WPI-OID-2635,Weymouth Harbour,GBR,United Kingdom,Small,,-2.45,50.616667
+english_channel,Manche et Pas de Calais,WPI-OID-2644,Sheerness,GBR,United Kingdom,Very Small,,0.75,51.45
+english_channel,Manche et Pas de Calais,WPI-OID-2645,Yarmouth Harbour,GBR,United Kingdom,Small,,-1.5,50.7
+english_channel,Manche et Pas de Calais,WPI-OID-2652,Poole Harbour,GBR,United Kingdom,Small,,-1.95,50.683333
+english_channel,Manche et Pas de Calais,WPI-OID-2674,Rade De Cherbourg,FRA,France,Large,,-1.633333,49.65
+english_channel,Manche et Pas de Calais,WPI-OID-2703,Southampton,GBR,United Kingdom,Large,,-1.4,50.9
+english_channel,Manche et Pas de Calais,WPI-OID-2726,Watchet Harbor,GBR,United Kingdom,Very Small,,-3.333333,51.183333
+english_channel,Manche et Pas de Calais,WPI-OID-2752,Port De Roscoff-Bloscon,FRA,France,Very Small,,-3.983333,48.733333
+english_channel,Manche et Pas de Calais,WPI-OID-2757,Port Of Rouen,FRA,France,Large,,1.066667,49.45
+malacca,Détroit de Malacca et Singapour,WPI-OID-2808,Sibolga,IDN,Indonesia,Very Small,,98.766667,1.733333
+malacca,Détroit de Malacca et Singapour,WPI-OID-2827,Pangkalansusu,IDN,Indonesia,Very Small,,98.216667,4.116667
+malacca,Détroit de Malacca et Singapour,WPI-OID-288,Lalang Marine Terminal,IDN,Indonesia,Very Small,,102.216667,1.183333
+english_channel,Manche et Pas de Calais,WPI-OID-2984,Pontrieux,FRA,France,Very Small,,-3.146202479,48.709507583
+malacca,Détroit de Malacca et Singapour,WPI-OID-3040,Kirteh Oil Terminal,MYS,Malaysia,Small,,103.466667,4.566667
+malacca,Détroit de Malacca et Singapour,WPI-OID-3087,Johor,MYS,Malaysia,Large,,103.9,1.433333
+malacca,Détroit de Malacca et Singapour,WPI-OID-3097,Jurong Island,SGP,Singapore,Large,,103.733333,1.283333
+malacca,Détroit de Malacca et Singapour,WPI-OID-3124,Tanjunguban,IDN,Indonesia,Very Small,,104.216667,1.066667
+malacca,Détroit de Malacca et Singapour,WPI-OID-3125,Pulau Sebarok,SGP,Singapore,Small,,103.8,1.2
+malacca,Détroit de Malacca et Singapour,WPI-OID-3126,Pulau Sambu,IDN,Indonesia,Small,,103.9,1.166667
+malacca,Détroit de Malacca et Singapour,WPI-OID-3127,Pulau Bukom,SGP,Singapore,Medium,,103.766667,1.233333
+malacca,Détroit de Malacca et Singapour,WPI-OID-3128,Sekupang,IDN,Indonesia,Very Small,,103.916667,1.133333
+malacca,Détroit de Malacca et Singapour,WPI-OID-3129,Tanjungpinang,IDN,Indonesia,Very Small,,104.45,0.916667
+hormuz,Détroit d'Ormuz,WPI-OID-3194,Bandar-E Shahid Rejaie,IRN,Iran,Small,Yes,56.066667,27.1
+hormuz,Détroit d'Ormuz,WPI-OID-3331,Al Fujayrah,ARE,United Arab Emirates,Small,Yes,56.369166667,25.173055556
+malacca,Détroit de Malacca et Singapour,WPI-OID-3399,Jabung Batanghari Marine Terminal,IDN,Indonesia,Very Small,,104.066667,-0.916667
+malacca,Détroit de Malacca et Singapour,WPI-OID-3406,Tanjung Pelepas,MYS,Malaysia,Medium,,103.55,1.35
+malacca,Détroit de Malacca et Singapour,WPI-OID-3407,Tanjung Balai Karimun,IDN,Indonesia,Very Small,,103.433333,0.983333
+malacca,Détroit de Malacca et Singapour,WPI-OID-341,Muar,MYS,Malaysia,Very Small,,102.566667,2.05
+suez,Canal de Suez et golfe de Suez,WPI-OID-3428,Al Arish,EGY,Egypt,Medium,No,33.831078335,31.152045051
+malacca,Détroit de Malacca et Singapour,WPI-OID-3441,Melaka,MYS,Malaysia,Small,,102.25,2.2
+panama,Canal de Panama,WPI-OID-3492,Puerto Cristobal,PAN,Panama,Medium,Yes,-79.916667,9.35
+panama,Canal de Panama,WPI-OID-3493,Puerto Colon,PAN,Panama,Medium,Yes,-79.88333299999998,9.366667
+bab_el_mandeb,Bab el-Mandeb,WPI-OID-3549,Djibouti,DJI,Djibouti,Small,Yes,43.133333,11.6
+panama,Canal de Panama,WPI-OID-3576,Balboa,PAN,Panama,Medium,Yes,-79.56666699999998,8.95
+bosphorus,Bosphore et Dardanelles,WPI-OID-36,Borusan Fertilizer Jetty,TUR,Turkey,Very Small,,29.1,40.416667
+panama,Canal de Panama,WPI-OID-3604,Vacamonte,PAN,Panama,Very Small,,-79.666667,8.866667
+malacca,Détroit de Malacca et Singapour,WPI-OID-364,Port Langkawi,MYS,Malaysia,Very Small,,99.766667,6.433333
+malacca,Détroit de Malacca et Singapour,WPI-OID-3691,Keppel - (East Singapore),SGP,Singapore,Large,,103.85,1.283333
+panama,Canal de Panama,WPI-OID-3771,Bahia De Las Minas,PAN,Panama,Small,,-79.81666699999998,9.4
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-3780,Malaga,ESP,Spain,Medium,Yes,-4.416667,36.716667
+bosphorus,Bosphore et Dardanelles,WPI-OID-403,Erdek,TUR,Turkey,Very Small,,27.8,40.383333
+suez,Canal de Suez et golfe de Suez,WPI-OID-41,Zafarana Terminal,EGY,Egypt,Very Small,,32.683333,29.166667
+malacca,Détroit de Malacca et Singapour,WPI-OID-414,Pattani,THA,Thailand,Small,,101.3,6.95
+suez,Canal de Suez et golfe de Suez,WPI-OID-44,Zeit Bay Lpg Terminal,EGY,Egypt,Very Small,,33.566667,27.8
+suez,Canal de Suez et golfe de Suez,WPI-OID-498,As Suways,EGY,Egypt,Large,,32.55,29.966667
+malacca,Détroit de Malacca et Singapour,WPI-OID-508,Belawan,IDN,Indonesia,Medium,,98.683333,3.783333
+bosphorus,Bosphore et Dardanelles,WPI-OID-547,Gemlik,TUR,Turkey,Very Small,,29.116667,40.416667
+malacca,Détroit de Malacca et Singapour,WPI-OID-548,Lhokseumawe,IDN,Indonesia,Very Small,,97.116667,5.25
+bosphorus,Bosphore et Dardanelles,WPI-OID-550,Canakkale,TUR,Turkey,Small,,26.4,40.15
+malacca,Détroit de Malacca et Singapour,WPI-OID-569,Lumut,MYS,Malaysia,Very Small,,100.633333,4.233333
+malacca,Détroit de Malacca et Singapour,WPI-OID-572,Kemaman Harbor,MYS,Malaysia,Very Small,,103.466667,4.25
+malacca,Détroit de Malacca et Singapour,WPI-OID-573,Kuala Trengganu,MYS,Malaysia,Very Small,,103.133333,5.35
+english_channel,Manche et Pas de Calais,WPI-OID-580,Morlaix,FRA,France,Small,,-3.833333,48.583333
+bosphorus,Bosphore et Dardanelles,WPI-OID-589,Mudanya,TUR,Turkey,Very Small,,28.883333,40.383333
+bosphorus,Bosphore et Dardanelles,WPI-OID-590,Bandirma,TUR,Turkey,Very Small,,27.966667,40.35
+bosphorus,Bosphore et Dardanelles,WPI-OID-591,Karabiga,TUR,Turkey,Very Small,,27.316667,40.4
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-6,Europa Point,GIB,Gibraltar,Medium,,-5.35,36.133333
+malacca,Détroit de Malacca et Singapour,WPI-OID-602,Blanglancang,IDN,Indonesia,Small,,97.1,5.233333
+malacca,Détroit de Malacca et Singapour,WPI-OID-603,Bengkalis,IDN,Indonesia,Very Small,,102.1,1.466667
+english_channel,Manche et Pas de Calais,WPI-OID-61,Port Du Havre-Antifer,FRA,France,Small,,0.15,49.65
+suez,Canal de Suez et golfe de Suez,WPI-OID-621,El Ismailiya,EGY,Egypt,Small,,32.283333,30.583333
+english_channel,Manche et Pas de Calais,WPI-OID-640,Honfleur,FRA,France,Very Small,,0.216667,49.416667
+english_channel,Manche et Pas de Calais,WPI-OID-641,Granville,FRA,France,Very Small,,-1.6,48.833333
+bosphorus,Bosphore et Dardanelles,WPI-OID-649,Gelibolu,TUR,Turkey,Very Small,,26.666667,40.4
+english_channel,Manche et Pas de Calais,WPI-OID-685,Le Legue,FRA,France,Very Small,,-2.75,48.533333
+english_channel,Manche et Pas de Calais,WPI-OID-706,Port Of Le Havre,FRA,France,Large,,0.116667,49.483333
+suez,Canal de Suez et golfe de Suez,WPI-OID-711,Zeit Bay Terminal,EGY,Egypt,Small,,33.6,27.833333
+suez,Canal de Suez et golfe de Suez,WPI-OID-712,Ras Abu Zanimah,EGY,Egypt,Small,,33.116667,29.033333
+hormuz,Détroit d'Ormuz,WPI-OID-723,Jask,IRN,Iran,Very Small,,57.766667,25.633333
+hormuz,Détroit d'Ormuz,WPI-OID-729,Jazireh-Ye Hormoz,IRN,Iran,Very Small,,56.45,27.1
+hormuz,Détroit d'Ormuz,WPI-OID-730,Jazireh-Ye Sirri,IRN,Iran,Small,,54.55,25.9
+malacca,Détroit de Malacca et Singapour,WPI-OID-731,Kuala Tanjung,IDN,Indonesia,Very Small,,99.483333,3.366667
+malacca,Détroit de Malacca et Singapour,WPI-OID-733,Sungaipakning,IDN,Indonesia,Small,,102.166667,1.35
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-743,Port D Al Hoceima,MAR,Morocco,Very Small,,-3.916667,35.25
+bosphorus,Bosphore et Dardanelles,WPI-OID-748,Eceabat,TUR,Turkey,Very Small,,26.366667,40.183333
+hormuz,Détroit d'Ormuz,WPI-OID-803,Khawr Fakkan,ARE,United Arab Emirates,Medium,Yes,56.368888889,25.362777778
+suez,Canal de Suez et golfe de Suez,WPI-OID-81,Elat,ISR,Israel,Small,,34.95,29.55
+suez,Canal de Suez et golfe de Suez,WPI-OID-82,El Ghardaqa,EGY,Egypt,Very Small,,33.85,27.216667
+bab_el_mandeb,Bab el-Mandeb,WPI-OID-837,Al Mukha,YEM,Yemen,Medium,,43.25,13.316667
+english_channel,Manche et Pas de Calais,WPI-OID-840,Paimpol,FRA,France,Very Small,,-3.05,48.783333
+english_channel,Manche et Pas de Calais,WPI-OID-849,Treguier,FRA,France,Very Small,,-3.233333,48.783333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-851,Port Nador,MAR,Morocco,Very Small,,-2.933333,35.283333
+gibraltar,Détroit de Gibraltar et mer d'Alboran,WPI-OID-861,Tangier-Mediterranean,MAR,Morocco,Large,,-5.516667,35.9
+english_channel,Manche et Pas de Calais,WPI-OID-868,Saint-Malo,FRA,France,Small,,-2.016667,48.65
+bosphorus,Bosphore et Dardanelles,WPI-OID-870,Tekirdag,TUR,Turkey,Very Small,,27.516667,40.983333
+english_channel,Manche et Pas de Calais,WPI-OID-882,Saint Helier Harbour,JEY,Jersey,Small,,-2.116667,49.183333
+malacca,Détroit de Malacca et Singapour,WPI-OID-904,Pulau Pinang,MYS,Malaysia,Medium,,100.35,5.416667
+malacca,Détroit de Malacca et Singapour,WPI-OID-905,Port Klang,MYS,Malaysia,Large,,101.4,3.0
+malacca,Détroit de Malacca et Singapour,WPI-OID-920,Uleelheue,IDN,Indonesia,Very Small,,95.28333300000001,5.566667
+malacca,Détroit de Malacca et Singapour,WPI-OID-929,Serangoon Harbor,SGP,Singapore,Very Small,,103.95,1.4
+malacca,Détroit de Malacca et Singapour,WPI-OID-930,Teluk Anson,MYS,Malaysia,Very Small,,101.016667,4.016667
+malacca,Détroit de Malacca et Singapour,WPI-OID-941,Sabang,IDN,Indonesia,Very Small,,95.316667,5.883333
+malacca,Détroit de Malacca et Singapour,WPI-OID-942,Pelabuhan Sungai Udang,MYS,Malaysia,Very Small,,102.133333,2.25
+malacca,Détroit de Malacca et Singapour,WPI-OID-951,Pelabuhan Bass,MYS,Malaysia,Very Small,,99.833333,6.316667
+suez,Canal de Suez et golfe de Suez,WPI-OID-954,Sokhna Port Gas Tanker Terminal,EGY,Egypt,Very Small,,32.366667,29.683333

@@ -1,0 +1,11 @@
+table,group,rows,path
+dim_entity,dimensions,249,integrated/dimensions/dim_entity.parquet
+dim_product,dimensions,5021,integrated/dimensions/dim_product.parquet
+dim_distance,dimensions,48841,integrated/dimensions/dim_distance.parquet
+dim_distance_source,dimensions,50176,integrated/dimensions/dim_distance_source.parquet
+dim_geography,dimensions,258,integrated/dimensions/dim_geography.parquet
+dim_ports,dimensions,3806,integrated/dimensions/dim_ports.parquet
+dim_port_records,dimensions,3807,integrated/dimensions/dim_port_records.parquet
+fact_trade_2024,facts,10580049,integrated/facts/fact_trade_2024.parquet
+fact_bilateral_2024,facts,29875,integrated/facts/fact_bilateral_2024.parquet
+fact_country_trade_2024,facts,226,integrated/facts/fact_country_trade_2024.parquet

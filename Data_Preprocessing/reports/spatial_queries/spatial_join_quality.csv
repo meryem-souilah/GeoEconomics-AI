@@ -1,0 +1,14 @@
+metric,value,pct_of_ports
+ports_total,3806,100.0
+matched_st_contains,2076,54.54545454545455
+matched_st_intersects,2076,54.54545454545455
+on_boundary_only,0,0.0
+multiple_polygon_matches,0,0.0
+unmatched_st_contains,1730,45.45454545454545
+unmatched_with_polygon_within_0.5deg,1690,44.40357330530741
+coastal_assigned_<=10km,1627,42.748292170257486
+unassigned_after_coastal_rule,103,2.7062532842879663
+consistent_with_source_code,3642,95.69101418812402
+different_territory,49,1.2874408828166053
+spatial_polygon_without_country_key,6,0.1576458223857068
+source_key_missing,6,0.1576458223857068

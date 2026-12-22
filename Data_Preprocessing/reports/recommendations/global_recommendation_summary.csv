@@ -1,0 +1,2 @@
+case,priority_products,critical_products,critical_exposure_usd,critical_exposure_share_pct,top50_stable_all_weight_sets,min_spearman,recommendations,products_A1,products_A2,products_A3,products_A4,products_A5,products_A6,products_A7,top_product,top_product_score,checks_passed,checks_total,runtime_seconds
+MAR,511,52,7818627320.0,26.519409583023645,28,0.8122594286002071,1581,511,363,30,163,294,216,4,090220,89.56867823368005,21,21,10.2

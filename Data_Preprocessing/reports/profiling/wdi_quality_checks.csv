@@ -1,0 +1,5 @@
+quality_check,anomalies
+missing_country_codes,0
+invalid_gdp,0
+invalid_lpi,0
+future_source_years,0

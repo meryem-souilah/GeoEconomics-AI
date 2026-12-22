@@ -1,0 +1,6 @@
+weight_set,weights,spearman_vs_base,top50_overlap,top50_overlap_pct
+base,"{""concentration"": 0.25, ""hhi"": 0.1, ""economic_weight"": 0.2, ""crisis_gap"": 0.25, ""corridor"": 0.1, ""alternative_fragility"": 0.1}",0.9999999999999998,50,100.0
+egales,"{""concentration"": 0.167, ""hhi"": 0.167, ""economic_weight"": 0.167, ""crisis_gap"": 0.167, ""corridor"": 0.167, ""alternative_fragility"": 0.167}",0.9620551002935417,42,84.0
+concentration,"{""concentration"": 0.4, ""hhi"": 0.2, ""economic_weight"": 0.15, ""crisis_gap"": 0.15, ""corridor"": 0.05, ""alternative_fragility"": 0.05}",0.9480419736387704,37,74.0
+crise,"{""concentration"": 0.15, ""hhi"": 0.05, ""economic_weight"": 0.15, ""crisis_gap"": 0.4, ""corridor"": 0.15, ""alternative_fragility"": 0.1}",0.9430633597617127,42,84.0
+sans_poids_economique,"{""concentration"": 0.3, ""hhi"": 0.15, ""economic_weight"": 0.0, ""crisis_gap"": 0.3, ""corridor"": 0.125, ""alternative_fragility"": 0.125}",0.8122594286002071,38,76.0

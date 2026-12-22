@@ -1,0 +1,2 @@
+reference_year,trade_rows,trade_value_usd,bilateral_pairs,country_master_keys,commercial_entities,active_trading_entities,unmapped_baci_entities,hs6_products,geo_entities,port_sites,checks_total,checks_passed,blocking_checks_failed,runtime_seconds
+2024,10580049,22833026180541.0,29875,248,249,226,1,5021,258,3806,61,61,0,202.1

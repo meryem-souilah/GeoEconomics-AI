@@ -1,0 +1,12 @@
+metric,value
+total_geographic_entities,258
+total_attributes,168
+crs,EPSG:4326
+missing_geometries,0
+empty_geometries,0
+invalid_geometries,1
+unique_adm0_identifiers,258
+missing_iso3_codes,22
+duplicate_iso_a3_eh_rows,10
+cross_dataset_unmatched_codes,19
+alternative_match_candidates,5

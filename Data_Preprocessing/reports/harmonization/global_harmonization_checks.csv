@@ -1,0 +1,34 @@
+dataset,check,observed,expected,passed
+baci_country_mapping,readback_row_count,238,238,True
+hs92_products,readback_row_count,5021,5021,True
+BACI,rows_preserved,10580049,10580049,True
+BACI,trade_value_preserved,22833026180.541225,22833026180.541225,True
+BACI,readback_rows,10580049,10580049,True
+WGI,canonical_collisions_isolated,0,documented,True
+governance_2024_harmonized,readback_row_count,1281,1281,True
+WDI,canonical_collisions_isolated,0,documented,True
+WDI,LPI_source_year,[2022],[2022],True
+economic_indicators_harmonized,readback_row_count,1085,1085,True
+GeoDist,canonical_collisions_isolated,0,documented,True
+bilateral_distances_harmonized,readback_row_count,50176,50176,True
+world_boundaries_harmonized,readback_row_count,258,258,True
+world_boundaries_harmonized,geometry_and_crs,True,True,True
+WPI,representative_records_exist,True,True,True
+ports_records_harmonized,readback_row_count,3807,3807,True
+ports_records_harmonized,geometry_and_crs,True,True,True
+ports_sites_harmonized,readback_row_count,3806,3806,True
+ports_sites_harmonized,geometry_and_crs,True,True,True
+Country master,unique_country_key,248,248,True
+country_master,readback_row_count,248,248,True
+BACI,cleaning_baseline_rows,10580049,10580049,True
+WGI,cleaning_baseline_rows,1281,1281,True
+WDI,cleaning_baseline_rows,1085,1085,True
+GeoDist,cleaning_baseline_rows,50176,50176,True
+Natural Earth,cleaning_baseline_rows,258,258,True
+WPI records,cleaning_baseline_rows,3807,3807,True
+WPI sites,cleaning_baseline_rows,3806,3806,True
+WGI,mapped_key_duplicates,0,0,True
+WDI,mapped_key_duplicates,0,0,True
+GeoDist,mapped_key_duplicates,0,0,True
+Natural Earth,mapped_key_duplicates,0,0,True
+Country master,mapped_key_duplicates,0,0,True

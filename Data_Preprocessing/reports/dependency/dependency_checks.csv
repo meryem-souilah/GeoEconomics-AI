@@ -1,0 +1,38 @@
+check,actual,expected,passed
+integration_valid,0.0,0,True
+exploration_valid,26.0,26,True
+reference_year,2024.0,2024,True
+unique_entity,0.0,0,True
+unique_product,0.0,0,True
+country_facts_bounded_rows,226.0,<= 249,True
+country_fact_keys,0.0,0,True
+world_imports,22833026180541.0,22833026180541.0,True
+case_product_groups_bounded_rows,127446.0,<= 400000,True
+unique_partner_product_direction,0.0,0,True
+valid_values,0.0,0,True
+known_product_keys,127446.0,127446,True
+known_partner_keys,127446.0,127446,True
+case_import_reconciliation,95101250166.0,95101250166.0,True
+case_export_reconciliation,59854889957.0,59854889957.0,True
+phase06_case_imports,95101250166.0,95101250166.0,True
+phase06_case_exports,59854889957.0,59854889957.0,True
+hs6_input_grain,0.0,0,True
+hs6_metrics_valid,7980.0,7980,True
+hs6_value_preserved,154956140123.0,154956140123.0,True
+hs6_single_partner_hhi,737.0,737,True
+hs2_input_grain,0.0,0,True
+hs2_metrics_valid,192.0,192,True
+hs2_value_preserved,154956140123.0,154956140123.0,True
+hs2_single_partner_hhi,0.0,0,True
+bilateral_bounded_rows,29875.0,<= 62001,True
+bilateral_keys,0.0,0,True
+bilateral_total,22833026180541.0,22833026180541.0,True
+national_input_grain,0.0,0,True
+national_metrics_valid,452.0,452,True
+national_value_preserved,45666052361082.0,45666052361082.0,True
+national_single_partner_hhi,0.0,0,True
+case_benchmark_import,95101250166.0,95101250166.0,True
+case_benchmark_export,59854889957.0,59854889957.0,True
+priority_exposure_bound,29482659844.0,<= 95101250166.0,True
+selected_product_shares,100.0,100,True
+geometry_country_keys,0.0,0,True

@@ -1,0 +1,47 @@
+== Parsed Logical Plan ==
+'UnresolvedHint BROADCAST, ['g]
++- 'Project ['p.port_site_id, 'p.rep, 'g.geo_id]
+   +- 'Join Inner, 'ST_Contains('g.geometry, 'p.geometry)
+      :- 'SubqueryAlias p
+      :  +- 'UnresolvedRelation [pts_nc], [], false
+      +- 'SubqueryAlias g
+         +- 'UnresolvedRelation [geo_sub_nc], [], false
+
+== Analyzed Logical Plan ==
+port_site_id: string, rep: int, geo_id: string
+Project [port_site_id#25754, rep#25763, geo_id#25672]
++- Join Inner,  **org.apache.spark.sql.sedona_sql.expressions.ST_Contains**
+   :- SubqueryAlias p
+   :  +- SubqueryAlias pts_nc
+   :     +- View (`pts_nc`, [port_site_id#25754, geometry#25760, rep#25763])
+   :        +- Project [port_site_id#25754, geometry#25760, rep#25763]
+   :           +- Generate explode(sequence(1, 50, None, Some(GMT))), false, [rep#25763]
+   :              +- Project [port_site_id#25754,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#25760]
+   :                 +- Relation [source_oid#25685,wpi_number#25686,port_name#25687,alternate_name#25688,port_region#25689,country_name#25690,unlocode_raw#25691,water_body#25692,harbor_size#25693,harbor_type#25694,harbor_use#25695,shelter_afforded#25696,railway#25697,container_facility#25698,roro_facility#25699,solid_bulk_facility#25700,liquid_bulk_facility#25701,oil_terminal_facility#25702,lng_terminal_facility#25703,potable_water#25704,latitude#25705,longitude#25706,unlocode#25707,tidal_range_m_raw#25708,tidal_range_m#25709,... 50 more fields] geoparquet
+   +- ResolvedHint (strategy=broadcast)
+      +- SubqueryAlias g
+         +- SubqueryAlias geo_sub_nc
+            +- View (`geo_sub_nc`, [geo_id#25672, geometry#25683])
+               +- Project [geo_id#25672, geometry#25683]
+                  +- Generate st_subdivideexplode( **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**  , 256), false, [geometry#25683]
+                     +- Relation [country_name#25666,sovereign_name#25667,entity_type#25668,continent#25669,region_un#25670,subregion#25671,geo_id#25672,iso_a3#25673,iso_a3_eh#25674,sov_a3#25675,wb_a3#25676,ne_id#25677L,geometry#25678,identifier_candidate_ambiguous#25679,country_key#25680,country_key_status#25681] geoparquet
+
+== Optimized Logical Plan ==
+Project [port_site_id#25754, rep#25763, geo_id#25672]
++- Join Inner,  **org.apache.spark.sql.sedona_sql.expressions.ST_Contains**  , rightHint=(strategy=broadcast)
+   :- Generate explode(org.apache.spark.sql.catalyst.expressions.UnsafeArrayData@d90f6b83), false, [rep#25763]
+   :  +- Project [port_site_id#25754,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#25760]
+   :     +- Relation [source_oid#25685,wpi_number#25686,port_name#25687,alternate_name#25688,port_region#25689,country_name#25690,unlocode_raw#25691,water_body#25692,harbor_size#25693,harbor_type#25694,harbor_use#25695,shelter_afforded#25696,railway#25697,container_facility#25698,roro_facility#25699,solid_bulk_facility#25700,liquid_bulk_facility#25701,oil_terminal_facility#25702,lng_terminal_facility#25703,potable_water#25704,latitude#25705,longitude#25706,unlocode#25707,tidal_range_m_raw#25708,tidal_range_m#25709,... 50 more fields] geoparquet
+   +- Generate st_subdivideexplode( **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**  , 256), [1], false, [geometry#25683]
+      +- Project [geo_id#25672, geometry#25678]
+         +- Relation [country_name#25666,sovereign_name#25667,entity_type#25668,continent#25669,region_un#25670,subregion#25671,geo_id#25672,iso_a3#25673,iso_a3_eh#25674,sov_a3#25675,wb_a3#25676,ne_id#25677L,geometry#25678,identifier_candidate_ambiguous#25679,country_key#25680,country_key_status#25681] geoparquet
+
+== Physical Plan ==
+*(2) Project [port_site_id#25754, rep#25763, geo_id#25672]
++- BroadcastIndexJoin geometry#25760: geometry, RightSide, RightSide, Inner, CONTAINS, false ST_CONTAINS(geometry#25683, geometry#25760)
+   :- *(1) Generate explode(org.apache.spark.sql.catalyst.expressions.UnsafeArrayData@d90f6b83), [port_site_id#25754, geometry#25760], false, [rep#25763]
+   :  +- Project [port_site_id#25754,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#25760]
+   :     +- FileScan geoparquet [port_site_id#25754,geometry#25757] Batched: false, DataFilters: [], Format: GeoParquet, Location: InMemoryFileIndex(1 paths)[file:/opt/workspace/Data_Preprocessing/integrated/dimensions/dim_ports..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<port_site_id:string,geometry:binary>
+   +- SpatialIndex geometry#25683: geometry, RTREE, false, false, false
+      +- Generate st_subdivideexplode( **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**  , 256), [geo_id#25672], false, [geometry#25683]
+         +- FileScan geoparquet [geo_id#25672,geometry#25678] Batched: false, DataFilters: [], Format: GeoParquet, Location: InMemoryFileIndex(1 paths)[file:/opt/workspace/Data_Preprocessing/integrated/dimensions/dim_geogr..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<geo_id:string,geometry:binary>

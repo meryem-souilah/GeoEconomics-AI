@@ -1,0 +1,6 @@
+port_site_id,port_name,source_country_key,source_country_name,harbor_size,container_facility,lon,lat,distance_km
+WPI-OID-199,Ceuta,ESP,Spain,Medium,,-5.316667,35.9,18.055472963522945
+WPI-OID-210,Algeciras,ESP,Spain,Small,,-5.433333,36.133333,26.958265965705433
+WPI-OID-6,Europa Point,GIB,Gibraltar,Medium,,-5.35,36.133333,29.933936504954122
+WPI-OID-202,Cadiz,ESP,Spain,Medium,,-6.3,36.533333,99.49699249249502
+WPI-OID-228,Rota,ESP,Spain,Very Small,,-6.333333,36.616667,108.21440299565637

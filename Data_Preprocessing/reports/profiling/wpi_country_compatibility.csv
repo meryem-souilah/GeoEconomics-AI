@@ -1,0 +1,6 @@
+metric,value
+total_country_labels,195.0
+matched_country_labels,172.0
+unmatched_country_labels,23.0
+country_coverage_percentage,88.2051
+port_coverage_percentage,95.0355

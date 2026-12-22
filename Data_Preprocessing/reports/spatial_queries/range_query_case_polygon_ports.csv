@@ -1,0 +1,10 @@
+port_site_id,port_name,source_country_key,harbor_size,lon,lat
+WPI-OID-615,El Jorf Lasfar,MAR,Small,-8.616667,33.116667
+WPI-OID-2114,El Jadida,MAR,Very Small,-8.5,33.25
+WPI-OID-323,Casablanca,MAR,Large,-7.616667,33.6
+WPI-OID-1267,Mohammedia,MAR,Very Small,-7.4,33.716667
+WPI-OID-337,Kenitra,MAR,Small,-6.6,34.3
+WPI-OID-743,Port D Al Hoceima,MAR,Very Small,-3.916667,35.25
+WPI-OID-140,Tanger,MAR,Medium,-5.816667,35.783333
+WPI-OID-338,Agadir,MAR,Large,-9.633333,30.433333
+WPI-OID-862,Safi,MAR,Small,-9.25,32.3

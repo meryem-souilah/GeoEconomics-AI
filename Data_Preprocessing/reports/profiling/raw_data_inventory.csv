@@ -1,0 +1,11 @@
+dataset,archive,number_of_files,compressed_MB,uncompressed_MB
+baci,BACI_HS92_V202601.zip,33,2305.73,8366.47
+wgi,wgidataset_with_sourcedata-2026.xlsx,1,10.45,10.45
+wdi,API_BX.KLT.DINV.CD.WD_DS2_en_csv_v2_11570.zip,3,0.1,0.3
+wdi,API_FP.CPI.TOTL.ZG_DS2_en_csv_v2_9321.zip,3,0.11,0.31
+wdi,API_LP.LPI.OVRL.XQ_DS2_en_csv_v2_11445.zip,3,0.02,0.15
+wdi,API_NY.GDP.MKTP.CD_DS2_EN_csv_v2_145.zip,3,0.14,0.35
+wdi,API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_10984.zip,3,0.13,0.35
+geodist,dist_cepii.zip,1,2.0,7.77
+countries,ne_10m_admin_0_countries.zip,7,4.7,9.28
+ports,nga-world-port-index-2026-10-28.zip,4,1.55,4.61

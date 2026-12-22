@@ -1,0 +1,16 @@
+table,source,rows,columns
+pri,dependency/priority_import_products.csv,511,21
+supexp,dependency/priority_supplier_exposure.csv,54,5
+dep07,dependency/global_dependency_summary.csv,2,23
+cov,alternatives/product_alternative_coverage.csv,511,23
+short,alternatives/alternative_supplier_shortlist.csv,2549,53
+alt08,alternatives/global_alternatives_summary.csv,1,21
+supsp,spatial_queries/aggregation_alternative_supplier_spatial_context.csv,69,14
+partsp,spatial_queries/aggregation_case_partner_spatial_context.csv,203,20
+sq09,spatial_queries/global_spatial_queries_summary.csv,1,30
+cprod,crisis/crisis_product_results.csv,2555,20
+csumm,crisis/crisis_scenario_summary.csv,5,18
+csub,crisis/crisis_substitute_suppliers.csv,309,8
+clost,crisis/crisis_lost_flows.csv,4873,12
+cass,crisis/crisis_assumptions.csv,8,3
+csens,crisis/crisis_sensitivity.csv,37,8

@@ -1,0 +1,2 @@
+case,priority_products,priority_imports_usd,alpha,scenarios,S1_spain_coverage_pct,S2_china_coverage_pct,S3_usa_coverage_pct,S4_red_sea_coverage_pct,S5_systemic_dominant_coverage_pct,S1_spain_gap_usd,S2_china_gap_usd,S3_usa_gap_usd,S4_red_sea_gap_usd,S5_systemic_dominant_gap_usd,s5_products_not_covered,s5_products_partial,checks_passed,checks_total,runtime_seconds
+MAR,511,47641250373.0,0.1,5,98.95,88.48,99.71,85.49,91.3,96313220.10000007,671113565.0000001,19445101.900000133,712390142.1999999,2564235634.7000003,0,30,11,11,46.1

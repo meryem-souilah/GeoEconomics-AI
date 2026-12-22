@@ -1,0 +1,8 @@
+metric,matched,total,coverage_pct
+priority_products_with_eligible_alternative,511,511,100.0
+priority_products_with_ranked_alternative,511,511,100.0
+eligible_candidates_with_complete_score,23583,25829,91.30434782608695
+eligible_candidates_with_cepii,25119,25829,97.2511518061094
+eligible_candidates_with_wgi_pv,25407,25829,98.36617755236362
+eligible_candidates_with_lpi,23884,25829,92.46970459560958
+ranked_candidates_stable_top_k,1828,23583,7.751346308781749

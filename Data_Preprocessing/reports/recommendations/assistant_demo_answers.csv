@@ -1,0 +1,70 @@
+question,intent,answer,sources,ungrounded_numbers
+Quels sont les 10 produits les plus risqués ?,classement,"### 10 produits les plus risqués (score de base)
+1. 090220 — Tea, green: (not fermented), in immediate packings of a content exceed · China 98.9 % · couverture S5 11.4 % · score 89.6
+2. 600192 — Fabrics: pile fabrics (excluding ""long pile"" and loop pile), of man-ma · China 97.8 % · couverture S5 27.5 % · score 88.2
+3. 871110 — Motorcycles (including mopeds) and cycles: fitted with an auxiliary mo · China 98.5 % · couverture S5 16.2 % · score 87.9
+4. 280200 — Sulphur: sublimed or precipitated, colloidal sulphur · Saudi Arabia 99.8 % · couverture S5 23.1 % · score 87.2
+5. 260500 — Cobalt ores and concentrates · Congo, The Democratic Republic of the 100.0 % · couverture S5 4.6 % · score 75.5
+6. 600110 — Fabrics: ""long pile"" fabrics, knitted or crocheted · China 82.3 % · couverture S5 30.2 % · score 74.4
+7. 170111 — Sugars: cane sugar, raw, in solid form, not containing added flavourin · Brazil 100.0 % · couverture S5 48.7 % · score 73.7
+8. 551211 — Fabrics, woven: of synthetic staple fibres, containing 85% or more by  · China 97.1 % · couverture S5 52.4 % · score 71.2
+9. 091030 — Spices: turmeric (curcuma) · India 98.3 % · couverture S5 65.2 % · score 70.4
+10. 090930 — Spices: cumin seeds · India 78.6 % · couverture S5 42.1 % · score 69.3",recommendations/product_risk_scores.csv,
+Quelle est la situation du produit 880330 ?,produit,"### 880330 — Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803
+**Risque : élevé** (rang 144/511, score 42.9/100). Importations 2024 : 2 398.8 M$. Fournisseur dominant : United States (69.8 %, 1 674.8 M$), HHI 5 415.
+Crise S5 (perte du fournisseur dominant, α = 10 %) : couverture 100.0 %, écart 0.0 M$. Part via le corridor mer Rouge–Suez : 0.2 %.
+
+- **A1 — Diversifier vers les alternatives classées** · déclencheur : 5 alternative(s) à score complet · 1. Spain (score 85.3, exportations vers marchés tiers 1 910.7 M$, distance CEPII 763 km, 54 port(s), stable); 2. Italy (score 80.9, exportations vers marchés tiers 2 191.4 M$, distance CEPII 1 904 km, 122 port(s), stable); 3. Germany (score 80.7, exportations vers marchés tiers 8 620.1 M$, distance CEPII 2 237 km, 36 port(s), stable) *(source : alternatives/alternative_supplier_shortlist.csv)*
+- **A2 — Réduire la concentration** · déclencheur : CR1 69.8 % ≥ 50 % et HHI 5 415 ≥ 2 500 · fournisseur dominant United States, exposition 1 674.8 M$ *(source : dependency/priority_import_products.csv)*",recommendations/product_risk_scores.csv;recommendations/product_recommendations.csv,
+Et pour le sucre ?,produit,"(5 produit(s) contiennent « sugar » ; le plus risqué est présenté.)
+### 170111 — Sugars: cane sugar, raw, in solid form, not containing added flavouring or colouring matter
+**Risque : critique** (rang 7/511, score 73.7/100). Importations 2024 : 1 172.9 M$. Fournisseur dominant : Brazil (100.0 %, 1 172.8 M$), HHI 9 999.
+Crise S5 (perte du fournisseur dominant, α = 10 %) : couverture 48.7 %, écart 601.9 M$. Part via le corridor mer Rouge–Suez : 0.0 %.
+
+- **A1 — Diversifier vers les alternatives classées** · déclencheur : 5 alternative(s) à score complet · 1. Australia (score 66.0, exportations vers marchés tiers 1 639.7 M$, distance CEPII 18 008 km, 66 port(s), stable); 2. Thailand (score 62.9, exportations vers marchés tiers 1 164.5 M$, distance CEPII 10 702 km, 17 port(s), stable); 3. Portugal (score 44.2, exportations vers marchés tiers 63.9 M$, distance CEPII 562 km, 17 port(s)) *(source : alternatives/alternative_supplier_shortlist.csv)*
+- **A2 — Réduire la concentration** · déclencheur : CR1 100.0 % ≥ 50 % et HHI 9 999 ≥ 2 500 · fournisseur dominant Brazil, exposition 1 172.8 M$ *(source : dependency/priority_import_products.csv)*
+- **A3 — Sécuriser : stock de sécurité ou contrats pluriannuels** · déclencheur : écart S5 51.3 % de la perte > 1 % · perte 1 172.8 M$, substitué 570.9 M$, écart 601.9 M$, couverture 48.7 % (α = 10 %) *(source : crisis/crisis_product_results.csv)*",recommendations/product_risk_scores.csv;recommendations/product_recommendations.csv,
+Que se passe-t-il en cas de crise en mer Rouge ?,scenario,"### S4_red_sea — Perturbation mer Rouge–Suez (d=0.5)
+468 produits touchés ; perte 4.91 Md$, substitution 4.20 Md$, écart 0.71 Md$ (couverture 85.5 %, α = 10 %). HHI pondéré 4 530 → 2 921.
+
+Principaux substituts : Spain 1 278.5 M$, Netherlands 939.2 M$, Portugal 544.0 M$.
+
+Plus grands écarts : 250310 321.9 M$, 090220 106.0 M$, 871110 65.0 M$.
+
+*Simulation sous hypothèses H1–H8 (phase 11), pas une prévision.*",crisis/crisis_scenario_summary.csv;crisis/crisis_substitute_suppliers.csv;crisis/crisis_product_results.csv,
+Scénario de rupture avec la Chine,scenario,"### S2_china — Rupture totale des livraisons chinoises
+422 produits touchés ; perte 5.83 Md$, substitution 5.15 Md$, écart 0.67 Md$ (couverture 88.5 %, α = 10 %). HHI pondéré 5 039 → 2 713.
+
+Principaux substituts : Spain 1 423.5 M$, Netherlands 1 295.9 M$, Italy 591.0 M$.
+
+Plus grands écarts : 090220 197.1 M$, 871110 135.5 M$, 600192 91.1 M$.
+
+*Simulation sous hypothèses H1–H8 (phase 11), pas une prévision.*",crisis/crisis_scenario_summary.csv;crisis/crisis_substitute_suppliers.csv;crisis/crisis_product_results.csv,
+Quel est le rôle de l'Espagne ?,pays,"### Spain (ESP)
+
+**Fournisseur dominant** de 93 produit(s) prioritaire(s), exposition 7 445.0 M$ ; 4 en risque critique. Si ce fournisseur fait défaut (S5, α = 10 %) : couverture 98.7 %, écart 93.9 M$. Produits les plus risqués : 960621, 271600, 271111.
+
+Scénario dédié S1_spain — principaux substituts : Germany 1 793.3 M$; Italy 1 627.0 M$; Netherlands 1 276.3 M$.
+
+**Candidat alternatif** dans la liste restreinte pour 311 produit(s), dont 177 au 1er rang ; score équilibré moyen 82.9. Distance CEPII 763 km ; 54 port(s) WPI rattaché(s), dont 54 à moins de 2 000 km de Tanger Med.
+
+**Partenaire commercial** : importations marocaines 15 928.0 M$ (16.7 %), exportations 11 479.5 M$ (19.2 %).",recommendations/supplier_recommendations.csv;spatial_queries/aggregation_alternative_supplier_spatial_context.csv;spatial_queries/aggregation_case_partner_spatial_context.csv,
+Les Pays-Bas sont-ils un bon fournisseur alternatif ?,pays,"### Netherlands (NLD)
+
+**Fournisseur dominant** de 9 produit(s) prioritaire(s), exposition 157.3 M$ ; 0 en risque critique. Si ce fournisseur fait défaut (S5, α = 10 %) : couverture 100.0 %, écart 0.0 M$. Produits les plus risqués : 550390, 850163, 160520.
+
+**Candidat alternatif** dans la liste restreinte pour 367 produit(s), dont 56 au 1er rang ; score équilibré moyen 80.9. Distance CEPII 2 244 km ; 22 port(s) WPI rattaché(s), dont 11 à moins de 2 000 km de Tanger Med. Plateforme de réexportation possible : vérifier l'origine réelle.
+
+**Partenaire commercial** : importations marocaines 1 045.2 M$ (1.1 %), exportations 1 206.4 M$ (2.0 %).",recommendations/supplier_recommendations.csv;spatial_queries/aggregation_alternative_supplier_spatial_context.csv;spatial_queries/aggregation_case_partner_spatial_context.csv,
+Et la Suisse ?,pays,"### Switzerland (CHE)
+
+**Fournisseur dominant** de 3 produit(s) prioritaire(s), exposition 32.5 M$ ; 0 en risque critique. Si ce fournisseur fait défaut (S5, α = 10 %) : couverture 100.0 %, écart 0.0 M$. Produits les plus risqués : 910121, 847981, 160239.
+
+**Candidat alternatif** dans la liste restreinte pour 179 produit(s), dont 32 au 1er rang ; score équilibré moyen 84.2. Distance CEPII 1 872 km ; 0 port(s) WPI rattaché(s), dont 0 à moins de 2 000 km de Tanger Med. Aucun port : logistique terrestre ou aérienne.
+
+**Partenaire commercial** : importations marocaines 430.3 M$ (0.5 %), exportations 407.5 M$ (0.7 %).",recommendations/supplier_recommendations.csv;spatial_queries/aggregation_alternative_supplier_spatial_context.csv;spatial_queries/aggregation_case_partner_spatial_context.csv,
+Comment est calculé le score ?,methode,"### Méthode
+Score de risque = 100 × somme pondérée de six indicateurs dans [0, 1] : concentration 0.25, hhi 0.10, economic_weight 0.20, crisis_gap 0.25, corridor 0.10, alternative_fragility 0.10. Classes relatives : critique 10 %, élevé 20 %, modéré 30 %, faible 40 %. Règles A1–A7 (section 4). Hypothèses de crise : H1 : Flux de référence BACI 2024, 511 produits prioritaires (2024); H2 : Fraction perdue des livraisons d'un fournisseur touché (d=1.0 ; mer Rouge d=0.5); H3 : Capacité de substitution = alpha × exportations vers marchés tiers (alpha=0.1); H4 : Réallocation dans l'ordre du classement équilibré phase 08 (score complet uniquement); H5 : Fournisseur touché exclu comme substitut (—); H6 : Capacités indépendantes par produit, pas de concurrence des autres importateurs (—); H7 : Distance CEPII pondérée ; contexte portuaire phase 09 (—); H8 : Fournisseurs du corridor mer Rouge–Suez (Eastern Asia;South-Eastern Asia;Southern Asia;Australia and New Zealand;Melanesia;Micronesia;Polynesia;Eastern Africa + SAU,ARE,QAT,KWT,BHR,OMN,IRQ,IRN,YEM,JOR,DJI,ERI,SDN + BACI_490).",recommendations/risk_weight_sensitivity.csv;crisis/crisis_assumptions.csv,
+Quel sera le prix du phosphate en 2030 ?,hors_perimetre,"Je ne dispose pas de cette information dans les résultats du projet. Je peux répondre sur : un produit prioritaire (code HS6 ou mot-clé), un pays fournisseur ou candidat, un scénario de crise (Espagne, Chine, États-Unis, mer Rouge–Suez, systémique), le classement des risques, ou la méthode.",,
+Donne-moi les fournisseurs du produit 999999,produit_inconnu,"Le code 999999 ne fait pas partie des 511 produits prioritaires analysés. Je ne dispose pas de cette information dans les résultats du projet. Je peux répondre sur : un produit prioritaire (code HS6 ou mot-clé), un pays fournisseur ou candidat, un scénario de crise (Espagne, Chine, États-Unis, mer Rouge–Suez, systémique), le classement des risques, ou la méthode.",,
+Quelle est la capitale de l'Australie ?,hors_perimetre,"Je ne dispose pas de cette information dans les résultats du projet. Je peux répondre sur : un produit prioritaire (code HS6 ou mot-clé), un pays fournisseur ou candidat, un scénario de crise (Espagne, Chine, États-Unis, mer Rouge–Suez, systémique), le classement des risques, ou la méthode.",,

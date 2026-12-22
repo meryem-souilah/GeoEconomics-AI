@@ -1,0 +1,63 @@
+== Parsed Logical Plan ==
+'UnresolvedHint BROADCAST, ['g]
++- 'Project ['p.port_site_id, 'p.rep, 'g.geo_id]
+   +- 'Join Inner, 'ST_Contains('g.geometry, 'p.geometry)
+      :- 'SubqueryAlias p
+      :  +- 'UnresolvedRelation [pts_x10], [], false
+      +- 'SubqueryAlias g
+         +- 'UnresolvedRelation [geo_sub], [], false
+
+== Analyzed Logical Plan ==
+port_site_id: string, rep: int, geo_id: string
+Project [port_site_id#213, rep#585, geo_id#46]
++- Join Inner,  **org.apache.spark.sql.sedona_sql.expressions.ST_Contains**
+   :- SubqueryAlias p
+   :  +- SubqueryAlias pts_x10
+   :     +- View (`pts_x10`, [port_site_id#213, geometry#219, rep#585])
+   :        +- Project [port_site_id#213, geometry#219, rep#585]
+   :           +- Generate explode(sequence(1, 10, None, Some(GMT))), false, [rep#585]
+   :              +- Project [port_site_id#213,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#219]
+   :                 +- Relation [source_oid#144,wpi_number#145,port_name#146,alternate_name#147,port_region#148,country_name#149,unlocode_raw#150,water_body#151,harbor_size#152,harbor_type#153,harbor_use#154,shelter_afforded#155,railway#156,container_facility#157,roro_facility#158,solid_bulk_facility#159,liquid_bulk_facility#160,oil_terminal_facility#161,lng_terminal_facility#162,potable_water#163,latitude#164,longitude#165,unlocode#166,tidal_range_m_raw#167,tidal_range_m#168,... 50 more fields] geoparquet
+   +- ResolvedHint (strategy=broadcast)
+      +- SubqueryAlias g
+         +- SubqueryAlias geo_sub
+            +- View (`geo_sub`, [geo_id#46, geometry#306])
+               +- Project [geo_id#46, geometry#306]
+                  +- Generate st_subdivideexplode(geometry#56, 256), false, [geometry#306]
+                     +- Project [geo_id#46,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#56]
+                        +- Relation [country_name#40,sovereign_name#41,entity_type#42,continent#43,region_un#44,subregion#45,geo_id#46,iso_a3#47,iso_a3_eh#48,sov_a3#49,wb_a3#50,ne_id#51L,geometry#52,identifier_candidate_ambiguous#53,country_key#54,country_key_status#55] geoparquet
+
+== Optimized Logical Plan ==
+Project [port_site_id#213, rep#585, geo_id#46]
++- Join Inner,  **org.apache.spark.sql.sedona_sql.expressions.ST_Contains**  , rightHint=(strategy=broadcast)
+   :- InMemoryRelation [port_site_id#213, geometry#219, rep#585], StorageLevel(memory, 1 replicas)
+   :     +- *(1) Generate explode(org.apache.spark.sql.catalyst.expressions.UnsafeArrayData@4cf1a007), [port_site_id#213, geometry#219], false, [rep#585]
+   :        +- InMemoryTableScan [port_site_id#213, geometry#219]
+   :              +- InMemoryRelation [port_site_id#213, geometry#219], StorageLevel(memory, 1 replicas)
+   :                    +- Project [port_site_id#213,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#219]
+   :                       +- FileScan geoparquet [port_site_id#213,geometry#216] Batched: false, DataFilters: [], Format: GeoParquet, Location: InMemoryFileIndex(1 paths)[file:/opt/workspace/Data_Preprocessing/integrated/dimensions/dim_ports..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<port_site_id:string,geometry:binary>
+   +- InMemoryRelation [geo_id#46, geometry#306], StorageLevel(memory, 1 replicas)
+         +- Generate st_subdivideexplode(geometry#56, 256), [geo_id#46], false, [geometry#306]
+            +- InMemoryTableScan [geo_id#46, geometry#56]
+                  +- InMemoryRelation [geo_id#46, geometry#56], StorageLevel(memory, 1 replicas)
+                        +- Project [geo_id#46,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#56]
+                           +- FileScan geoparquet [geo_id#46,geometry#52] Batched: false, DataFilters: [], Format: GeoParquet, Location: InMemoryFileIndex(1 paths)[file:/opt/workspace/Data_Preprocessing/integrated/dimensions/dim_geogr..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<geo_id:string,geometry:binary>
+
+== Physical Plan ==
+*(1) Project [port_site_id#213, rep#585, geo_id#46]
++- BroadcastIndexJoin geometry#219: geometry, RightSide, RightSide, Inner, CONTAINS, false ST_CONTAINS(geometry#306, geometry#219)
+   :- InMemoryTableScan [port_site_id#213, geometry#219, rep#585]
+   :     +- InMemoryRelation [port_site_id#213, geometry#219, rep#585], StorageLevel(memory, 1 replicas)
+   :           +- *(1) Generate explode(org.apache.spark.sql.catalyst.expressions.UnsafeArrayData@4cf1a007), [port_site_id#213, geometry#219], false, [rep#585]
+   :              +- InMemoryTableScan [port_site_id#213, geometry#219]
+   :                    +- InMemoryRelation [port_site_id#213, geometry#219], StorageLevel(memory, 1 replicas)
+   :                          +- Project [port_site_id#213,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#219]
+   :                             +- FileScan geoparquet [port_site_id#213,geometry#216] Batched: false, DataFilters: [], Format: GeoParquet, Location: InMemoryFileIndex(1 paths)[file:/opt/workspace/Data_Preprocessing/integrated/dimensions/dim_ports..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<port_site_id:string,geometry:binary>
+   +- SpatialIndex geometry#306: geometry, RTREE, false, false, false
+      +- InMemoryTableScan [geo_id#46, geometry#306]
+            +- InMemoryRelation [geo_id#46, geometry#306], StorageLevel(memory, 1 replicas)
+                  +- Generate st_subdivideexplode(geometry#56, 256), [geo_id#46], false, [geometry#306]
+                     +- InMemoryTableScan [geo_id#46, geometry#56]
+                           +- InMemoryRelation [geo_id#46, geometry#56], StorageLevel(memory, 1 replicas)
+                                 +- Project [geo_id#46,  **org.apache.spark.sql.sedona_sql.expressions.ST_SetSRID**   AS geometry#56]
+                                    +- FileScan geoparquet [geo_id#46,geometry#52] Batched: false, DataFilters: [], Format: GeoParquet, Location: InMemoryFileIndex(1 paths)[file:/opt/workspace/Data_Preprocessing/integrated/dimensions/dim_geogr..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<geo_id:string,geometry:binary>

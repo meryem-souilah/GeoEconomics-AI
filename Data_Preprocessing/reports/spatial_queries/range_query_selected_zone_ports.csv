@@ -1,0 +1,17 @@
+port_name,source_country_name,source_country_key,harbor_size,harbor_type,unlocode,lon,lat
+Adra,Spain,ESP,Very Small,Coastal (Breakwater),ESADR,-3.033333,36.733333
+Algeciras,Spain,ESP,Small,Coastal (Breakwater),ESALG,-5.433333,36.133333
+Almeria,Spain,ESP,Small,Coastal (Breakwater),ESLEI,-2.466667,36.833333
+Cadiz,Spain,ESP,Medium,Coastal (Breakwater),ESCAD,-6.3,36.533333
+Ceuta,Spain,ESP,Medium,Coastal (Breakwater),ESCEU,-5.316667,35.9
+Huelva,Spain,ESP,Medium,River (Natural),ESHUV,-6.95,37.25
+Malaga,Spain,ESP,Medium,Coastal (Breakwater),ESAGP,-4.416667,36.716667
+Motril,Spain,ESP,Very Small,Coastal (Breakwater),ESMOT,-3.516667,36.75
+Rota,Spain,ESP,Very Small,Coastal (Breakwater),ESROT,-6.333333,36.616667
+Sevilla,Spain,ESP,Medium,Canal or Lake,ESSVQ,-6.0,37.366667
+Europa Point,Gibraltar,GIB,Medium,Coastal (Breakwater),,-5.35,36.133333
+Port D Al Hoceima,Morocco,MAR,Very Small,Coastal (Breakwater),MAAHU,-3.916667,35.25
+Port Nador,Morocco,MAR,Very Small,Coastal (Breakwater),MANDR,-2.933333,35.283333
+Tanger,Morocco,MAR,Medium,Coastal (Breakwater),MATNG,-5.816667,35.783333
+Tangier-Mediterranean,Morocco,MAR,Large,Coastal (Breakwater),MAPTM,-5.516667,35.9
+Vila Real De S Antonio,Portugal,PRT,Very Small,River (Natural),PTVNC,-7.4,37.183333

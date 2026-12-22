@@ -1,0 +1,4 @@
+radius_km,st_dwithin_spheroid,exact_spheroid,exact_sphere,territories,large_or_medium
+500,30,30,30,4,10
+1000,69,69,69,5,23
+2000,410,410,411,18,95

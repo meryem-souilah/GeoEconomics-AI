@@ -1,0 +1,4 @@
+dataset,geometry_type,n
+dim_geography,ST_MultiPolygon,151
+dim_geography,ST_Polygon,107
+dim_ports,ST_Point,3806

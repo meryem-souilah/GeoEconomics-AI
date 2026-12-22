@@ -1,0 +1,6 @@
+indicator,total_observations,available_values,missing_values,missing_percentage
+fdi,266,249,17,6.391
+gdp,266,248,18,6.7669
+gdp_growth,266,248,18,6.7669
+inflation,266,224,42,15.7895
+lpi,266,186,80,30.0752

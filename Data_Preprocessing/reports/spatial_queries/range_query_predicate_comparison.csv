@@ -1,0 +1,4 @@
+zone,predicate,ports
+Détroit de Gibraltar et mer d'Alboran,"ST_Contains(window, port)",16
+Détroit de Gibraltar et mer d'Alboran,"ST_Within(port, window)",16
+Détroit de Gibraltar et mer d'Alboran,"ST_Intersects(window, port)",16

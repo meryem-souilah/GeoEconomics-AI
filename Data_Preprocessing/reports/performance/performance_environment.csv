@@ -1,0 +1,11 @@
+item,value
+Apache Spark,4.0.1
+Apache Sedona (Python),1.9.1
+Spark master,local[1]
+Cœurs d'exécution,2
+spark.driver.memory,1536m
+spark.sql.shuffle.partitions,8
+spark.sql.autoBroadcastJoinThreshold (défaut),10485760b
+Processeurs visibles par le conteneur,12
+Spark UI / API REST,http://9684060d3ae0:4041
+Initialisation Spark + Sedona (s),7.54

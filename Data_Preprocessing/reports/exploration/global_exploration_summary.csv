@@ -1,0 +1,2 @@
+reference_year,case_entity,case_name,trade_rows,trade_value_usd,bilateral_pairs,active_trading_entities,observed_hs6,hs2_chapters,case_imports_usd,case_exports_usd,case_balance_usd,case_partner_count,case_suppliers,case_buyers,checks_passed,checks_total,runtime_seconds
+2024,MAR,Morocco,10580049,22833026180541.0,29875,226,4637,96,95101250166.0,59854889957.0,-35246360209.0,203,196,184,26,26,45.6

@@ -1,0 +1,9 @@
+experiment,scale,config,median_s
+E1,1,broadcast_index_on_polygons,0.9181727980001142
+E2,1,contains_subdivided,0.607414828999481
+E3,1,partitioned_quadtree_index,0.3582893700004206
+E3,10,broadcast_index_on_polygons,0.643740245999652
+E3,50,broadcast_index_on_polygons,0.9143390240001281
+E4a,50,broadcast_points_1_partitions,0.772687343000598
+E4b,50,partitioned_kdbtree_numpartition_16,3.5389950124999814
+E5,50,result_cached,0.07811597499994605

@@ -1,0 +1,14 @@
+attribute,source_zero,source_negative,missing_after,usable_after,outliers_flagged
+tidal_range_m,1248,0,0,3807,0
+channel_depth_m,638,0,639,3168,1
+anchorage_depth_m,502,0,502,3305,0
+cargo_pier_depth_m,643,0,643,3164,0
+oil_terminal_depth_m,2122,0,2129,1678,7
+lng_terminal_depth_m,3785,0,3785,22,0
+entrance_width_m,3668,0,3668,139,0
+max_vessel_length_m,2944,0,2944,863,0
+max_vessel_beam_m,3146,0,3146,661,0
+max_vessel_draft_m,2862,0,2862,945,0
+offshore_max_vessel_draft_m,3654,0,3655,152,1
+offshore_max_vessel_beam_m,3790,0,3790,17,0
+offshore_max_vessel_length_m,3671,0,3671,136,0

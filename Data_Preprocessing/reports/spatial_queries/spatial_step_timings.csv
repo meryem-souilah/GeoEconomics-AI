@@ -1,0 +1,15 @@
+step,seconds
+load_geometries,5.054
+map_world_ports,0.824
+range_query_single_window,0.6
+range_join_all_zones,0.445
+range_join_territories_zones,0.247
+distance_join_max_radius,0.371
+knn_exact_reference,0.253
+knn_native_reference,0.308
+spatial_join_contains,70.344
+spatial_join_intersects,0.638
+coastal_nearest_polygon,2.141
+spatial_aggregation_territories,0.799
+supplier_spatial_context,0.451
+kepler_map,2.1

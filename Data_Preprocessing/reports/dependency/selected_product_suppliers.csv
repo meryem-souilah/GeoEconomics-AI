@@ -1,0 +1,57 @@
+direction,hs6,partner_entity_key,value_usd,group_total_usd,share_pct,rank,hs2,product_description,partner_name
+import,880330,USA,1674824518.0,2398781704.0,69.81979707479043,1,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,United States
+import,880330,FRA,552778995.0,2398781704.0,23.04415587621974,2,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,France
+import,880330,GBR,65027663.0,2398781704.0,2.7108620551659834,3,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,United Kingdom
+import,880330,ESP,25782077.0,2398781704.0,1.0747988012835035,4,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Spain
+import,880330,ITA,9592002.0,2398781704.0,0.3998697332068696,5,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Italy
+import,880330,CHE,8576890.0,2398781704.0,0.35755191836330596,6,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Switzerland
+import,880330,TUN,8520623.0,2398781704.0,0.35520626932378835,7,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Tunisia
+import,880330,DEU,8311385.0,2398781704.0,0.3464835914889903,8,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Germany
+import,880330,BEL,7640702.0,2398781704.0,0.31852427368688985,9,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Belgium
+import,880330,POL,7037799.0,2398781704.0,0.2933905568924583,10,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Poland
+import,880330,LUX,4970912.0,2398781704.0,0.20722652635339595,11,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Luxembourg
+import,880330,CAN,4687983.0,2398781704.0,0.1954318307573685,12,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Canada
+import,880330,PRT,4092606.0,2398781704.0,0.17061185655933284,13,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Portugal
+import,880330,IRL,3162633.0,2398781704.0,0.13184330173630507,14,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Ireland
+import,880330,MEX,2818820.0,2398781704.0,0.11751048439712462,15,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Mexico
+import,880330,CZE,2367085.0,2398781704.0,0.09867863324340247,16,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Czechia
+import,880330,ROU,1829223.0,2398781704.0,0.07625633449470398,17,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Romania
+import,880330,SAU,1033303.0000000001,2398781704.0,0.04307615812964364,18,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Saudi Arabia
+import,880330,JPN,800712.0,2398781704.0,0.033379944438662434,19,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Japan
+import,880330,NLD,757448.0,2398781704.0,0.031576362231583874,20,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Netherlands
+import,880330,VNM,646964.0,2398781704.0,0.026970524200729856,21,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Viet Nam
+import,880330,MYS,596724.0,2398781704.0,0.024876127702864955,22,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Malaysia
+import,880330,ZAF,547254.0,2398781704.0,0.022813830832853477,23,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,South Africa
+import,880330,BRA,517042.00000000006,2398781704.0,0.021554358161804624,24,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Brazil
+import,880330,PHL,341146.0,2398781704.0,0.014221635900888128,25,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Philippines
+import,880330,IND,322571.0,2398781704.0,0.013447284488709774,26,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,India
+import,880330,CHN,308686.0,2398781704.0,0.012868448991638632,27,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,China
+import,880330,DNK,199782.0,2398781704.0,0.008328477729626705,28,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Denmark
+import,880330,SVK,184655.0,2398781704.0,0.007697865949706276,29,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Slovakia
+import,880330,TUR,123014.0,2398781704.0,0.0051281865204688085,30,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Türkiye
+import,880330,EST,95037.0,2398781704.0,0.0039618861458516445,31,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Estonia
+import,880330,AUT,61885.0,2398781704.0,0.0025798512593624484,32,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Austria
+import,880330,LTU,54799.0,2398781704.0,0.0022844513074541943,33,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Lithuania
+import,880330,THA,37279.0,2398781704.0,0.0015540805542178673,34,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Thailand
+import,880330,SEN,18963.0,2398781704.0,0.0007905262895902094,35,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Senegal
+import,880330,BACI_490,13174.0,2398781704.0,0.0005491954510922016,36,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,"Other Asia, nes (BACI 490)"
+import,880330,MLT,12024.0,2398781704.0,0.0005012544484539723,37,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Malta
+import,880330,NZL,11289.0,2398781704.0,0.00047061389459388675,38,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,New Zealand
+import,880330,GEO,10744.0,2398781704.0,0.00044789402812620417,39,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Georgia
+import,880330,GNQ,10740.0,2398781704.0,0.0004477272768126799,40,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Equatorial Guinea
+import,880330,UKR,8653.0,2398781704.0,0.00036072477898138914,41,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Ukraine
+import,880330,ISR,7886.0,2398781704.0,0.0003287502146131093,42,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Israel
+import,880330,SGP,7363.0,2398781704.0,0.00030694748036981024,43,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Singapore
+import,880330,BGD,4868.0,2398781704.0,0.00020293634855904336,44,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Bangladesh
+import,880330,NGA,4671.0,2398781704.0,0.0001947238463679728,45,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Nigeria
+import,880330,ARE,4601.0,2398781704.0,0.00019180569838129797,46,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,United Arab Emirates
+import,880330,HUN,3803.0,2398781704.0,0.000158538811333205,47,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Hungary
+import,880330,SVN,3066.0,2398781704.0,0.00012781488181635723,48,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Slovenia
+import,880330,BGR,2848.0,2398781704.0,0.00011872693522928421,49,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Bulgaria
+import,880330,KOR,2793.0,2398781704.0,0.00011643410466832542,50,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,"Korea, Republic of"
+import,880330,FIN,1831.0,2398781704.0,7.633041376573714e-05,51,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Finland
+import,880330,SWE,890.0,2398781704.0,3.710216725915132e-05,52,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Sweden
+import,880330,NOR,437.0,2398781704.0,1.8217581002527107e-05,53,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Norway
+import,880330,GRC,403.0,2398781704.0,1.6800194837570765e-05,54,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Greece
+import,880330,LKA,297.0,2398781704.0,1.2381285029177461e-05,55,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Sri Lanka
+import,880330,GAB,143.0,2398781704.0,5.9613594584928515e-06,56,88,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,Gabon

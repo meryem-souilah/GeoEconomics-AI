@@ -1,0 +1,22 @@
+check,actual,expected,passed
+weights_sum_to_one,"{'base': 1.0, 'egales': 1.0, 'concentration': 1.0, 'crise': 1.0, 'sans_poids_economique': 1.0}",1.0,True
+priority_products,511,511,True
+hs6_unique,511,511,True
+hs6_reconciled_cov,0,0,True
+hs6_reconciled_cprod,0,0,True
+scenarios_present,"['S1_spain', 'S2_china', 'S3_usa', 'S4_red_sea', 'S5_systemic_dominant']",S1..S5,True
+phase11_alpha,alpha=0.1,alpha=0.1,True
+indicators_in_unit_interval,min 0.000 / max 1.000,"[0,1]",True
+indicators_no_missing,0,0,True
+s5_lost_equals_dominant_exposure,29482659844,29482659844,True
+contributions_sum_to_score,2.84e-14,0,True
+every_product_has_A1,511,511,True
+A2_matches_phase07_thresholds,363,363,True
+A3_matches_s5_partial,30,30,True
+supplier_view_matches_phase07,54,54,True
+assistant_intents,"['classement', 'produit', 'produit', 'scenario', 'scenario', 'pays', 'pays', 'pays', 'methode', 'hors_perimetre', 'produit_inconnu', 'hors_perimetre']","['classement', 'produit', 'produit', 'scenario', 'scenario', 'pays', 'pays', 'pays', 'methode', 'hors_perimetre', 'produit_inconnu', 'hors_perimetre']",True
+assistant_refuses_out_of_scope,3,3,True
+assistant_answers_grounded,{},{},True
+all_product_cards_grounded,0 fiche(s) avec nombre non sourcé,0,True
+cross_check_top_product_cr1,98.9,"### 090220 — Tea, green: (not fermented), in immediate packings of a content exc",True
+cross_check_red_sea_coverage,85.5,dans la réponse,True

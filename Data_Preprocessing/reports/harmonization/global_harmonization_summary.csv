@@ -1,0 +1,8 @@
+dataset,unit,total,matched,unmatched,coverage_pct
+BACI,trade rows with both countries mapped,10580049,10328229,251820,97.6199
+WGI,records,1281,1281,0,100.0
+WDI,records,1085,1080,5,99.5392
+GeoDist,records,50176,48841,1335,97.3394
+Natural Earth,geographic entities,258,239,19,92.6357
+WPI records,records,3807,3801,6,99.8424
+WPI sites,representative sites,3806,3800,6,99.8424

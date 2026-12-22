@@ -1,0 +1,10 @@
+source_oid,port_name,attribute,value,review_threshold
+1142,Baobab Marine Terminal,oil_terminal_depth_m,970.0,100
+1361,Kuito Oil Field,oil_terminal_depth_m,600.0,100
+1367,N'kossa Terminal,oil_terminal_depth_m,138.0,100
+1368,Kizomba C Terminal,oil_terminal_depth_m,721.0,100
+3374,Serpentina Terminal,oil_terminal_depth_m,475.0,100
+3397,Okwori Terminal,oil_terminal_depth_m,138.0,100
+3665,Espoir Marine Terminal,oil_terminal_depth_m,110.0,100
+3649,Tema,offshore_max_vessel_draft_m,275.0,50
+1365,Yombo Terminal,channel_depth_m,200.0,100

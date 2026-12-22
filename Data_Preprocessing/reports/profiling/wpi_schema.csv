@@ -1,0 +1,110 @@
+column,data_type,non_null_count,unique_values
+OID_,float64,3807,3807
+World Port Index Number,float64,3807,3805
+Region Name,object,3807,348
+Main Port Name,object,3807,3717
+Alternate Port Name,object,3807,867
+UN/LOCODE,object,3807,3329
+Country Code,object,3807,195
+World Water Body,object,3807,137
+IHO S-130 Sea Area,object,3807,1
+Sailing Direction or Publication,object,3807,50
+Publication Link,object,3807,50
+Standard Nautical Chart,object,3807,1751
+IHO S-57 Electronic Navigational Chart,object,3807,1
+IHO S-101 Electronic Navigational Chart,object,3807,1
+Digital Nautical Chart,object,3807,2160
+Tidal Range (m),float64,3807,73
+Entrance Width (m),float64,3807,66
+Channel Depth (m),float64,3807,128
+Anchorage Depth (m),float64,3807,104
+Cargo Pier Depth (m),float64,3807,115
+Oil Terminal Depth (m),float64,3807,142
+Liquified Natural Gas Terminal Depth (m),float64,3807,17
+Maximum Vessel Length (m),float64,3807,339
+Maximum Vessel Beam (m),float64,3807,161
+Maximum Vessel Draft (m),float64,3807,171
+Offshore Maximum Vessel Length (m),float64,3807,89
+Offshore Maximum Vessel Beam (m),float64,3807,12
+Offshore Maximum Vessel Draft (m),float64,3807,89
+Harbor Size,object,3807,5
+Harbor Type,object,3807,10
+Harbor Use,object,3807,5
+Shelter Afforded,object,3772,6
+Entrance Restriction - Tide,object,3807,3
+Entrance Restriction - Heavy Swell,object,3807,3
+Entrance Restriction - Ice,object,3807,3
+Entrance Restriction - Other,object,3807,3
+Overhead Limits,object,3807,3
+Underkeel Clearance Management System,object,3779,3
+Good Holding Ground,object,3807,3
+Turning Area,object,3807,3
+Port Security,object,3807,3
+Estimated Time of Arrival Message,object,3807,3
+Quarantine - Pratique,object,3807,3
+Quarantine - Sanitation,object,3807,3
+Quarantine - Other,object,3807,3
+Traffic Separation Scheme,object,3807,3
+Vessel Traffic Service,object,3807,3
+First Port of Entry,object,3807,3
+US Representative,object,3807,3
+Pilotage - Compulsory,object,3807,3
+Pilotage - Available,object,3807,3
+Pilotage - Local Assistance,object,3807,3
+Pilotage - Advisable,object,3807,3
+Tugs - Salvage,object,3807,3
+Tugs - Assistance,object,3807,3
+Communications - Telephone,object,3807,3
+Communications - Telefax,object,3807,3
+Communications - Radio,object,3807,3
+Communications - Radiotelephone,object,3807,3
+Communications - Airport,object,3807,3
+Communications - Rail,object,3807,3
+Search and Rescue,object,3807,3
+NAVAREA,object,3807,21
+Facilities - Wharves,object,3807,3
+Facilities - Anchorage,object,3807,3
+Facilities - Dangerous Cargo Anchorage,object,3807,3
+Facilities - Med Mooring,object,3807,3
+Facilities - Beach Mooring,object,3807,3
+Facilities - Ice Mooring,object,3807,3
+Facilities - Ro-Ro,object,3807,3
+Facilities - Solid Bulk,object,3807,3
+Facilities - Liquid Bulk,object,3807,3
+Facilities - Container,object,3807,3
+Facilities - Breakbulk,object,3807,3
+Facilities - Oil Terminal,object,3807,3
+Facilities - LNG Terminal,object,3807,3
+Facilities - Other,object,3807,3
+Medical Facilities,object,3807,3
+Garbage Disposal,object,3807,3
+Chemical Holding Tank Disposal,object,3807,3
+Degaussing,object,3807,3
+Dirty Ballast Disposal,object,3807,3
+Cranes - Fixed,object,3807,3
+Cranes - Mobile,object,3807,3
+Cranes - Floating,object,3807,3
+Cranes Container,object,3807,3
+Lifts - 100+ Tons,object,3807,3
+Lifts - 50-100 Tons,object,3807,3
+Lifts - 25-49 Tons,object,3807,3
+Lifts - 0-24 Tons,object,3807,3
+Services - Longshoremen,object,3807,3
+Services - Electricity,object,3807,3
+Services -Steam,object,3807,3
+Services - Navigation Equipment,object,3807,3
+Services - Electrical Repair,object,3807,3
+Services - Ice Breaking,object,3807,3
+Services -Diving,object,3807,3
+Supplies - Provisions,object,3807,3
+Supplies - Potable Water,object,3807,3
+Supplies - Fuel Oil,object,3807,3
+Supplies - Diesel Oil,object,3807,3
+Supplies - Aviation Fuel,object,3807,3
+Supplies - Deck,object,3807,3
+Supplies - Engine,object,3807,3
+Repairs,object,3503,5
+Dry Dock,object,3730,4
+Railway,object,3767,4
+Latitude,float64,3807,2751
+Longitude,float64,3807,3275

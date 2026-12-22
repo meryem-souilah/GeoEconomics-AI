@@ -1,0 +1,259 @@
+geo_id,country_key,territory_name,continent,region_un,subregion,ports_strict,large_medium_strict,container_facility_strict,ports_inclusive,coastal_assigned,ports_by_source_code,share_world_ports_pct
+USA,USA,United States of America,North America,Americas,Northern America,429,41,3,661,232,666,17.367314766158696
+CAN,CAN,Canada,North America,Americas,Northern America,199,14,5,284,85,285,7.461902259590121
+GBR,GBR,United Kingdom,Europe,Europe,Northern Europe,119,18,4,185,66,186,4.860746190225959
+JPN,JPN,Japan,Asia,Asia,Eastern Asia,85,19,0,163,78,163,4.282711508145034
+NOR,NOR,Norway,Europe,Europe,Northern Europe,58,2,13,144,86,141,3.7834997372569625
+ITA,ITA,Italy,Europe,Europe,Southern Europe,42,6,1,122,80,123,3.2054650551760377
+IDN,IDN,Indonesia,Asia,Asia,South-Eastern Asia,58,5,1,113,55,123,2.9689963215974777
+SWE,SWE,Sweden,Europe,Europe,Northern Europe,58,6,12,91,33,92,2.390961639516553
+RUS,RUS,Russia,Europe,Europe,Eastern Europe,53,10,8,76,23,68,1.9968470835522858
+FRA,FRA,France,Europe,Europe,Western Europe,46,14,2,75,29,66,1.9705727798213348
+PHL,PHL,Philippines,Asia,Asia,South-Eastern Asia,39,4,0,71,32,71,1.8654755648975303
+DNK,DNK,Denmark,Europe,Europe,Northern Europe,43,2,12,67,24,69,1.7603783499737258
+AUS,AUS,Australia,Oceania,Oceania,Australia and New Zealand,32,11,15,66,34,66,1.7341040462427746
+CHN,CHN,China,Asia,Asia,Eastern Asia,31,9,3,64,33,66,1.6815554387808722
+GRC,GRC,Greece,Europe,Europe,Southern Europe,28,2,1,57,29,57,1.4976353126642143
+IND,IND,India,Asia,Asia,Southern Asia,25,4,1,55,30,55,1.4450867052023122
+TUR,TUR,Turkey,Asia,Asia,Western Asia,23,2,0,54,31,54,1.418812401471361
+ESP,ESP,Spain,Europe,Europe,Southern Europe,27,10,1,54,27,52,1.418812401471361
+BRA,BRA,Brazil,South America,Americas,South America,27,6,0,44,17,45,1.1560693641618498
+ISL,ISL,Iceland,Europe,Europe,Northern Europe,21,1,3,42,21,42,1.1035207566999474
+CHL,CHL,Chile,South America,Americas,South America,21,1,0,39,18,39,1.024697845507094
+ARG,ARG,Argentina,South America,Americas,South America,25,3,1,36,11,37,0.9458749343142406
+DEU,DEU,Germany,Europe,Europe,Western Europe,29,8,4,36,7,36,0.9458749343142406
+CUB,CUB,Cuba,North America,Americas,Caribbean,18,5,4,34,16,34,0.8933263268523384
+MYS,MYS,Malaysia,Asia,Asia,South-Eastern Asia,19,2,1,34,15,35,0.8933263268523384
+MEX,MEX,Mexico,North America,Americas,Central America,23,6,15,34,11,35,0.8933263268523384
+EGY,EGY,Egypt,Africa,Africa,Northern Africa,11,3,0,32,21,32,0.8407777193904361
+FIN,FIN,Finland,Europe,Europe,Northern Europe,15,7,6,32,17,37,0.8407777193904361
+VEN,VEN,Venezuela,South America,Americas,South America,17,1,4,31,14,31,0.814503415659485
+NLD,NLD,Netherlands,Europe,Europe,Western Europe,14,5,0,22,8,18,0.5780346820809249
+NZL,NZL,New Zealand,Oceania,Oceania,Australia and New Zealand,13,2,5,22,9,22,0.5780346820809249
+IRL,IRL,Ireland,Europe,Europe,Northern Europe,12,1,2,21,9,21,0.5517603783499737
+PER,PER,Peru,South America,Americas,South America,16,1,0,20,4,20,0.5254860746190226
+GRL,GRL,Greenland,North America,Americas,Northern America,7,0,1,20,13,23,0.5254860746190226
+EST,EST,Estonia,Europe,Europe,Northern Europe,12,3,3,19,7,19,0.49921177088807145
+PNG,PNG,Papua New Guinea,Oceania,Oceania,Melanesia,10,0,2,19,9,22,0.49921177088807145
+DOM,DOM,Dominican Republic,North America,Americas,Caribbean,11,1,1,17,6,17,0.4466631634261692
+THA,THA,Thailand,Asia,Asia,South-Eastern Asia,4,1,0,17,13,21,0.4466631634261692
+UKR,UKR,Ukraine,Europe,Europe,Eastern Europe,8,2,1,17,9,26,0.4466631634261692
+DZA,DZA,Algeria,Africa,Africa,Northern Africa,10,3,0,17,7,17,0.4466631634261692
+PRT,PRT,Portugal,Europe,Europe,Southern Europe,9,2,0,17,8,18,0.4466631634261692
+HRV,HRV,Croatia,Europe,Europe,Southern Europe,11,1,0,16,5,16,0.42038885969521805
+IRN,IRN,Iran,Asia,Asia,Southern Asia,5,3,0,16,11,18,0.42038885969521805
+VNM,VNM,Vietnam,Asia,Asia,South-Eastern Asia,8,1,0,15,7,16,0.3941145559642669
+SAU,SAU,Saudi Arabia,Asia,Asia,Western Asia,4,0,0,15,11,16,0.3941145559642669
+ARE,ARE,United Arab Emirates,Asia,Asia,Western Asia,0,0,0,14,14,20,0.3678402522333158
+COL,COL,Colombia,South America,Americas,South America,9,2,4,14,5,14,0.3678402522333158
+KOR,KOR,South Korea,Asia,Asia,Eastern Asia,5,3,0,14,9,14,0.3678402522333158
+PRI,PRI,Puerto Rico,North America,Americas,Caribbean,11,3,0,14,3,14,0.3678402522333158
+MAR,MAR,Morocco,Africa,Africa,Northern Africa,9,3,0,13,4,12,0.3415659485023647
+TUN,TUN,Tunisia,Africa,Africa,Northern Africa,5,0,1,13,8,16,0.3415659485023647
+NGA,NGA,Nigeria,Africa,Africa,Western Africa,9,1,5,13,4,28,0.3415659485023647
+MDG,MDG,Madagascar,Africa,Africa,Eastern Africa,6,0,2,13,7,13,0.3415659485023647
+LBY,LBY,Libya,Africa,Africa,Northern Africa,6,2,0,13,7,14,0.3415659485023647
+PAN,PAN,Panama,North America,Americas,Central America,4,1,3,12,8,12,0.3152916447714136
+ROU,ROU,Romania,Europe,Europe,Eastern Europe,9,1,2,11,2,11,0.28901734104046245
+JAM,JAM,Jamaica,North America,Americas,Caribbean,6,1,2,11,5,11,0.28901734104046245
+MOZ,MOZ,Mozambique,Africa,Africa,Eastern Africa,5,0,0,11,6,11,0.28901734104046245
+TTO,TTO,Trinidad and Tobago,North America,Americas,Caribbean,3,1,1,10,7,10,0.2627430373095113
+AGO,AGO,Angola,Africa,Africa,Middle Africa,4,0,2,10,6,21,0.2627430373095113
+PRK,PRK,North Korea,Asia,Asia,Eastern Asia,6,0,0,10,4,10,0.2627430373095113
+POL,POL,Poland,Europe,Europe,Eastern Europe,7,3,4,10,3,10,0.2627430373095113
+YEM,YEM,Yemen,Asia,Asia,Western Asia,4,1,0,10,6,10,0.2627430373095113
+FRO,FRO,Faroe Islands,Europe,Europe,Northern Europe,6,0,2,9,3,9,0.23646873357856016
+URY,URY,Uruguay,South America,Americas,South America,5,0,0,9,4,8,0.23646873357856016
+ZAF,ZAF,South Africa,Africa,Africa,Southern Africa,2,1,1,8,6,8,0.21019442984760903
+TWN,TWN,Taiwan,Asia,Asia,Eastern Asia,4,4,3,8,4,8,0.21019442984760903
+HND,HND,Honduras,North America,Americas,Central America,4,0,0,8,4,8,0.21019442984760903
+TZA,TZA,United Republic of Tanzania,Africa,Africa,Eastern Africa,3,1,0,8,5,8,0.21019442984760903
+BEL,BEL,Belgium,Europe,Europe,Western Europe,7,3,0,7,0,7,0.1839201261166579
+OMN,OMN,Oman,Asia,Asia,Western Asia,3,0,1,7,4,7,0.1839201261166579
+LKA,LKA,Sri Lanka,Asia,Asia,Southern Asia,4,1,1,6,2,6,0.1576458223857068
+BHS,BHS,The Bahamas,North America,Americas,Caribbean,1,1,1,6,5,6,0.1576458223857068
+VIR,VIR,United States Virgin Islands,North America,Americas,Caribbean,3,0,0,6,3,6,0.1576458223857068
+ECU,ECU,Ecuador,South America,Americas,South America,3,1,1,6,3,6,0.1576458223857068
+SLB,SLB,Solomon Islands,Oceania,Oceania,Melanesia,3,0,0,6,3,6,0.1576458223857068
+ATA,ATA,Antarctica,Antarctica,Antarctica,Antarctica,2,0,0,6,4,8,0.1576458223857068
+KWT,KWT,Kuwait,Asia,Asia,Western Asia,1,0,0,6,5,6,0.1576458223857068
+MMR,MMR,Myanmar,Asia,Asia,South-Eastern Asia,2,0,0,6,4,7,0.1576458223857068
+CRI,CRI,Costa Rica,North America,Americas,Central America,3,0,0,6,3,6,0.1576458223857068
+PYF,PYF,French Polynesia,Oceania,Oceania,Polynesia,3,0,0,6,3,6,0.1576458223857068
+GAB,GAB,Gabon,Africa,Africa,Middle Africa,2,1,1,5,3,10,0.13137151865475566
+FJI,FJI,Fiji,Oceania,Oceania,Melanesia,1,0,0,5,4,5,0.13137151865475566
+SEN,SEN,Senegal,Africa,Africa,Western Africa,2,0,0,5,3,6,0.13137151865475566
+HTI,HTI,Haiti,North America,Americas,Caribbean,3,0,0,5,2,5,0.13137151865475566
+BRN,BRN,Brunei,Asia,Asia,South-Eastern Asia,2,0,1,5,3,5,0.13137151865475566
+SOM,SOM,Somalia,Africa,Africa,Eastern Africa,2,0,0,5,3,6,0.13137151865475566
+CMR,CMR,Cameroon,Africa,Africa,Middle Africa,0,0,0,5,5,7,0.13137151865475566
+LBN,LBN,Lebanon,Asia,Asia,Western Asia,4,2,2,5,1,5,0.13137151865475566
+SGP,SGP,Singapore,Asia,Asia,South-Eastern Asia,1,1,0,5,4,5,0.13137151865475566
+ISR,ISR,Israel,Asia,Asia,Western Asia,4,1,0,5,1,5,0.13137151865475566
+GNQ,GNQ,Equatorial Guinea,Africa,Africa,Middle Africa,2,0,2,5,3,7,0.13137151865475566
+NIC,NIC,Nicaragua,North America,Americas,Central America,0,0,0,5,5,5,0.13137151865475566
+LVA,LVA,Latvia,Europe,Europe,Northern Europe,3,1,1,5,2,5,0.13137151865475566
+GIN,GIN,Guinea,Africa,Africa,Western Africa,3,1,1,4,1,4,0.10509721492380451
+ALB,ALB,Albania,Europe,Europe,Southern Europe,4,1,0,4,0,4,0.10509721492380451
+KEN,KEN,Kenya,Africa,Africa,Eastern Africa,0,0,0,4,4,4,0.10509721492380451
+MNE,MNE,Montenegro,Europe,Europe,Southern Europe,4,0,0,4,0,4,0.10509721492380451
+FSM,FSM,Federated States of Micronesia,Oceania,Oceania,Micronesia,2,0,0,4,2,4,0.10509721492380451
+GHA,GHA,Ghana,Africa,Africa,Western Africa,3,0,1,4,1,4,0.10509721492380451
+QAT,QAT,Qatar,Asia,Asia,Western Asia,2,0,1,4,2,7,0.10509721492380451
+SDN,SDN,Sudan,Africa,Africa,Northern Africa,2,1,0,4,2,4,0.10509721492380451
+LBR,LBR,Liberia,Africa,Africa,Western Africa,1,0,0,4,3,4,0.10509721492380451
+SUR,SUR,Suriname,South America,Americas,South America,4,0,0,4,0,4,0.10509721492380451
+IRQ,IRQ,Iraq,Asia,Asia,Western Asia,3,1,0,4,1,6,0.10509721492380451
+CUW,CUW,Curaçao,North America,Americas,Caribbean,1,1,1,4,3,4,0.10509721492380451
+BMU,BMU,Bermuda,North America,Americas,Northern America,2,0,1,4,2,4,0.10509721492380451
+BHR,BHR,Bahrain,Asia,Asia,Western Asia,1,0,0,4,3,4,0.10509721492380451
+SHN,SHN,Saint Helena,Seven seas (open ocean),Africa,Western Africa,1,1,0,4,3,4,0.10509721492380451
+SLV,SLV,El Salvador,North America,Americas,Central America,2,0,1,3,1,3,0.0788229111928534
+TON,TON,Tonga,Oceania,Oceania,Polynesia,2,0,0,3,1,3,0.0788229111928534
+PAK,PAK,Pakistan,Asia,Asia,Southern Asia,1,0,1,3,2,3,0.0788229111928534
+UMI,UMI,United States Minor Outlying Islands,North America,Oceania,Seven seas (open ocean),0,0,0,3,3,0,0.0788229111928534
+KIR,KIR,Kiribati,Oceania,Oceania,Micronesia,0,0,0,3,3,3,0.0788229111928534
+TCA,TCA,Turks and Caicos Islands,North America,Americas,Caribbean,1,0,0,3,2,3,0.0788229111928534
+SLE,SLE,Sierra Leone,Africa,Africa,Western Africa,0,0,0,3,3,3,0.0788229111928534
+COD,COD,Democratic Republic of the Congo,Africa,Africa,Middle Africa,2,0,1,3,1,3,0.0788229111928534
+NCL,NCL,New Caledonia,Oceania,Oceania,Melanesia,2,0,0,3,1,3,0.0788229111928534
+GUY,GUY,Guyana,South America,Americas,South America,2,0,0,3,1,3,0.0788229111928534
+GEO,GEO,Georgia,Asia,Asia,Western Asia,1,0,0,3,2,3,0.0788229111928534
+CYN,,Northern Cyprus,Asia,Asia,Western Asia,2,0,0,3,1,0,0.0788229111928534
+COM,COM,Comoros,Africa,Africa,Eastern Africa,1,0,0,3,2,4,0.0788229111928534
+LCA,LCA,Saint Lucia,North America,Americas,Caribbean,2,0,1,3,1,3,0.0788229111928534
+SGS,SGS,South Georgia and the Islands,Seven seas (open ocean),Americas,Seven seas (open ocean),3,0,0,3,0,0,0.0788229111928534
+SYR,SYR,Syria,Asia,Asia,Western Asia,0,0,0,3,3,3,0.0788229111928534
+GTM,GTM,Guatemala,North America,Americas,Central America,2,0,2,3,1,3,0.0788229111928534
+VUT,VUT,Vanuatu,Oceania,Oceania,Melanesia,2,0,0,3,1,3,0.0788229111928534
+GGY,GGY,Guernsey,Europe,Europe,Northern Europe,1,0,0,3,2,3,0.0788229111928534
+MNP,MNP,Northern Mariana Islands,Oceania,Oceania,Micronesia,2,0,0,3,1,3,0.0788229111928534
+MRT,MRT,Mauritania,Africa,Africa,Western Africa,2,1,0,3,1,2,0.0788229111928534
+CIV,CIV,Ivory Coast,Africa,Africa,Western Africa,1,0,1,3,2,5,0.0788229111928534
+CYP,CYP,Cyprus,Asia,Asia,Western Asia,1,1,1,2,1,6,0.05254860746190226
+SVN,SVN,Slovenia,Europe,Europe,Southern Europe,1,1,1,2,1,2,0.05254860746190226
+IMN,IMN,Isle of Man,Europe,Europe,Northern Europe,1,0,0,2,1,2,0.05254860746190226
+TGO,TGO,Togo,Africa,Africa,Western Africa,1,0,0,2,1,2,0.05254860746190226
+CPV,CPV,Cabo Verde,Africa,Africa,Western Africa,2,0,0,2,0,2,0.05254860746190226
+SXM,SXM,Sint Maarten,North America,Americas,Caribbean,0,0,0,2,2,2,0.05254860746190226
+MLT,MLT,Malta,Europe,Europe,Southern Europe,1,1,0,2,1,2,0.05254860746190226
+LTU,LTU,Lithuania,Europe,Europe,Northern Europe,1,1,1,2,1,2,0.05254860746190226
+BLZ,BLZ,Belize,North America,Americas,Central America,2,0,1,2,0,2,0.05254860746190226
+ERI,ERI,Eritrea,Africa,Africa,Eastern Africa,1,0,0,2,1,2,0.05254860746190226
+DMA,DMA,Dominica,North America,Americas,Caribbean,0,0,0,2,2,2,0.05254860746190226
+MUS,MUS,Mauritius,Seven seas (open ocean),Africa,Eastern Africa,2,0,1,2,0,2,0.05254860746190226
+DJI,DJI,Djibouti,Africa,Africa,Eastern Africa,0,0,0,2,2,2,0.05254860746190226
+NAM,NAM,Namibia,Africa,Africa,Southern Africa,1,0,1,2,1,2,0.05254860746190226
+GNB,GNB,Guinea-Bissau,Africa,Africa,Western Africa,2,0,0,2,0,2,0.05254860746190226
+CYM,CYM,Cayman Islands,North America,Americas,Caribbean,2,0,1,2,0,2,0.05254860746190226
+MHL,MHL,Marshall Islands,Oceania,Oceania,Micronesia,0,0,0,2,2,3,0.05254860746190226
+SPM,SPM,Saint Pierre and Miquelon,North America,Americas,Northern America,2,0,0,2,0,2,0.05254860746190226
+ABW,ABW,Aruba,North America,Americas,Caribbean,1,0,0,2,1,2,0.05254860746190226
+STP,STP,São Tomé and Principe,Africa,Africa,Middle Africa,1,0,0,2,1,2,0.05254860746190226
+BGR,BGR,Bulgaria,Europe,Europe,Eastern Europe,0,0,0,2,2,2,0.05254860746190226
+KHM,KHM,Cambodia,Asia,Asia,South-Eastern Asia,0,0,0,2,2,2,0.05254860746190226
+BGD,BGD,Bangladesh,Asia,Asia,Southern Asia,1,0,0,2,1,2,0.05254860746190226
+COG,COG,Republic of the Congo,Africa,Africa,Middle Africa,1,0,1,2,1,4,0.05254860746190226
+KNA,KNA,Saint Kitts and Nevis,North America,Americas,Caribbean,1,0,1,2,1,2,0.05254860746190226
+JOR,JOR,Jordan,Asia,Asia,Western Asia,1,0,0,1,0,1,0.02627430373095113
+BLM,BLM,Saint Barthelemy,North America,Americas,Caribbean,1,0,1,1,0,0,0.02627430373095113
+IOA,,Indian Ocean Territories,Asia,Africa,Seven seas (open ocean),0,0,0,1,1,0,0.02627430373095113
+ESB,,Dhekelia Sovereign Base Area,Asia,Asia,Western Asia,0,0,0,1,1,0,0.02627430373095113
+JEY,JEY,Jersey,Europe,Europe,Northern Europe,0,0,0,1,1,1,0.02627430373095113
+MAC,MAC,Macao S.A.R,Asia,Asia,Eastern Asia,0,0,0,1,1,1,0.02627430373095113
+FLK,FLK,Falkland Islands,South America,Americas,South America,1,1,0,1,0,1,0.02627430373095113
+WSM,WSM,Samoa,Oceania,Oceania,Polynesia,0,0,0,1,1,1,0.02627430373095113
+TLS,TLS,East Timor,Asia,Asia,South-Eastern Asia,0,0,0,1,1,1,0.02627430373095113
+PRY,PRY,Paraguay,South America,Americas,South America,1,0,0,1,0,1,0.02627430373095113
+GMB,GMB,Gambia,Africa,Africa,Western Africa,0,0,0,1,1,1,0.02627430373095113
+MAF,MAF,Saint Martin,North America,Americas,Caribbean,1,0,0,1,0,0,0.02627430373095113
+NIU,NIU,Niue,Oceania,Oceania,Polynesia,0,0,0,1,1,1,0.02627430373095113
+ASM,ASM,American Samoa,Oceania,Oceania,Polynesia,1,0,0,1,0,1,0.02627430373095113
+PLW,PLW,Palau,Oceania,Oceania,Micronesia,1,0,0,1,0,1,0.02627430373095113
+ALD,ALA,Aland,Europe,Europe,Northern Europe,1,0,0,1,0,0,0.02627430373095113
+BRB,BRB,Barbados,North America,Americas,Caribbean,0,0,0,1,1,1,0.02627430373095113
+VCT,VCT,Saint Vincent and the Grenadines,North America,Americas,Caribbean,0,0,0,1,1,1,0.02627430373095113
+ATG,ATG,Antigua and Barbuda,North America,Americas,Caribbean,1,1,0,1,0,1,0.02627430373095113
+GRD,GRD,Grenada,North America,Americas,Caribbean,0,0,0,1,1,1,0.02627430373095113
+HKG,HKG,Hong Kong S.A.R.,Asia,Asia,Eastern Asia,1,1,0,1,0,1,0.02627430373095113
+NFK,NFK,Norfolk Island,Oceania,Oceania,Australia and New Zealand,0,0,0,1,1,1,0.02627430373095113
+WLF,WLF,Wallis and Futuna,Oceania,Oceania,Polynesia,0,0,0,1,1,1,0.02627430373095113
+COK,COK,Cook Islands,Oceania,Oceania,Polynesia,1,0,0,1,0,1,0.02627430373095113
+GIB,GIB,Gibraltar,Europe,Europe,Southern Europe,1,1,0,1,0,1,0.02627430373095113
+BIH,BIH,Bosnia and Herzegovina,Europe,Europe,Southern Europe,1,0,0,1,0,1,0.02627430373095113
+MCO,MCO,Monaco,Europe,Europe,Western Europe,1,0,0,1,0,1,0.02627430373095113
+MDV,MDV,Maldives,Seven seas (open ocean),Asia,Southern Asia,1,0,1,1,0,1,0.02627430373095113
+SYC,SYC,Seychelles,Seven seas (open ocean),Africa,Eastern Africa,0,0,0,1,1,1,0.02627430373095113
+BEN,BEN,Benin,Africa,Africa,Western Africa,1,1,1,1,0,1,0.02627430373095113
+IOT,IOT,British Indian Ocean Territory,Seven seas (open ocean),Africa,Seven seas (open ocean),0,0,0,1,1,1,0.02627430373095113
+VGB,VGB,British Virgin Islands,North America,Americas,Caribbean,1,1,1,1,0,1,0.02627430373095113
+GUM,GUM,Guam,Oceania,Oceania,Micronesia,0,0,0,1,1,1,0.02627430373095113
+TUV,TUV,Tuvalu,Oceania,Oceania,Polynesia,0,0,0,1,1,1,0.02627430373095113
+NRU,NRU,Nauru,Oceania,Oceania,Micronesia,1,0,0,1,0,1,0.02627430373095113
+SOL,,Somaliland,Africa,Africa,Eastern Africa,1,0,0,1,0,0,0.02627430373095113
+BOL,BOL,Bolivia,South America,Americas,South America,0,0,0,0,0,0,0.0
+MWI,MWI,Malawi,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+KAZ,KAZ,Kazakhstan,Asia,Asia,Central Asia,0,0,0,0,0,0,0.0
+AZE,AZE,Azerbaijan,Asia,Asia,Western Asia,0,0,0,0,0,0,0.0
+LAO,LAO,Laos,Asia,Asia,South-Eastern Asia,0,0,0,0,0,0,0.0
+KGZ,KGZ,Kyrgyzstan,Asia,Asia,Central Asia,0,0,0,0,0,0,0.0
+UGA,UGA,Uganda,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+USG,,US Naval Base Guantanamo Bay,North America,Americas,Caribbean,0,0,0,0,0,0,0.0
+TKM,TKM,Turkmenistan,Asia,Asia,Central Asia,0,0,0,0,0,0,0.0
+BTN,BTN,Bhutan,Asia,Asia,Southern Asia,0,0,0,0,0,0,0.0
+AUT,AUT,Austria,Europe,Europe,Western Europe,0,0,0,0,0,0,0.0
+BDI,BDI,Burundi,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+NPL,NPL,Nepal,Asia,Asia,Southern Asia,0,0,0,0,0,0,0.0
+LSO,LSO,Lesotho,Africa,Africa,Southern Africa,0,0,0,0,0,0,0.0
+SPI,,Southern Patagonian Ice Field,South America,Americas,South America,0,0,0,0,0,0,0.0
+HMD,HMD,Heard Island and McDonald Islands,Seven seas (open ocean),Africa,Seven seas (open ocean),0,0,0,0,0,0,0.0
+TCD,TCD,Chad,Africa,Africa,Middle Africa,0,0,0,0,0,0,0.0
+WSB,,Akrotiri Sovereign Base Area,Asia,Asia,Western Asia,0,0,0,0,0,0,0.0
+PCN,PCN,Pitcairn Islands,Oceania,Oceania,Polynesia,0,0,0,0,0,0,0.0
+KOS,XKX,Kosovo,Europe,Europe,Southern Europe,0,0,0,0,0,0,0.0
+SVK,SVK,Slovakia,Europe,Europe,Eastern Europe,0,0,0,0,0,0,0.0
+ZMB,ZMB,Zambia,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+ATC,,Ashmore and Cartier Islands,Oceania,Oceania,Australia and New Zealand,0,0,0,0,0,0,0.0
+MKD,MKD,North Macedonia,Europe,Europe,Southern Europe,0,0,0,0,0,0,0.0
+ARM,ARM,Armenia,Asia,Asia,Western Asia,0,0,0,0,0,0,0.0
+SRB,SRB,Republic of Serbia,Europe,Europe,Southern Europe,0,0,0,0,0,0,0.0
+AFG,AFG,Afghanistan,Asia,Asia,Southern Asia,0,0,0,0,0,0,0.0
+RWA,RWA,Rwanda,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+BFA,BFA,Burkina Faso,Africa,Africa,Western Africa,0,0,0,0,0,0,0.0
+VAT,VAT,Vatican,Europe,Europe,Southern Europe,0,0,0,0,0,0,0.0
+CNM,,Cyprus No Mans Area,Asia,Asia,Western Asia,0,0,0,0,0,0,0.0
+KAS,,Siachen Glacier,Asia,Asia,Southern Asia,0,0,0,0,0,0,0.0
+KAB,,Baykonur Cosmodrome,Asia,Asia,Central Asia,0,0,0,0,0,0,0.0
+CLP,,Clipperton Island,Seven seas (open ocean),Americas,Central America,0,0,0,0,0,0,0.0
+BLR,BLR,Belarus,Europe,Europe,Eastern Europe,0,0,0,0,0,0,0.0
+MNG,MNG,Mongolia,Asia,Asia,Eastern Asia,0,0,0,0,0,0,0.0
+CAF,CAF,Central African Republic,Africa,Africa,Middle Africa,0,0,0,0,0,0,0.0
+SWZ,SWZ,eSwatini,Africa,Africa,Southern Africa,0,0,0,0,0,0,0.0
+BWA,BWA,Botswana,Africa,Africa,Southern Africa,0,0,0,0,0,0,0.0
+SMR,SMR,San Marino,Europe,Europe,Southern Europe,0,0,0,0,0,0,0.0
+AND,AND,Andorra,Europe,Europe,Southern Europe,0,0,0,0,0,0,0.0
+MSR,MSR,Montserrat,North America,Americas,Caribbean,0,0,0,0,0,0,0.0
+NER,NER,Niger,Africa,Africa,Western Africa,0,0,0,0,0,0,0.0
+ATF,ATF,French Southern and Antarctic Lands,Seven seas (open ocean),Africa,Seven seas (open ocean),0,0,0,0,0,0,0.0
+AIA,AIA,Anguilla,North America,Americas,Caribbean,0,0,0,0,0,0,0.0
+BJN,,Bajo Nuevo Bank (Petrel Is.),North America,Americas,Caribbean,0,0,0,0,0,0,0.0
+PSX,PSE,Palestine,Asia,Asia,Western Asia,0,0,0,0,0,0,0.0
+UZB,UZB,Uzbekistan,Asia,Asia,Central Asia,0,0,0,0,0,0,0.0
+CZE,CZE,Czechia,Europe,Europe,Eastern Europe,0,0,0,0,0,0,0.0
+LIE,LIE,Liechtenstein,Europe,Europe,Western Europe,0,0,0,0,0,0,0.0
+MDA,MDA,Moldova,Europe,Europe,Eastern Europe,0,0,0,0,0,0,0.0
+BRT,,Bir Tawil,Africa,Africa,Northern Africa,0,0,0,0,0,0,0.0
+SER,,Serranilla Bank,North America,Americas,Caribbean,0,0,0,0,0,0,0.0
+ETH,ETH,Ethiopia,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+SAH,ESH,Western Sahara,Africa,Africa,Northern Africa,0,0,0,0,0,2,0.0
+TJK,TJK,Tajikistan,Asia,Asia,Central Asia,0,0,0,0,0,0,0.0
+CHE,CHE,Switzerland,Europe,Europe,Western Europe,0,0,0,0,0,0,0.0
+MLI,MLI,Mali,Africa,Africa,Western Africa,0,0,0,0,0,0,0.0
+BRI,,Brazilian Island,South America,Americas,South America,0,0,0,0,0,0,0.0
+CSI,,Coral Sea Islands,Oceania,Oceania,Australia and New Zealand,0,0,0,0,0,0,0.0
+SDS,SSD,South Sudan,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+LUX,LUX,Luxembourg,Europe,Europe,Western Europe,0,0,0,0,0,0,0.0
+HUN,HUN,Hungary,Europe,Europe,Eastern Europe,0,0,0,0,0,0,0.0
+ZWE,ZWE,Zimbabwe,Africa,Africa,Eastern Africa,0,0,0,0,0,0,0.0
+PGA,,Spratly Islands,Asia,Asia,South-Eastern Asia,0,0,0,0,0,0,0.0
+SCR,,Scarborough Reef,Asia,Asia,South-Eastern Asia,0,0,0,0,0,0,0.0

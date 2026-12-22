@@ -1,0 +1,24 @@
+country_name,port_count,iso3_candidate,matched
+Russia,68,,False
+Turkey,54,,False
+Burma,7,,False
+U.S. Virgin Islands,6,,False
+The Bahamas,6,,False
+Brunei,5,,False
+Cote D'Ivoire,5,,False
+"Saint Helena, Ascension, and Tristan da Cunha",4,,False
+Curacao,4,,False
+Congo (Brazzaville),4,,False
+Caribbean Netherlands,4,,False
+Reunion,4,,False
+Congo (Kinshasa),3,,False
+South Georgia and South Sandwich Islands,3,,False
+Svalbard,3,,False
+Sint Maarten,2,,False
+Saint Vincent and the Grenadines (Windward Islands),1,,False
+Macau,1,,False
+Midway Islands,1,,False
+Falkland Islands (Islas Malvinas),1,,False
+Johnson Atoll,1,,False
+The Gambia,1,,False
+Wake Island,1,,False

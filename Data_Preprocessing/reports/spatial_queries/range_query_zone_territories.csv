@@ -1,0 +1,31 @@
+zone_id,geo_id,country_key,territory_name,fully_contained,within_check
+malacca,IDN,IDN,Indonesia,False,False
+malacca,MYS,MYS,Malaysia,False,False
+suez,ISR,ISR,Israel,False,False
+suez,PSX,PSE,Palestine,False,False
+bab_el_mandeb,ETH,ETH,Ethiopia,False,False
+bab_el_mandeb,SOL,,Somaliland,False,False
+english_channel,FRA,FRA,France,False,False
+gibraltar,MAR,MAR,Morocco,False,False
+hormuz,OMN,OMN,Oman,False,False
+hormuz,ARE,ARE,United Arab Emirates,False,False
+bosphorus,TUR,TUR,Turkey,False,False
+gibraltar,ESP,ESP,Spain,False,False
+english_channel,GBR,GBR,United Kingdom,False,False
+bosphorus,GRC,GRC,Greece,False,False
+bab_el_mandeb,DJI,DJI,Djibouti,False,False
+bab_el_mandeb,ERI,ERI,Eritrea,False,False
+hormuz,IRN,IRN,Iran,False,False
+suez,SAU,SAU,Saudi Arabia,False,False
+bosphorus,BGR,BGR,Bulgaria,False,False
+malacca,THA,THA,Thailand,False,False
+gibraltar,DZA,DZA,Algeria,False,False
+gibraltar,PRT,PRT,Portugal,False,False
+suez,JOR,JOR,Jordan,False,False
+gibraltar,GIB,GIB,Gibraltar,True,True
+panama,PAN,PAN,Panama,False,False
+suez,EGY,EGY,Egypt,False,False
+bab_el_mandeb,YEM,YEM,Yemen,False,False
+english_channel,JEY,JEY,Jersey,True,True
+english_channel,GGY,GGY,Guernsey,True,True
+malacca,SGP,SGP,Singapore,True,True

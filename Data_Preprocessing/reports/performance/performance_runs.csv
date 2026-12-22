@@ -1,0 +1,150 @@
+experiment,config,family,scale,rep,phase,indexed_side,seconds,rows,checksum,note,jobs,stages,tasks,executor_run_s,shuffle_write_mb,shuffle_read_mb
+E1,nested_loop_no_spatial_opt,boucle imbriquée,1,1,froide,,85.9722288969997,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,85.745,0.000151,0.000151
+E1,nested_loop_no_spatial_opt,boucle imbriquée,1,2,chaude,,94.25144513800024,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,94.052,0.000151,0.000151
+E1,nested_loop_no_spatial_opt,boucle imbriquée,1,3,chaude,,84.48222288199986,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,84.321,0.000151,0.000151
+E1,broadcast_auto_planner,diffusion (choix automatique),1,1,froide,points,66.75824981400001,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,66.456,0.000151,0.000151
+E1,broadcast_auto_planner,diffusion (choix automatique),1,2,chaude,points,90.22631137200005,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,90.037,0.000151,0.000151
+E1,broadcast_auto_planner,diffusion (choix automatique),1,3,chaude,points,77.190624587,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,77.002,0.000151,0.000151
+E1,broadcast_index_on_polygons,diffusion + index polygones,1,1,froide,polygons,2.0022093399998084,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,3,0.885,8.4e-05,8.4e-05
+E1,broadcast_index_on_polygons,diffusion + index polygones,1,2,chaude,polygons,0.9937461700001222,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,3,0.497,8.4e-05,8.4e-05
+E1,broadcast_index_on_polygons,diffusion + index polygones,1,3,chaude,polygons,0.8425994260001062,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,3,0.414,8.4e-05,8.4e-05
+E1,broadcast_index_on_points,diffusion + index points,1,1,froide,points,76.4336015429999,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,76.254,0.000151,0.000151
+E1,broadcast_index_on_points,diffusion + index points,1,2,chaude,points,77.35665948399992,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,77.218,0.000151,0.000151
+E1,broadcast_index_on_points,diffusion + index points,1,3,chaude,points,76.87853024500009,2076,-90522864900078071481,"polygones originaux, ST_Contains",3,3,4,76.699,0.000151,0.000151
+E1,partitioned_kdbtree_index_on_points,partitionnement + index points,1,1,froide,,81.19897077899986,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,80.895,12.109337,12.109337
+E1,partitioned_kdbtree_index_on_points,partitionnement + index points,1,2,chaude,,78.40274037200015,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,78.15,12.109337,12.109337
+E1,partitioned_kdbtree_index_on_points,partitionnement + index points,1,3,chaude,,74.77962889599985,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,74.604,12.109337,12.109337
+E1,partitioned_kdbtree_index_on_polygons,partitionnement + index polygones,1,1,froide,,75.71746238600008,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,75.561,12.109337,12.109337
+E1,partitioned_kdbtree_index_on_polygons,partitionnement + index polygones,1,2,chaude,,78.67739537600028,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,78.515,12.109337,12.109337
+E1,partitioned_kdbtree_index_on_polygons,partitionnement + index polygones,1,3,chaude,,75.53517746899979,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,75.378,12.109337,12.109337
+E1,partitioned_quadtree_index_on_polygons,partitionnement + index polygones,1,1,froide,,77.92726316800054,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,77.716,12.109337,12.109337
+E1,partitioned_quadtree_index_on_polygons,partitionnement + index polygones,1,2,chaude,,89.11482834399976,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,88.937,12.109337,12.109337
+E1,partitioned_quadtree_index_on_polygons,partitionnement + index polygones,1,3,chaude,,75.80819756399978,2076,-90522864900078071481,"polygones originaux, ST_Contains",4,6,7,75.562,12.109337,12.109337
+E2,contains_original,polygones originaux,1,1,froide,polygons,1.2250069390001954,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.696,8.4e-05,8.4e-05
+E2,contains_original,polygones originaux,1,2,chaude,polygons,0.8767027019994202,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.419,8.4e-05,8.4e-05
+E2,contains_original,polygones originaux,1,3,chaude,polygons,0.7318502839998473,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.431,8.4e-05,8.4e-05
+E2,intersects_original,polygones originaux,1,1,froide,polygons,0.7085378749998199,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.411,8.4e-05,8.4e-05
+E2,intersects_original,polygones originaux,1,2,chaude,polygons,0.6382576659998449,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.32,8.4e-05,8.4e-05
+E2,intersects_original,polygones originaux,1,3,chaude,polygons,0.6612970989999667,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.293,8.4e-05,8.4e-05
+E2,intersects_original,polygones originaux,1,4,chaude,polygons,0.7314178849992459,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.326,8.4e-05,8.4e-05
+E2,intersects_original,polygones originaux,1,5,chaude,polygons,0.6672570069995345,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.349,8.4e-05,8.4e-05
+E2,contains_subdivided,polygones subdivisés,1,1,froide,polygons,0.5753690989995448,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.106,8.4e-05,8.4e-05
+E2,contains_subdivided,polygones subdivisés,1,2,chaude,polygons,0.6551838159994077,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.061,8.4e-05,8.4e-05
+E2,contains_subdivided,polygones subdivisés,1,3,chaude,polygons,0.5596458419995542,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.061,8.4e-05,8.4e-05
+E2,contains_subdivided,polygones subdivisés,1,4,chaude,polygons,0.5226126719999229,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.135,8.4e-05,8.4e-05
+E2,contains_subdivided,polygones subdivisés,1,5,chaude,polygons,0.7091285749993403,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.097,8.4e-05,8.4e-05
+E2,intersects_subdivided,polygones subdivisés,1,1,froide,polygons,0.6729535570002554,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.165,8.4e-05,8.4e-05
+E2,intersects_subdivided,polygones subdivisés,1,2,chaude,polygons,0.6112068200000067,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.124,8.4e-05,8.4e-05
+E2,intersects_subdivided,polygones subdivisés,1,3,chaude,polygons,0.6536313540000265,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.106,8.4e-05,8.4e-05
+E2,intersects_subdivided,polygones subdivisés,1,4,chaude,polygons,0.684034204999989,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.184,8.4e-05,8.4e-05
+E2,intersects_subdivided,polygones subdivisés,1,5,chaude,polygons,0.6281824460002099,2076,-90522864900078071481,diffusion + R-tree,3,3,3,0.092,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,1,1,froide,polygons,0.55738927099992,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",3,3,3,0.092,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,1,2,chaude,polygons,0.8005079900003693,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",3,3,3,0.116,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,1,3,chaude,polygons,0.5385301669994078,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",3,3,3,0.105,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,1,4,chaude,polygons,0.5897727629999281,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",3,3,3,0.102,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,1,5,chaude,polygons,0.6274051880000115,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",3,3,3,0.097,8.4e-05,8.4e-05
+E3,partitioned_kdbtree_index,partitionnement + index,1,1,froide,,0.501139234999755,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.305,7.375001,7.375001
+E3,partitioned_kdbtree_index,partitionnement + index,1,2,chaude,,0.4176876750007068,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.283,7.375001,7.375001
+E3,partitioned_kdbtree_index,partitionnement + index,1,3,chaude,,0.32081773600020824,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.205,7.375001,7.375001
+E3,partitioned_kdbtree_index,partitionnement + index,1,4,chaude,,0.41486447700026474,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.256,7.375001,7.375001
+E3,partitioned_kdbtree_index,partitionnement + index,1,5,chaude,,0.33654524399935326,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.217,7.375001,7.375001
+E3,partitioned_quadtree_index,partitionnement + index,1,1,froide,,0.3943147220006722,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.237,7.375001,7.375001
+E3,partitioned_quadtree_index,partitionnement + index,1,2,chaude,,0.33999193999989075,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.204,7.375001,7.375001
+E3,partitioned_quadtree_index,partitionnement + index,1,3,chaude,,0.3614572760006922,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.241,7.375001,7.375001
+E3,partitioned_quadtree_index,partitionnement + index,1,4,chaude,,0.355121464000149,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.228,7.375001,7.375001
+E3,partitioned_quadtree_index,partitionnement + index,1,5,chaude,,0.397274524999375,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.241,7.375001,7.375001
+E3,partitioned_kdbtree_noindex,partitionnement sans index,1,1,froide,,0.7277708370002074,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.596,7.375001,7.375001
+E3,partitioned_kdbtree_noindex,partitionnement sans index,1,2,chaude,,0.7633147739998094,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.601,7.375001,7.375001
+E3,partitioned_kdbtree_noindex,partitionnement sans index,1,3,chaude,,0.7204724229995918,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.569,7.375001,7.375001
+E3,partitioned_kdbtree_noindex,partitionnement sans index,1,4,chaude,,0.8535536449999199,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.697,7.375001,7.375001
+E3,partitioned_kdbtree_noindex,partitionnement sans index,1,5,chaude,,0.6887658489995374,2076,-90522864900078071481,"polygones subdivisés, ST_Contains",4,6,7,0.556,7.375001,7.375001
+E3,broadcast_index_on_polygons,diffusion + index,10,1,froide,polygons,0.5988800459999766,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",3,3,3,0.181,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,10,2,chaude,polygons,0.6743279219999749,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",3,3,3,0.212,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,10,3,chaude,polygons,0.613152569999329,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",3,3,3,0.108,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,10,4,chaude,polygons,0.5750543359999938,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",3,3,3,0.103,8.4e-05,8.4e-05
+E3,broadcast_index_on_polygons,diffusion + index,10,5,chaude,polygons,0.9572767850004311,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",3,3,3,0.367,8.4e-05,8.4e-05
+E3,partitioned_kdbtree_index,partitionnement + index,10,1,froide,,1.2393617460002133,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,1.021,7.696617,7.696617
+E3,partitioned_kdbtree_index,partitionnement + index,10,2,chaude,,1.000500645000102,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.861,7.696617,7.696617
+E3,partitioned_kdbtree_index,partitionnement + index,10,3,chaude,,0.9835145410006589,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.867,7.696617,7.696617
+E3,partitioned_kdbtree_index,partitionnement + index,10,4,chaude,,1.0508641220003483,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.929,7.696617,7.696617
+E3,partitioned_kdbtree_index,partitionnement + index,10,5,chaude,,1.1528686810006548,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,1.003,7.696617,7.696617
+E3,partitioned_quadtree_index,partitionnement + index,10,1,froide,,0.9747379600003114,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.811,7.696617,7.696617
+E3,partitioned_quadtree_index,partitionnement + index,10,2,chaude,,1.0014496069998131,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.889,7.696617,7.696617
+E3,partitioned_quadtree_index,partitionnement + index,10,3,chaude,,1.1680522919996292,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.899,7.696617,7.696617
+E3,partitioned_quadtree_index,partitionnement + index,10,4,chaude,,1.1290165459995478,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.861,7.696617,7.696617
+E3,partitioned_quadtree_index,partitionnement + index,10,5,chaude,,1.0963344769998002,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,0.842,7.696617,7.696617
+E3,partitioned_kdbtree_noindex,partitionnement sans index,10,1,froide,,4.229651362999903,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,4.064,7.696617,7.696617
+E3,partitioned_kdbtree_noindex,partitionnement sans index,10,2,chaude,,4.05519428200023,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,3.932,7.696617,7.696617
+E3,partitioned_kdbtree_noindex,partitionnement sans index,10,3,chaude,,4.32952277899949,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,4.14,7.696617,7.696617
+E3,partitioned_kdbtree_noindex,partitionnement sans index,10,4,chaude,,4.042351297000096,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,3.901,7.696617,7.696617
+E3,partitioned_kdbtree_noindex,partitionnement sans index,10,5,chaude,,5.262897358999908,20760,-743060925323582214417,"polygones subdivisés, ST_Contains",4,6,7,5.137,7.696617,7.696617
+E3,broadcast_index_on_polygons,diffusion + index,50,1,froide,polygons,0.8825906810006927,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",3,3,3,0.436,8.5e-05,8.5e-05
+E3,broadcast_index_on_polygons,diffusion + index,50,2,chaude,polygons,0.8735103260005417,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",3,3,3,0.423,8.5e-05,8.5e-05
+E3,broadcast_index_on_polygons,diffusion + index,50,3,chaude,polygons,0.8287133159992663,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",3,3,3,0.355,8.5e-05,8.5e-05
+E3,broadcast_index_on_polygons,diffusion + index,50,4,chaude,polygons,0.9551677219997146,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",3,3,3,0.433,8.5e-05,8.5e-05
+E3,broadcast_index_on_polygons,diffusion + index,50,5,chaude,polygons,1.071919514000001,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",3,3,3,0.475,8.5e-05,8.5e-05
+E3,partitioned_kdbtree_index,partitionnement + index,50,1,froide,,4.02601376199982,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,3.877,8.98334,8.98334
+E3,partitioned_kdbtree_index,partitionnement + index,50,2,chaude,,4.131687253000564,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,3.992,8.98334,8.98334
+E3,partitioned_kdbtree_index,partitionnement + index,50,3,chaude,,4.0698660349999045,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,3.908,8.98334,8.98334
+E3,partitioned_kdbtree_index,partitionnement + index,50,4,chaude,,4.039602677999937,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,3.882,8.98334,8.98334
+E3,partitioned_kdbtree_index,partitionnement + index,50,5,chaude,,3.7112964799998736,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,3.565,8.98334,8.98334
+E3,partitioned_quadtree_index,partitionnement + index,50,1,froide,,3.666062368999519,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,3.451,8.98334,8.98334
+E3,partitioned_quadtree_index,partitionnement + index,50,2,chaude,,4.824601624999559,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,4.632,8.98334,8.98334
+E3,partitioned_quadtree_index,partitionnement + index,50,3,chaude,,6.55559427299977,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,6.359,8.98334,8.98334
+E3,partitioned_quadtree_index,partitionnement + index,50,4,chaude,,6.4666951580002205,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,6.247,8.98334,8.98334
+E3,partitioned_quadtree_index,partitionnement + index,50,5,chaude,,4.730814253000062,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,4.57,8.98334,8.98334
+E3,partitioned_kdbtree_noindex,partitionnement sans index,50,1,froide,,21.64088732699929,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,21.487,8.98334,8.98334
+E3,partitioned_kdbtree_noindex,partitionnement sans index,50,2,chaude,,22.066035384000315,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,21.955,8.98334,8.98334
+E3,partitioned_kdbtree_noindex,partitionnement sans index,50,3,chaude,,20.8738482560002,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,20.753,8.98334,8.98334
+E3,partitioned_kdbtree_noindex,partitionnement sans index,50,4,chaude,,19.38353283700053,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,19.272,8.98334,8.98334
+E3,partitioned_kdbtree_noindex,partitionnement sans index,50,5,chaude,,19.264967699000408,103800,-652234186336805439285,"polygones subdivisés, ST_Contains",4,6,7,19.093,8.98334,8.98334
+E4a,broadcast_points_1_partitions,partitions Spark,50,1,froide,polygons,1.070576242000243,103800,-652234186336805439285,1 partitions de points,2,2,2,0.483,0.0,0.0
+E4a,broadcast_points_1_partitions,partitions Spark,50,2,chaude,polygons,1.2069327970002632,103800,-652234186336805439285,1 partitions de points,2,2,2,0.59,0.0,0.0
+E4a,broadcast_points_1_partitions,partitions Spark,50,3,chaude,polygons,0.7802850080006465,103800,-652234186336805439285,1 partitions de points,2,2,2,0.305,0.0,0.0
+E4a,broadcast_points_1_partitions,partitions Spark,50,4,chaude,polygons,0.6807078140000158,103800,-652234186336805439285,1 partitions de points,2,2,2,0.291,0.0,0.0
+E4a,broadcast_points_1_partitions,partitions Spark,50,5,chaude,polygons,0.7650896780005496,103800,-652234186336805439285,1 partitions de points,2,2,2,0.383,0.0,0.0
+E4a,broadcast_points_4_partitions,partitions Spark,50,1,froide,polygons,1.536357532000693,103800,-652234186336805439285,4 partitions de points,3,3,6,1.115,0.000336,0.000336
+E4a,broadcast_points_4_partitions,partitions Spark,50,2,chaude,polygons,1.4361874980004359,103800,-652234186336805439285,4 partitions de points,3,3,6,0.87,0.000336,0.000336
+E4a,broadcast_points_4_partitions,partitions Spark,50,3,chaude,polygons,1.3728619450002952,103800,-652234186336805439285,4 partitions de points,3,3,6,0.916,0.000336,0.000336
+E4a,broadcast_points_4_partitions,partitions Spark,50,4,chaude,polygons,1.3145357900002637,103800,-652234186336805439285,4 partitions de points,3,3,6,0.861,0.000336,0.000336
+E4a,broadcast_points_4_partitions,partitions Spark,50,5,chaude,polygons,1.503359846999956,103800,-652234186336805439285,4 partitions de points,3,3,6,1.085,0.000336,0.000336
+E4a,broadcast_points_16_partitions,partitions Spark,50,1,froide,polygons,1.5806382819991995,103800,-652234186336805439285,16 partitions de points,3,3,18,1.12,0.001344,0.001344
+E4a,broadcast_points_16_partitions,partitions Spark,50,2,chaude,polygons,1.6527176770005099,103800,-652234186336805439285,16 partitions de points,3,3,18,1.161,0.001344,0.001344
+E4a,broadcast_points_16_partitions,partitions Spark,50,3,chaude,polygons,1.5617216629998438,103800,-652234186336805439285,16 partitions de points,3,3,18,1.049,0.001344,0.001344
+E4a,broadcast_points_16_partitions,partitions Spark,50,4,chaude,polygons,1.4653511400001662,103800,-652234186336805439285,16 partitions de points,3,3,18,0.997,0.001344,0.001344
+E4a,broadcast_points_16_partitions,partitions Spark,50,5,chaude,polygons,1.6819081820003703,103800,-652234186336805439285,16 partitions de points,3,3,18,1.139,0.001344,0.001344
+E4a,broadcast_points_64_partitions,partitions Spark,50,1,froide,polygons,2.522689096999784,103800,-652234186336805439285,64 partitions de points,3,3,66,1.817,0.005376,0.005376
+E4a,broadcast_points_64_partitions,partitions Spark,50,2,chaude,polygons,2.7554533360007554,103800,-652234186336805439285,64 partitions de points,3,3,66,1.998,0.005376,0.005376
+E4a,broadcast_points_64_partitions,partitions Spark,50,3,chaude,polygons,2.5610370340000372,103800,-652234186336805439285,64 partitions de points,3,3,66,1.899,0.005376,0.005376
+E4a,broadcast_points_64_partitions,partitions Spark,50,4,chaude,polygons,2.8185773139994126,103800,-652234186336805439285,64 partitions de points,3,3,66,2.163,0.005376,0.005376
+E4a,broadcast_points_64_partitions,partitions Spark,50,5,chaude,polygons,2.5265110289992663,103800,-652234186336805439285,64 partitions de points,3,3,66,1.833,0.005376,0.005376
+E4b,partitioned_kdbtree_numpartition_4,partitions spatiales,50,1,froide,,3.778932713999893,103800,-652234186336805439285,sedona.join.numpartition=4,4,6,12,3.623,9.21891,9.21891
+E4b,partitioned_kdbtree_numpartition_4,partitions spatiales,50,2,chaude,,4.074525758999698,103800,-652234186336805439285,sedona.join.numpartition=4,4,6,12,3.911,9.209364,9.209364
+E4b,partitioned_kdbtree_numpartition_4,partitions spatiales,50,3,chaude,,4.110738826999295,103800,-652234186336805439285,sedona.join.numpartition=4,4,6,12,3.959,9.219458,9.219458
+E4b,partitioned_kdbtree_numpartition_4,partitions spatiales,50,4,chaude,,4.1703938730006485,103800,-652234186336805439285,sedona.join.numpartition=4,4,6,12,3.998,9.199159,9.199159
+E4b,partitioned_kdbtree_numpartition_4,partitions spatiales,50,5,chaude,,4.160516789000212,103800,-652234186336805439285,sedona.join.numpartition=4,4,6,12,3.959,9.248032,9.248032
+E4b,partitioned_kdbtree_numpartition_16,partitions spatiales,50,1,froide,,3.7285080520005067,103800,-652234186336805439285,sedona.join.numpartition=16,4,6,30,3.523,9.716102,9.716102
+E4b,partitioned_kdbtree_numpartition_16,partitions spatiales,50,2,chaude,,3.6424574369993934,103800,-652234186336805439285,sedona.join.numpartition=16,4,6,30,3.419,9.552354,9.552354
+E4b,partitioned_kdbtree_numpartition_16,partitions spatiales,50,3,chaude,,3.4326161720000528,103800,-652234186336805439285,sedona.join.numpartition=16,4,6,30,3.236,9.60321,9.60321
+E4b,partitioned_kdbtree_numpartition_16,partitions spatiales,50,4,chaude,,3.5357624770003895,103800,-652234186336805439285,sedona.join.numpartition=16,4,6,30,3.308,9.516664,9.516664
+E4b,partitioned_kdbtree_numpartition_16,partitions spatiales,50,5,chaude,,3.5422275479995733,103800,-652234186336805439285,sedona.join.numpartition=16,4,6,30,3.359,9.604692,9.604692
+E4b,partitioned_kdbtree_numpartition_64,partitions spatiales,50,1,froide,,4.388840825999978,103800,-652234186336805439285,sedona.join.numpartition=64,4,6,101,3.897,10.454589,10.454589
+E4b,partitioned_kdbtree_numpartition_64,partitions spatiales,50,2,chaude,,4.8867931149998185,103800,-652234186336805439285,sedona.join.numpartition=64,4,6,98,4.372,10.324158,10.324158
+E4b,partitioned_kdbtree_numpartition_64,partitions spatiales,50,3,chaude,,4.254045409000355,103800,-652234186336805439285,sedona.join.numpartition=64,4,6,102,3.786,10.531924,10.531924
+E4b,partitioned_kdbtree_numpartition_64,partitions spatiales,50,4,chaude,,4.1069532659994366,103800,-652234186336805439285,sedona.join.numpartition=64,4,6,101,3.643,10.466597,10.466597
+E4b,partitioned_kdbtree_numpartition_64,partitions spatiales,50,5,chaude,,4.037558600999546,103800,-652234186336805439285,sedona.join.numpartition=64,4,6,103,3.594,10.511898,10.511898
+E5,no_cache,cache,50,1,froide,polygons,6.896492738000234,103800,-652234186336805439285,tout est relu et recalculé,5,5,5,6.395,8.5e-05,8.5e-05
+E5,no_cache,cache,50,2,chaude,polygons,6.4553528739998,103800,-652234186336805439285,tout est relu et recalculé,5,5,5,6.066,8.5e-05,8.5e-05
+E5,no_cache,cache,50,3,chaude,polygons,6.959435698000561,103800,-652234186336805439285,tout est relu et recalculé,5,5,5,6.521,8.5e-05,8.5e-05
+E5,no_cache,cache,50,4,chaude,polygons,6.036307443999249,103800,-652234186336805439285,tout est relu et recalculé,5,5,5,5.707,8.5e-05,8.5e-05
+E5,no_cache,cache,50,5,chaude,polygons,5.4277041149998695,103800,-652234186336805439285,tout est relu et recalculé,5,5,5,5.11,8.5e-05,8.5e-05
+E5,inputs_cached,cache,50,1,froide,polygons,0.6851171649996104,103800,-652234186336805439285,entrées en cache,3,3,3,0.262,8.5e-05,8.5e-05
+E5,inputs_cached,cache,50,2,chaude,polygons,0.7275379270004123,103800,-652234186336805439285,entrées en cache,3,3,3,0.328,8.5e-05,8.5e-05
+E5,inputs_cached,cache,50,3,chaude,polygons,1.0064960689996951,103800,-652234186336805439285,entrées en cache,3,3,3,0.484,8.5e-05,8.5e-05
+E5,inputs_cached,cache,50,4,chaude,polygons,1.119149782999557,103800,-652234186336805439285,entrées en cache,3,3,3,0.434,8.5e-05,8.5e-05
+E5,inputs_cached,cache,50,5,chaude,polygons,0.7073961059995781,103800,-652234186336805439285,entrées en cache,3,3,3,0.291,8.5e-05,8.5e-05
+E5,result_cached,cache,50,1,froide,polygons,0.942044856999928,103800,-652234186336805439285,résultat persisté (1re exécution = calcul + mise en cache),4,4,4,0.51,8.5e-05,8.5e-05
+E5,result_cached,cache,50,2,chaude,polygons,0.08707322399914119,103800,-652234186336805439285,résultat persisté (1re exécution = calcul + mise en cache),2,2,2,0.023,8.5e-05,8.5e-05
+E5,result_cached,cache,50,3,chaude,polygons,0.06439973099986673,103800,-652234186336805439285,résultat persisté (1re exécution = calcul + mise en cache),2,2,2,0.017,8.5e-05,8.5e-05
+E5,result_cached,cache,50,4,chaude,polygons,0.0691587260007509,103800,-652234186336805439285,résultat persisté (1re exécution = calcul + mise en cache),2,2,2,0.016,8.5e-05,8.5e-05
+E5,result_cached,cache,50,5,chaude,polygons,0.08754519900048763,103800,-652234186336805439285,résultat persisté (1re exécution = calcul + mise en cache),2,2,2,0.018,8.5e-05,8.5e-05

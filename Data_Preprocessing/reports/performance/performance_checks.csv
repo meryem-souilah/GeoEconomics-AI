@@ -1,0 +1,85 @@
+check,actual,expected,passed
+subdivision_same_territories,258,258,True
+subdivision_area_preserved,5.11e-15,<= 1e-6,True
+subdivision_max_vertices,256,<= 256,True
+replicated_points_x1,3806,3806,True
+replicated_points_x10,38060,38060,True
+replicated_points_x50,190300,190300,True
+plan_E1_nested_loop_no_spatial_opt_x1,BroadcastNestedLoopJoin;BroadcastExchange;Exchange;InMemoryTableScan,présent: BroadcastNestedLoopJoin / absent: BroadcastIndexJoin+RangeJoin,True
+equivalent_E1_nested_loop_no_spatial_opt_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E1_broadcast_auto_planner_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex / absent: RangeJoin,True
+equivalent_E1_broadcast_auto_planner_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E1_broadcast_index_on_polygons_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex / absent: RangeJoin,True
+indexed_side_E1_broadcast_index_on_polygons_x1,polygons,polygons,True
+equivalent_E1_broadcast_index_on_polygons_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E1_broadcast_index_on_points_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex / absent: RangeJoin,True
+indexed_side_E1_broadcast_index_on_points_x1,points,points,True
+equivalent_E1_broadcast_index_on_points_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E1_partitioned_kdbtree_index_on_points_x1,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E1_partitioned_kdbtree_index_on_points_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E1_partitioned_kdbtree_index_on_polygons_x1,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E1_partitioned_kdbtree_index_on_polygons_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E1_partitioned_quadtree_index_on_polygons_x1,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E1_partitioned_quadtree_index_on_polygons_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E2_contains_original_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex,True
+equivalent_E2_contains_original_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E2_intersects_original_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex,True
+equivalent_E2_intersects_original_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E2_contains_subdivided_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex,True
+equivalent_E2_contains_subdivided_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E2_intersects_subdivided_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex,True
+equivalent_E2_intersects_subdivided_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E3_broadcast_index_on_polygons_x1,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex / absent: RangeJoin,True
+indexed_side_E3_broadcast_index_on_polygons_x1,polygons,polygons,True
+equivalent_E3_broadcast_index_on_polygons_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E3_partitioned_kdbtree_index_x1,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_kdbtree_index_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E3_partitioned_quadtree_index_x1,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_quadtree_index_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E3_partitioned_kdbtree_noindex_x1,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_kdbtree_noindex_x1,2076 / -90522864900078071481,2076 / -90522864900078071481 (E1/nested_loop_no_spatial_opt),True
+plan_E3_broadcast_index_on_polygons_x10,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex / absent: RangeJoin,True
+indexed_side_E3_broadcast_index_on_polygons_x10,polygons,polygons,True
+equivalent_E3_broadcast_index_on_polygons_x10,20760 / -743060925323582214417,20760 / -743060925323582214417 (E3/broadcast_index_on_polygons),True
+plan_E3_partitioned_kdbtree_index_x10,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_kdbtree_index_x10,20760 / -743060925323582214417,20760 / -743060925323582214417 (E3/broadcast_index_on_polygons),True
+plan_E3_partitioned_quadtree_index_x10,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_quadtree_index_x10,20760 / -743060925323582214417,20760 / -743060925323582214417 (E3/broadcast_index_on_polygons),True
+plan_E3_partitioned_kdbtree_noindex_x10,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_kdbtree_noindex_x10,20760 / -743060925323582214417,20760 / -743060925323582214417 (E3/broadcast_index_on_polygons),True
+plan_E3_broadcast_index_on_polygons_x50,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+SpatialIndex / absent: RangeJoin,True
+indexed_side_E3_broadcast_index_on_polygons_x50,polygons,polygons,True
+equivalent_E3_broadcast_index_on_polygons_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E3_partitioned_kdbtree_index_x50,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_kdbtree_index_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E3_partitioned_quadtree_index_x50,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_quadtree_index_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E3_partitioned_kdbtree_noindex_x50,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E3_partitioned_kdbtree_noindex_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+points_partitions_1,1,1,True
+plan_E4a_broadcast_points_1_partitions_x50,BroadcastIndexJoin;SpatialIndex;Exchange;InMemoryTableScan,présent: BroadcastIndexJoin / absent: RangeJoin,True
+equivalent_E4a_broadcast_points_1_partitions_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+points_partitions_4,4,4,True
+plan_E4a_broadcast_points_4_partitions_x50,BroadcastIndexJoin;SpatialIndex;Exchange;InMemoryTableScan,présent: BroadcastIndexJoin / absent: RangeJoin,True
+equivalent_E4a_broadcast_points_4_partitions_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+points_partitions_16,16,16,True
+plan_E4a_broadcast_points_16_partitions_x50,BroadcastIndexJoin;SpatialIndex;Exchange;InMemoryTableScan,présent: BroadcastIndexJoin / absent: RangeJoin,True
+equivalent_E4a_broadcast_points_16_partitions_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+points_partitions_64,64,64,True
+plan_E4a_broadcast_points_64_partitions_x50,BroadcastIndexJoin;SpatialIndex;Exchange;InMemoryTableScan,présent: BroadcastIndexJoin / absent: RangeJoin,True
+equivalent_E4a_broadcast_points_64_partitions_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E4b_partitioned_kdbtree_numpartition_4_x50,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E4b_partitioned_kdbtree_numpartition_4_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E4b_partitioned_kdbtree_numpartition_16_x50,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E4b_partitioned_kdbtree_numpartition_16_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E4b_partitioned_kdbtree_numpartition_64_x50,RangeJoin;InMemoryTableScan,présent: RangeJoin / absent: BroadcastIndexJoin,True
+equivalent_E4b_partitioned_kdbtree_numpartition_64_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E5_no_cache_x50,BroadcastIndexJoin;SpatialIndex,présent: BroadcastIndexJoin / absent: InMemoryTableScan,True
+equivalent_E5_no_cache_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E5_inputs_cached_x50,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: BroadcastIndexJoin+InMemoryTableScan,True
+equivalent_E5_inputs_cached_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+plan_E5_result_cached_x50,BroadcastIndexJoin;SpatialIndex;InMemoryTableScan,présent: InMemoryTableScan,True
+equivalent_E5_result_cached_x50,103800 / -652234186336805439285,103800 / -652234186336805439285 (E3/broadcast_index_on_polygons),True
+equivalent_E6_rdd_kdbtree_rtree_x50,103800 / -652234186336805439285,103800 / -652234186336805439285,True
+equivalent_E6_rdd_quadtree_quadtree_x50,103800 / -652234186336805439285,103800 / -652234186336805439285,True
+equivalent_E6_rdd_kdbtree_noindex_x50,103800 / -652234186336805439285,103800 / -652234186336805439285,True

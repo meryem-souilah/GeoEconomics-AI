@@ -1,0 +1,9 @@
+zone_id,territories_intersecting,territories_fully_contained,intersecting_names
+gibraltar,5,1,"Algeria, Gibraltar, Morocco, Portugal, Spain"
+english_channel,4,2,"France, Guernsey, Jersey, United Kingdom"
+bosphorus,3,0,"Bulgaria, Greece, Turkey"
+suez,5,0,"Egypt, Israel, Jordan, Palestine, Saudi Arabia"
+bab_el_mandeb,5,0,"Djibouti, Eritrea, Ethiopia, Somaliland, Yemen"
+hormuz,3,0,"Iran, Oman, United Arab Emirates"
+malacca,4,1,"Indonesia, Malaysia, Singapore, Thailand"
+panama,1,0,Panama

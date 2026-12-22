@@ -1,0 +1,12 @@
+check,actual,expected,passed
+priority_products,511,511,True
+priority_unique,0,0,True
+flow_grain_unique,0,0,True
+flows_reconcile_with_phase07,511,511,True
+suppliers_named,11989,11989,True
+s5_lost_equals_dominant_exposure,29482659844,29482659844,True
+substituted_plus_gap_equals_lost,5,5,True
+product_status_partition,5,5,True
+alpha_zero_no_substitution,0.0,0,True
+hhi_bounds,684.6–10000.0,"[0, 10000]",True
+coverage_monotonic_in_alpha,True,True,True

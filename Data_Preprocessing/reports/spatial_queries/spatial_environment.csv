@@ -1,0 +1,9 @@
+component,version
+Apache Spark,4.0.1
+Apache Sedona (Python),1.9.1
+Apache Sedona (JAR),sedona-spark-shaded-4.0_2.13-2.0.0-SNAPSHOT.jar
+Spark master,local[1]
+spark.driver.memory,1536m
+sedona.global.index,(défaut)
+sedona.join.gridtype,(défaut)
+spark.sql.autoBroadcastJoinThreshold,10485760b

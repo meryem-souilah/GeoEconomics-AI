@@ -1,0 +1,10 @@
+scope,metric,matched,total,coverage_pct
+distance_reference,both_country_keys_mapped,48841.0,50176.0,97.33936543367346
+trade,both_country_keys_mapped,10328229.0,10580049.0,97.61985979460019
+trade_value_usd,both_country_keys_mapped,21896747621016.0,22833026180541.0,95.8994547979675
+bilateral,distance_key_available,27737.0,29875.0,92.84351464435146
+bilateral_value_usd,distance_value_available,21808415533776.0,22833026180541.0,95.51259373740741
+trading_entities,has_wgi,205.0,226.0,90.70796460176992
+trading_entities,has_wdi,208.0,226.0,92.03539823008849
+trading_entities,has_natural_earth,221.0,226.0,97.78761061946902
+trading_entities,has_wpi,176.0,226.0,77.87610619469027

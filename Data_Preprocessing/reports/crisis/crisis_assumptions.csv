@@ -1,0 +1,9 @@
+id,assumption,value
+H1,"Flux de référence BACI 2024, 511 produits prioritaires",2024
+H2,Fraction perdue des livraisons d'un fournisseur touché,d=1.0 ; mer Rouge d=0.5
+H3,Capacité de substitution = alpha × exportations vers marchés tiers,alpha=0.1
+H4,Réallocation dans l'ordre du classement équilibré phase 08,score complet uniquement
+H5,Fournisseur touché exclu comme substitut,—
+H6,"Capacités indépendantes par produit, pas de concurrence des autres importateurs",—
+H7,Distance CEPII pondérée ; contexte portuaire phase 09,—
+H8,Fournisseurs du corridor mer Rouge–Suez,"Eastern Asia;South-Eastern Asia;Southern Asia;Australia and New Zealand;Melanesia;Micronesia;Polynesia;Eastern Africa + SAU,ARE,QAT,KWT,BHR,OMN,IRQ,IRN,YEM,JOR,DJI,ERI,SDN + BACI_490"

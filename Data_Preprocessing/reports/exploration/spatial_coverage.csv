@@ -1,0 +1,6 @@
+scope,metric,matched,total,coverage_pct
+world,trading_entities_with_geometry,221.0,226.0,97.78761061946902
+world,imports_value_with_geometry,22472954422762.0,22833026180541.0,98.42302218316614
+world,exports_value_with_geometry,22255909605468.0,22833026180541.0,97.47244815247119
+MAR,partners_with_sedona_distance,201.0,203.0,99.01477832512315
+MAR,imports_with_sedona_distance,94935039146.0,95101250166.0,99.82522730278532

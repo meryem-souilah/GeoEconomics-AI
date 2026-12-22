@@ -1,0 +1,7 @@
+scope,metric,matched,total,coverage_pct
+case_trade_partners,imports_usd_from_partners_with_spatially_assigned_port,90591260162.0,95101250166.0,95.25769640659006
+case_trade_partners,exports_usd_from_partners_with_spatially_assigned_port,57208749923.0,59854889957.0,95.57907459874875
+case_trade_partners,partners_with_spatially_assigned_port,159.0,203.0,78.32512315270937
+phase08_shortlist,shortlisted_suppliers_with_spatially_assigned_port,59.0,69.0,85.5072463768116
+phase08_shortlist,shortlist_positions_from_suppliers_with_port,2217.0,2549.0,86.9752844252648
+phase08_shortlist,shortlisted_suppliers_with_port_within_2000km,12.0,69.0,17.391304347826086

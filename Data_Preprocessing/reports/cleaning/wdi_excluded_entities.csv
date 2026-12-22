@@ -1,0 +1,246 @@
+country_name,iso3,value,region,income_group,indicator_code,indicator,source_year,reference_year,temporal_gap,unit,reason
+Africa Eastern and Southern,AFE,26118713313.1174,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Africa Western and Central,AFW,18619539301.953,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Arab World,ARB,129361681031.922,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Central Europe and the Baltics,CEB,3518454429.32673,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Caribbean small states,CSS,10355831730.4183,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+East Asia & Pacific (excluding high income),EAP,137767903509.134,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Early-demographic dividend,EAR,266873417713.026,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+East Asia & Pacific,EAS,499017989236.135,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Europe & Central Asia (excluding high income),ECA,36773647293.4961,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Europe & Central Asia,ECS,79146251555.6426,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Euro area,EMU,163191280264.665,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+European Union,EUU,201910057103.129,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+"Fragility, Conflict, and Violence (FCV) situations",FCV,16265956851.8422,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+High income,HIC,916898972894.976,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Heavily indebted poor countries (HIPC),HPC,47353636748.9829,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+IBRD only,IBD,385149747007.084,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+IDA & IBRD total,IBT,517393471833.093,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+IDA total,IDA,68598210442.6032,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+IDA blend,IDB,14806861926.0889,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+IDA only,IDX,53791348516.5143,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Not classified,INX,,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,absent_from_metadata
+Latin America & Caribbean (excluding high income),LAC,162802233844.135,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Latin America & Caribbean,LCN,225379296124.878,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Least developed countries: UN classification,LDC,37426854113.8787,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Low income,LIC,19200569074.2063,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Lower middle income,LMC,113545607762.017,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Low & middle income,LMY,463130348953.931,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Late-demographic dividend,LTE,207240737012.818,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,189904743223.641,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Middle income,MIC,443929779879.725,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,51186039234.2101,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+North America,NAC,311754382521.201,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+OECD members,OED,590149857430.088,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Other small states,OSS,-4482157690.43101,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Pre-demographic dividend,PRE,24105870178.7087,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Pacific island small states,PSS,333693922.604012,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Post-demographic dividend,PST,832960582070.785,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+South Asia,SAS,30088406572.3395,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Sub-Saharan Africa (excluding high income),SSA,44512118500.6159,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Sub-Saharan Africa,SSF,44738252615.0704,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Small states,SST,6207367962.59127,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+East Asia & Pacific (IDA & IBRD countries),TEA,137814390050.995,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Europe & Central Asia (IDA & IBRD countries),TEC,64992900356.9548,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Latin America & the Caribbean (IDA & IBRD countries),TLA,188735659717.66,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,51023862520.0729,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+South Asia (IDA & IBRD),TSA,30088406572.3395,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Sub-Saharan Africa (IDA & IBRD countries),TSS,44738252615.0704,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Upper middle income,UMC,330384172117.708,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+World,WLD,1380029321848.91,,,BX.KLT.DINV.CD.WD,fdi,2024,2024,0,current USD,aggregate_or_unclassified
+Africa Eastern and Southern,AFE,4.77085731915833,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Africa Western and Central,AFW,3.60804426950566,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Arab World,ARB,2.30890057183498,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Central Europe and the Baltics,CEB,2.75760909424278,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Caribbean small states,CSS,2.73620751873312,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+East Asia & Pacific (excluding high income),EAP,2.18151273615188,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Early-demographic dividend,EAR,3.29589662451998,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+East Asia & Pacific,EAS,2.27673550782623,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Europe & Central Asia (excluding high income),ECA,3.48974086026953,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Europe & Central Asia,ECS,2.77406987275873,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Euro area,EMU,2.2564981433876,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+European Union,EUU,2.43531202435314,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+"Fragility, Conflict, and Violence (FCV) situations",FCV,5.5176490719043,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+High income,HIC,2.38158383281173,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Heavily indebted poor countries (HIPC),HPC,4.60621098127101,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+IBRD only,IBD,3.54713144937456,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+IDA & IBRD total,IBT,3.62109273885843,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+IDA total,IDA,3.76555825770114,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+IDA blend,IDB,3.45053028131018,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+IDA only,IDX,4.13469278078272,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Not classified,INX,,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,absent_from_metadata
+Latin America & Caribbean (excluding high income),LAC,4.10143339690434,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Latin America & Caribbean,LCN,3.62770736940927,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Least developed countries: UN classification,LDC,4.68688278988125,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Low income,LIC,7.91416611716343,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Lower middle income,LMC,4.62473841057141,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Low & middle income,LMY,3.76555825770114,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Late-demographic dividend,LTE,2.90379501424777,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2.12615766885025,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Middle income,MIC,3.48974086026953,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,4.04611455313434,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+North America,NAC,2.6655545188319,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+OECD members,OED,2.76583948350075,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Other small states,OSS,2.08742660145219,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Pre-demographic dividend,PRE,4.19081721344523,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Pacific island small states,PSS,2.45545072159027,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Post-demographic dividend,PST,2.43531202435314,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+South Asia,SAS,2.76131569624097,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Sub-Saharan Africa (excluding high income),SSA,4.36115246518962,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Sub-Saharan Africa,SSF,4.30009584697999,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Small states,SST,2.34358922540365,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+East Asia & Pacific (IDA & IBRD countries),TEA,2.20662023268445,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Europe & Central Asia (IDA & IBRD countries),TEC,3.64017491828575,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Latin America & the Caribbean (IDA & IBRD countries),TLA,3.73155504334729,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,3.32890533415537,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+South Asia (IDA & IBRD),TSA,2.76131569624097,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Sub-Saharan Africa (IDA & IBRD countries),TSS,4.30009584697999,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Upper middle income,UMC,3.19724705621909,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+World,WLD,3.06587783058698,,,FP.CPI.TOTL.ZG,inflation,2024,2024,0,annual %,aggregate_or_unclassified
+Africa Eastern and Southern,AFE,2.61818181818182,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Africa Western and Central,AFW,2.47333333333333,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Arab World,ARB,2.79375,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Central Europe and the Baltics,CEB,3.35454545454545,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Caribbean small states,CSS,2.6,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+East Asia & Pacific (excluding high income),EAP,2.95833333333333,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Early-demographic dividend,EAR,2.74651162790698,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+East Asia & Pacific,EAS,3.3,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Europe & Central Asia (excluding high income),ECA,2.72,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Europe & Central Asia,ECS,3.32391304347826,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Euro area,EMU,3.63333333333333,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+European Union,EUU,3.61851851851852,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2.32352941176471,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+High income,HIC,3.525,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Heavily indebted poor countries (HIPC),HPC,2.42916666666667,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+IBRD only,IBD,2.86111111111111,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+IDA & IBRD total,IBT,2.69255319148936,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+IDA total,IDA,2.465,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+IDA blend,IDB,2.4875,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+IDA only,IDX,2.459375,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Not classified,INX,,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,absent_from_metadata
+Latin America & Caribbean (excluding high income),LAC,2.63529411764706,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Latin America & Caribbean,LCN,2.692,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Least developed countries: UN classification,LDC,2.42083333333333,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Low income,LIC,2.36428571428571,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Lower middle income,LMC,2.56071428571429,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Low & middle income,LMY,2.64578313253012,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Late-demographic dividend,LTE,3.01025641025641,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2.88823529411765,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Middle income,MIC,2.70289855072464,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2.36666666666667,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+North America,NAC,3.9,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+OECD members,OED,3.63421052631579,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Other small states,OSS,3.025,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Pre-demographic dividend,PRE,2.39,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Pacific island small states,PSS,2.55,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Post-demographic dividend,PST,3.60555555555556,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+South Asia,SAS,2.825,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Sub-Saharan Africa (excluding high income),SSA,2.53461538461538,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Sub-Saharan Africa,SSF,2.53461538461538,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Small states,SST,2.82,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+East Asia & Pacific (IDA & IBRD countries),TEA,2.95833333333333,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Europe & Central Asia (IDA & IBRD countries),TEC,2.835,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2.71304347826087,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2.36666666666667,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+South Asia (IDA & IBRD),TSA,2.825,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2.53461538461538,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Upper middle income,UMC,2.8,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+World,WLD,3.0,,,LP.LPI.OVRL.XQ,lpi,2022,2024,2,index 1–5,aggregate_or_unclassified
+Africa Eastern and Southern,AFE,1280236383681.18,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Africa Western and Central,AFW,763608201141.169,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Arab World,ARB,3777474089214.26,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Central Europe and the Baltics,CEB,2472470806371.33,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Caribbean small states,CSS,90804098780.8634,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+East Asia & Pacific (excluding high income),EAP,22251774457932.0,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Early-demographic dividend,EAR,15718173778503.4,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+East Asia & Pacific,EAS,32210916015419.4,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Europe & Central Asia (excluding high income),ECA,2475785060003.18,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Europe & Central Asia,ECS,29528057235898.3,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Euro area,EMU,16700039849673.1,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+European Union,EUU,19618891328430.7,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+"Fragility, Conflict, and Violence (FCV) situations",FCV,1915106812983.13,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+High income,HIC,72356539492002.3,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Heavily indebted poor countries (HIPC),HPC,1179240194536.36,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+IBRD only,IBD,40789639218940.0,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+IDA & IBRD total,IBT,43754223496031.6,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+IDA total,IDA,2964584277091.64,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+IDA blend,IDB,1141387423382.04,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+IDA only,IDX,1823196853709.6,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Not classified,INX,,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,absent_from_metadata
+Latin America & Caribbean (excluding high income),LAC,6271081556254.55,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Latin America & Caribbean,LCN,7093921828086.75,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Least developed countries: UN classification,LDC,1576211204532.23,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Low income,LIC,626515338814.635,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Lower middle income,LMC,6899146907545.29,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Low & middle income,LMY,39576966425483.6,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Late-demographic dividend,LTE,30031167756048.6,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,5137567494036.76,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Middle income,MIC,38951807360948.7,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2201538729443.66,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+North America,NAC,31577283688683.4,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+OECD members,OED,68423413244687.9,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Other small states,OSS,211462041631.322,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Pre-demographic dividend,PRE,1523831775269.06,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Pacific island small states,PSS,12366996965.177,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Post-demographic dividend,PST,63754753161463.2,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+South Asia,SAS,4363206772440.82,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Sub-Saharan Africa (excluding high income),SSA,2041615976138.05,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Sub-Saharan Africa,SSF,2043844584822.35,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Small states,SST,314676437903.416,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+East Asia & Pacific (IDA & IBRD countries),TEA,22224334106129.6,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Europe & Central Asia (IDA & IBRD countries),TEC,6176787664882.73,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Latin America & the Caribbean (IDA & IBRD countries),TLA,6760528538312.45,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2185521829443.66,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+South Asia (IDA & IBRD),TSA,4363206772440.82,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2043844584822.35,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Upper middle income,UMC,32054367480922.8,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+World,WLD,111929253908205.0,,,NY.GDP.MKTP.CD,gdp,2024,2024,0,current USD,aggregate_or_unclassified
+Africa Eastern and Southern,AFE,2.78141147697184,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Africa Western and Central,AFW,4.63113361033618,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Arab World,ARB,2.5062205948081,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Central Europe and the Baltics,CEB,2.2245956233421,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Caribbean small states,CSS,13.4148992219711,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+East Asia & Pacific (excluding high income),EAP,4.9553295194483,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Early-demographic dividend,EAR,3.92748160339818,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+East Asia & Pacific,EAS,3.7314110249628,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Europe & Central Asia (excluding high income),ECA,4.18893870793306,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Europe & Central Asia,ECS,1.84771772520386,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Euro area,EMU,1.27795155840282,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+European Union,EUU,1.43424425933647,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2.60448589522049,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+High income,HIC,2.0814122170766,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Heavily indebted poor countries (HIPC),HPC,5.15875639541427,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+IBRD only,IBD,4.46317644631615,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+IDA & IBRD total,IBT,4.45781061764619,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+IDA total,IDA,4.39020986224325,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+IDA blend,IDB,4.16348843127621,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+IDA only,IDX,4.60975719031784,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Not classified,INX,,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,absent_from_metadata
+Latin America & Caribbean (excluding high income),LAC,2.01505682769958,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Latin America & Caribbean,LCN,2.27970201122561,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Least developed countries: UN classification,LDC,3.92366387763752,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Low income,LIC,3.37625773285725,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Lower middle income,LMC,5.46431014799913,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Low & middle income,LMY,4.46028590376586,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Late-demographic dividend,LTE,4.60325179073402,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2.68176632439345,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Middle income,MIC,4.47525414170988,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2.46779894212781,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+North America,NAC,2.73606791647842,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+OECD members,OED,1.88349194354369,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Other small states,OSS,3.2324834421148,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Pre-demographic dividend,PRE,3.4991324498416,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Pacific island small states,PSS,3.66074776097614,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Post-demographic dividend,PST,1.86850270256342,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+South Asia,SAS,6.84162889899606,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Sub-Saharan Africa (excluding high income),SSA,3.63921208056146,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Sub-Saharan Africa,SSF,3.63892616217765,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Small states,SST,6.3860978555943,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+East Asia & Pacific (IDA & IBRD countries),TEA,4.955391829856,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Europe & Central Asia (IDA & IBRD countries),TEC,4.12871892856252,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2.30115526079382,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2.64903840968591,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+South Asia (IDA & IBRD),TSA,6.84162889899606,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Sub-Saharan Africa (IDA & IBRD countries),TSS,3.63892616217767,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+Upper middle income,UMC,4.25856711092329,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified
+World,WLD,2.98309191782802,,,NY.GDP.MKTP.KD.ZG,gdp_growth,2024,2024,0,annual %,aggregate_or_unclassified

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <title>pydeck</title>
+        <script src="https://api.tiles.mapbox.com/mapbox-gl-js/v1.13.0/mapbox-gl.js"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.14.0/dist/maplibre-gl.css" />
+    <script src='https://cdn.jsdelivr.net/npm/@deck.gl/jupyter-widget@~9.3.*/dist/index.js'></script>
+    <link rel="stylesheet" href=https://cdn.jsdelivr.net/npm/@deck.gl/widgets@~9.3.*/dist/stylesheet.css />
+    <style>
+    body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#deck-container {
+  width: 100vw;
+  height: 100vh;
+}
+
+#deck-container canvas {
+  z-index: 1;
+  background: none;
+}
+
+#deck-container .error_text {
+  color: red;
+  background: none;
+  position: absolute;
+  z-index: 100;
+}
+    </style>
+  </head>
+  <body>
+    <div id="deck-container">
+    </div>
+  </body>
+  <script>
+    const container = document.getElementById('deck-container');
+    const jsonInput = {
+  "description": "<div style=\"font-family:Arial,sans-serif;font-size:12px;background:rgba(255,255,255,.93);padding:8px 10px;border-radius:6px;max-width:330px\"><div style=\"font-weight:bold;font-size:13px;margin-bottom:4px\">Range query \u2014 D\u00e9troit de Gibraltar et mer d'Alboran</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(217,119,6)\"></span>Fen\u00eatre de requ\u00eate</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(185,28,28)\"></span>Port retenu par ST_Contains (n = 16)</div><div style=\"color:#475569;margin-top:6px;font-size:11px\">Sources : NGA World Port Index (Pub. 150), Natural Earth 1:10m. CRS : WGS84 (EPSG:4326). Traitement : Apache Sedona.</div></div>",
+  "initialViewState": {
+    "latitude": 36.0,
+    "longitude": -4.75,
+    "zoom": 5.3
+  },
+  "layers": [
+    {
+      "@@type": "GeoJsonLayer",
+      "autoHighlight": true,
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            -7.5,
+            34.5
+          ],
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  -7.5,
+                  34.5
+                ],
+                [
+                  -7.5,
+                  37.5
+                ],
+                [
+                  -2.0,
+                  37.5
+                ],
+                [
+                  -2.0,
+                  34.5
+                ],
+                [
+                  -7.5,
+                  34.5
+                ]
+              ]
+            ],
+            "type": "Polygon"
+          },
+          "strategic_role": "Acc\u00e8s Atlantique\u2013M\u00e9diterran\u00e9e, fa\u00e7ade nord du Maroc",
+          "zone_name": "D\u00e9troit de Gibraltar et mer d'Alboran"
+        }
+      ],
+      "extruded": true,
+      "getElevation": 0,
+      "getFillColor": "@@=[217, 119, 6, 40]",
+      "getLineColor": "@@=[217, 119, 6, 255]",
+      "getLineWidth": 3,
+      "id": "e67fbb94-236a-4b8a-89d8-1a0e86fcc9b6",
+      "opacity": 0.4,
+      "pickable": true,
+      "stroked": true
+    },
+    {
+      "@@type": "ScatterplotLayer",
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            -7.4,
+            37.183333
+          ],
+          "geometry": {
+            "coordinates": [
+              -7.4,
+              37.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vila Real De S Antonio",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.816667,
+            35.783333
+          ],
+          "geometry": {
+            "coordinates": [
+              -5.816667,
+              35.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Tanger",
+          "source_country_name": "Morocco"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.316667,
+            35.9
+          ],
+          "geometry": {
+            "coordinates": [
+              -5.316667,
+              35.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Ceuta",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.3,
+            36.533333
+          ],
+          "geometry": {
+            "coordinates": [
+              -6.3,
+              36.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Cadiz",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.95,
+            37.25
+          ],
+          "geometry": {
+            "coordinates": [
+              -6.95,
+              37.25
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Huelva",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.433333,
+            36.133333
+          ],
+          "geometry": {
+            "coordinates": [
+              -5.433333,
+              36.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Algeciras",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.516667,
+            36.75
+          ],
+          "geometry": {
+            "coordinates": [
+              -3.516667,
+              36.75
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Motril",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.466667,
+            36.833333
+          ],
+          "geometry": {
+            "coordinates": [
+              -2.466667,
+              36.833333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Almeria",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.033333,
+            36.733333
+          ],
+          "geometry": {
+            "coordinates": [
+              -3.033333,
+              36.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Adra",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.333333,
+            36.616667
+          ],
+          "geometry": {
+            "coordinates": [
+              -6.333333,
+              36.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Rota",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.0,
+            37.366667
+          ],
+          "geometry": {
+            "coordinates": [
+              -6.0,
+              37.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Sevilla",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.416667,
+            36.716667
+          ],
+          "geometry": {
+            "coordinates": [
+              -4.416667,
+              36.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Malaga",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.35,
+            36.133333
+          ],
+          "geometry": {
+            "coordinates": [
+              -5.35,
+              36.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Europa Point",
+          "source_country_name": "Gibraltar"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.916667,
+            35.25
+          ],
+          "geometry": {
+            "coordinates": [
+              -3.916667,
+              35.25
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Port D Al Hoceima",
+          "source_country_name": "Morocco"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.933333,
+            35.283333
+          ],
+          "geometry": {
+            "coordinates": [
+              -2.933333,
+              35.283333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Port Nador",
+          "source_country_name": "Morocco"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.516667,
+            35.9
+          ],
+          "geometry": {
+            "coordinates": [
+              -5.516667,
+              35.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Tangier-Mediterranean",
+          "source_country_name": "Morocco"
+        }
+      ],
+      "filled": true,
+      "getFillColor": "@@=[185, 28, 28, 220]",
+      "getPosition": "@@=coordinate_array_sedona",
+      "getRadius": 1,
+      "id": "987d0039-72ea-4d75-9eeb-cde023e8bf10",
+      "opacity": 0.8,
+      "pickable": true,
+      "radiusMaxPixels": 12,
+      "radiusMinPixels": 4,
+      "radiusScale": 1
+    }
+  ],
+  "mapProvider": "carto",
+  "mapStyle": "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json",
+  "views": [
+    {
+      "@@type": "MapView",
+      "controller": true
+    }
+  ]
+};
+    const tooltip = true;
+    const customLibraries = null;
+    const configuration = null;
+
+    const deckInstance = createDeck({
+                  container,
+      jsonInput,
+      tooltip,
+      customLibraries,
+      configuration,
+          });
+
+  </script>
+</html>

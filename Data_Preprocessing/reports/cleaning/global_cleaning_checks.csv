@@ -1,0 +1,35 @@
+dataset,check,observed,expected,passed
+BACI,row_reconciliation,True,True,True
+BACI,years,2024-2024,2024-2024,True
+BACI,conflicting_keys,0,0,True
+BACI,invalid_key_or_value_rows,0,0,True
+BACI,profiled_2024_row_count,10580049,10580049,True
+BACI,trade_value_preserved,22833026180.541225,22833026180.541115,True
+wgi,duplicate_key_rows,0,0,True
+WGI,dimensions,6,6,True
+WGI,missing_scores,0,0,True
+WGI,invalid_keys,0,0,True
+wdi,duplicate_key_rows,0,0,True
+WDI,row_reconciliation,1330,1330,True
+WDI,source_year_not_future,2024,<=2024,True
+geodist,duplicate_key_rows,0,0,True
+GeoDist,missing_primary_distance,0,0,True
+GeoDist,valid_keys,0,0,True
+natural_earth,duplicate_key_rows,0,0,True
+Natural Earth,invalid_geometries_after,0,0,True
+Natural Earth,unrepaired_geometries,0,0,True
+wpi_source_oid,duplicate_key_rows,0,0,True
+wpi_sites,duplicate_key_rows,0,0,True
+WPI,invalid_coordinates,0,0,True
+WPI,source_records_preserved,3807,3807,True
+WPI,site_unique_key,3806,3806,True
+BACI,parquet_readback_count,10580049,10580049,True
+WGI,parquet_readback_count,1281,1281,True
+WDI,parquet_readback_count,1085,1085,True
+GeoDist,parquet_readback_count,50176,50176,True
+Natural Earth,geometry_valid_and_epsg4326,"True, EPSG:4326","True, EPSG:4326",True
+Natural Earth,parquet_readback_count,258,258,True
+WPI records,geometry_valid_and_epsg4326,"True, EPSG:4326","True, EPSG:4326",True
+WPI records,parquet_readback_count,3807,3807,True
+WPI sites,geometry_valid_and_epsg4326,"True, EPSG:4326","True, EPSG:4326",True
+WPI sites,parquet_readback_count,3806,3806,True

@@ -1,0 +1,239 @@
+baci_country_code,iso3_source,country_name,country_key,country_key_status
+4,AFG,Afghanistan,AFG,iso3
+8,ALB,Albania,ALB,iso3
+12,DZA,Algeria,DZA,iso3
+16,ASM,American Samoa,ASM,iso3
+20,AND,Andorra,AND,iso3
+24,AGO,Angola,AGO,iso3
+28,ATG,Antigua and Barbuda,ATG,iso3
+31,AZE,Azerbaijan,AZE,iso3
+32,ARG,Argentina,ARG,iso3
+36,AUS,Australia,AUS,iso3
+40,AUT,Austria,AUT,iso3
+44,BHS,Bahamas,BHS,iso3
+48,BHR,Bahrain,BHR,iso3
+50,BGD,Bangladesh,BGD,iso3
+51,ARM,Armenia,ARM,iso3
+52,BRB,Barbados,BRB,iso3
+56,BEL,Belgium,BEL,iso3
+58,BEL,Belgium-Luxembourg (...1998),BEL,iso3
+60,BMU,Bermuda,BMU,iso3
+64,BTN,Bhutan,BTN,iso3
+68,BOL,Bolivia (Plurinational State of),BOL,iso3
+70,BIH,Bosnia Herzegovina,BIH,iso3
+72,BWA,Botswana,BWA,iso3
+76,BRA,Brazil,BRA,iso3
+84,BLZ,Belize,BLZ,iso3
+86,IOT,Br. Indian Ocean Terr.,IOT,iso3
+90,SLB,Solomon Isds,SLB,iso3
+92,VGB,Br. Virgin Isds,VGB,iso3
+96,BRN,Brunei Darussalam,BRN,iso3
+100,BGR,Bulgaria,BGR,iso3
+104,MMR,Myanmar,MMR,iso3
+108,BDI,Burundi,BDI,iso3
+112,BLR,Belarus,BLR,iso3
+116,KHM,Cambodia,KHM,iso3
+120,CMR,Cameroon,CMR,iso3
+124,CAN,Canada,CAN,iso3
+132,CPV,Cabo Verde,CPV,iso3
+136,CYM,Cayman Isds,CYM,iso3
+140,CAF,Central African Rep.,CAF,iso3
+144,LKA,Sri Lanka,LKA,iso3
+148,TCD,Chad,TCD,iso3
+152,CHL,Chile,CHL,iso3
+156,CHN,China,CHN,iso3
+162,CXR,Christmas Isds,CXR,iso3
+166,CCK,Cocos Isds,CCK,iso3
+170,COL,Colombia,COL,iso3
+174,COM,Comoros,COM,iso3
+175,MYT,Mayotte (Overseas France),MYT,iso3
+178,COG,Congo,COG,iso3
+180,COD,Dem. Rep. of the Congo,COD,iso3
+184,COK,Cook Isds,COK,iso3
+188,CRI,Costa Rica,CRI,iso3
+191,HRV,Croatia,HRV,iso3
+192,CUB,Cuba,CUB,iso3
+196,CYP,Cyprus,CYP,iso3
+200,CSK,Czechoslovakia (...1992),,unresolved
+203,CZE,Czechia,CZE,iso3
+204,BEN,Benin,BEN,iso3
+208,DNK,Denmark,DNK,iso3
+212,DMA,Dominica,DMA,iso3
+214,DOM,Dominican Rep.,DOM,iso3
+218,ECU,Ecuador,ECU,iso3
+222,SLV,El Salvador,SLV,iso3
+226,GNQ,Equatorial Guinea,GNQ,iso3
+231,ETH,Ethiopia,ETH,iso3
+232,ERI,Eritrea,ERI,iso3
+233,EST,Estonia,EST,iso3
+238,FLK,Falkland Isds (Malvinas),FLK,iso3
+242,FJI,Fiji,FJI,iso3
+246,FIN,Finland,FIN,iso3
+251,FRA,France,FRA,iso3
+258,PYF,French Polynesia,PYF,iso3
+260,ATF,Fr. South Antarctic Terr.,ATF,iso3
+262,DJI,Djibouti,DJI,iso3
+266,GAB,Gabon,GAB,iso3
+268,GEO,Georgia,GEO,iso3
+270,GMB,Gambia,GMB,iso3
+275,PSE,State of Palestine,PSE,iso3
+276,DEU,Germany,DEU,iso3
+278,DDR,Dem. Rep. of Germany (...1990),,unresolved
+280,DEU,Fed. Rep. of Germany (...1990),DEU,iso3
+288,GHA,Ghana,GHA,iso3
+292,GIB,Gibraltar,GIB,iso3
+296,KIR,Kiribati,KIR,iso3
+300,GRC,Greece,GRC,iso3
+304,GRL,Greenland,GRL,iso3
+308,GRD,Grenada,GRD,iso3
+316,GUM,Guam,GUM,iso3
+320,GTM,Guatemala,GTM,iso3
+324,GIN,Guinea,GIN,iso3
+328,GUY,Guyana,GUY,iso3
+332,HTI,Haiti,HTI,iso3
+340,HND,Honduras,HND,iso3
+344,HKG,"China, Hong Kong SAR",HKG,iso3
+348,HUN,Hungary,HUN,iso3
+352,ISL,Iceland,ISL,iso3
+360,IDN,Indonesia,IDN,iso3
+364,IRN,Iran,IRN,iso3
+368,IRQ,Iraq,IRQ,iso3
+372,IRL,Ireland,IRL,iso3
+376,ISR,Israel,ISR,iso3
+380,ITA,Italy,ITA,iso3
+384,CIV,CÃ´te d'Ivoire,CIV,iso3
+388,JAM,Jamaica,JAM,iso3
+392,JPN,Japan,JPN,iso3
+398,KAZ,Kazakhstan,KAZ,iso3
+400,JOR,Jordan,JOR,iso3
+404,KEN,Kenya,KEN,iso3
+408,PRK,Dem. People's Rep. of Korea,PRK,iso3
+410,KOR,Rep. of Korea,KOR,iso3
+414,KWT,Kuwait,KWT,iso3
+417,KGZ,Kyrgyzstan,KGZ,iso3
+418,LAO,Lao People's Dem. Rep.,LAO,iso3
+422,LBN,Lebanon,LBN,iso3
+426,LSO,Lesotho,LSO,iso3
+428,LVA,Latvia,LVA,iso3
+430,LBR,Liberia,LBR,iso3
+434,LBY,Libya,LBY,iso3
+440,LTU,Lithuania,LTU,iso3
+442,LUX,Luxembourg,LUX,iso3
+446,MAC,"China, Macao SAR",MAC,iso3
+450,MDG,Madagascar,MDG,iso3
+454,MWI,Malawi,MWI,iso3
+458,MYS,Malaysia,MYS,iso3
+462,MDV,Maldives,MDV,iso3
+466,MLI,Mali,MLI,iso3
+470,MLT,Malta,MLT,iso3
+478,MRT,Mauritania,MRT,iso3
+480,MUS,Mauritius,MUS,iso3
+484,MEX,Mexico,MEX,iso3
+490,S19,"Other Asia, nes",,unresolved
+496,MNG,Mongolia,MNG,iso3
+498,MDA,Rep. of Moldova,MDA,iso3
+499,MNE,Montenegro,MNE,iso3
+500,MSR,Montserrat,MSR,iso3
+504,MAR,Morocco,MAR,iso3
+508,MOZ,Mozambique,MOZ,iso3
+512,OMN,Oman,OMN,iso3
+516,NAM,Namibia,NAM,iso3
+520,NRU,Nauru,NRU,iso3
+524,NPL,Nepal,NPL,iso3
+528,NLD,Netherlands,NLD,iso3
+530,ANT,Netherlands Antilles (...2010),,unresolved
+531,CUW,CuraÃ§ao,CUW,iso3
+533,ABW,Aruba,ABW,iso3
+534,SXM,Saint Maarten,SXM,iso3
+535,BES,Bonaire,BES,iso3
+540,NCL,New Caledonia,NCL,iso3
+548,VUT,Vanuatu,VUT,iso3
+554,NZL,New Zealand,NZL,iso3
+558,NIC,Nicaragua,NIC,iso3
+562,NER,Niger,NER,iso3
+566,NGA,Nigeria,NGA,iso3
+570,NIU,Niue,NIU,iso3
+574,NFK,Norfolk Isds,NFK,iso3
+579,NOR,Norway,NOR,iso3
+580,MNP,N. Mariana Isds,MNP,iso3
+583,FSM,FS Micronesia,FSM,iso3
+584,MHL,Marshall Isds,MHL,iso3
+585,PLW,Palau,PLW,iso3
+586,PAK,Pakistan,PAK,iso3
+591,PAN,Panama,PAN,iso3
+598,PNG,Papua New Guinea,PNG,iso3
+600,PRY,Paraguay,PRY,iso3
+604,PER,Peru,PER,iso3
+608,PHL,Philippines,PHL,iso3
+612,PCN,Pitcairn,PCN,iso3
+616,POL,Poland,POL,iso3
+620,PRT,Portugal,PRT,iso3
+624,GNB,Guinea-Bissau,GNB,iso3
+626,TLS,Timor-Leste,TLS,iso3
+634,QAT,Qatar,QAT,iso3
+642,ROU,Romania,ROU,iso3
+643,RUS,Russian Federation,RUS,iso3
+646,RWA,Rwanda,RWA,iso3
+652,BLM,Saint BarthÃ©lemy,BLM,iso3
+654,SHN,Saint Helena,SHN,iso3
+659,KNA,Saint Kitts and Nevis,KNA,iso3
+660,AIA,Anguilla,AIA,iso3
+662,LCA,Saint Lucia,LCA,iso3
+666,SPM,Saint Pierre and Miquelon,SPM,iso3
+670,VCT,Saint Vincent and the Grenadines,VCT,iso3
+674,SMR,San Marino,SMR,iso3
+678,STP,Sao Tome and Principe,STP,iso3
+682,SAU,Saudi Arabia,SAU,iso3
+686,SEN,Senegal,SEN,iso3
+688,SRB,Serbia,SRB,iso3
+690,SYC,Seychelles,SYC,iso3
+694,SLE,Sierra Leone,SLE,iso3
+697,R20,"Europe EFTA, nes",,unresolved
+699,IND,India,IND,iso3
+702,SGP,Singapore,SGP,iso3
+703,SVK,Slovakia,SVK,iso3
+704,VNM,Viet Nam,VNM,iso3
+705,SVN,Slovenia,SVN,iso3
+706,SOM,Somalia,SOM,iso3
+710,ZAF,South Africa,ZAF,iso3
+711,ZA1,Southern African Customs Union (...1999),,unresolved
+716,ZWE,Zimbabwe,ZWE,iso3
+724,ESP,Spain,ESP,iso3
+728,SSD,South Sudan,SSD,iso3
+729,SDN,Sudan,SDN,iso3
+736,SDN,Sudan (...2011),SDN,iso3
+740,SUR,Suriname,SUR,iso3
+748,SWZ,Eswatini,SWZ,iso3
+752,SWE,Sweden,SWE,iso3
+757,CHE,Switzerland,CHE,iso3
+760,SYR,Syria,SYR,iso3
+762,TJK,Tajikistan,TJK,iso3
+764,THA,Thailand,THA,iso3
+768,TGO,Togo,TGO,iso3
+772,TKL,Tokelau,TKL,iso3
+776,TON,Tonga,TON,iso3
+780,TTO,Trinidad and Tobago,TTO,iso3
+784,ARE,United Arab Emirates,ARE,iso3
+788,TUN,Tunisia,TUN,iso3
+792,TUR,TÃ¼rkiye,TUR,iso3
+795,TKM,Turkmenistan,TKM,iso3
+796,TCA,Turks and Caicos Isds,TCA,iso3
+798,TUV,Tuvalu,TUV,iso3
+800,UGA,Uganda,UGA,iso3
+804,UKR,Ukraine,UKR,iso3
+807,MKD,North Macedonia,MKD,iso3
+810,SUN,USSR (...1990),,unresolved
+818,EGY,Egypt,EGY,iso3
+826,GBR,United Kingdom,GBR,iso3
+834,TZA,United Rep. of Tanzania,TZA,iso3
+842,USA,USA,USA,iso3
+849,PUS,US Misc. Pacific Isds,,unresolved
+854,BFA,Burkina Faso,BFA,iso3
+858,URY,Uruguay,URY,iso3
+860,UZB,Uzbekistan,UZB,iso3
+862,VEN,Venezuela,VEN,iso3
+876,WLF,Wallis and Futuna Isds,WLF,iso3
+882,WSM,Samoa,WSM,iso3
+887,YEM,Yemen,YEM,iso3
+891,SCG,Serbia and Montenegro (...2005),,unresolved
+894,ZMB,Zambia,ZMB,iso3

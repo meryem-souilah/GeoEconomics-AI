@@ -1,0 +1,6 @@
+identifier,total_entities,missing_codes,valid_format,unique_codes,duplicate_rows,coverage_percentage
+ISO_A3,258,22,236,236,0,91.4729
+ISO_A3_EH,258,14,244,238,10,94.5736
+ADM0_A3,258,0,258,258,0,100.0
+SOV_A3,258,0,197,197,0,76.3566
+WB_A3,258,44,214,213,2,82.9457

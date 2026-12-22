@@ -1,0 +1,7 @@
+quality_check,anomalies
+missing_latitude,0
+missing_longitude,0
+invalid_latitude,0
+invalid_longitude,0
+null_island_coordinates,0
+duplicate_coordinate_rows,22

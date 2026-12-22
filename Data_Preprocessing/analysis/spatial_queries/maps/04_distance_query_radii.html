@@ -1,0 +1,7571 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <title>pydeck</title>
+        <script src="https://api.tiles.mapbox.com/mapbox-gl-js/v1.13.0/mapbox-gl.js"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.14.0/dist/maplibre-gl.css" />
+    <script src='https://cdn.jsdelivr.net/npm/@deck.gl/jupyter-widget@~9.3.*/dist/index.js'></script>
+    <link rel="stylesheet" href=https://cdn.jsdelivr.net/npm/@deck.gl/widgets@~9.3.*/dist/stylesheet.css />
+    <style>
+    body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#deck-container {
+  width: 100vw;
+  height: 100vh;
+}
+
+#deck-container canvas {
+  z-index: 1;
+  background: none;
+}
+
+#deck-container .error_text {
+  color: red;
+  background: none;
+  position: absolute;
+  z-index: 100;
+}
+    </style>
+  </head>
+  <body>
+    <div id="deck-container">
+    </div>
+  </body>
+  <script>
+    const container = document.getElementById('deck-container');
+    const jsonInput = {
+  "description": "<div style=\"font-family:Arial,sans-serif;font-size:12px;background:rgba(255,255,255,.93);padding:8px 10px;border-radius:6px;max-width:330px\"><div style=\"font-weight:bold;font-size:13px;margin-bottom:4px\">Distance query \u2014 ports \u00e9trangers autour de Tangier-Mediterranean</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(51,65,85)\"></span>Cercles g\u00e9od\u00e9siques 500 / 1000 / 2000 km (ST_Buffer sph\u00e9ro\u00efde)</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(185,28,28)\"></span>Port \u00e9tranger 0\u2013500 km (n = 30)</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(234,88,12)\"></span>Port \u00e9tranger 500\u20131000 km (n = 39)</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(217,119,6)\"></span>Port \u00e9tranger 1000\u20132000 km (n = 341)</div><div><span style=\"display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;background:rgb(29,78,216)\"></span>Port de r\u00e9f\u00e9rence : Tangier-Mediterranean</div><div style=\"color:#475569;margin-top:6px;font-size:11px\">Distances g\u00e9od\u00e9siques WGS84 (ST_DWithin / ST_DistanceSpheroid), pas des distances maritimes. Sources : NGA World Port Index (Pub. 150), Natural Earth 1:10m. CRS : WGS84 (EPSG:4326). Traitement : Apache Sedona.</div></div>",
+  "initialViewState": {
+    "latitude": 35.9,
+    "longitude": -5.516667,
+    "zoom": 3.4
+  },
+  "layers": [
+    {
+      "@@type": "GeoJsonLayer",
+      "autoHighlight": true,
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            16.157408392800136,
+            34.38272640794323
+          ],
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  16.157408392800136,
+                  34.38272640794323
+                ],
+                [
+                  15.049504421670004,
+                  31.10716250492587
+                ],
+                [
+                  13.361238186848999,
+                  28.022993381829234
+                ],
+                [
+                  11.15999220292648,
+                  25.208474313079154
+                ],
+                [
+                  8.506788259822919,
+                  22.7428870676095
+                ],
+                [
+                  5.466092475305647,
+                  20.70620953954135
+                ],
+                [
+                  2.1138805971938583,
+                  19.17435906849638
+                ],
+                [
+                  -1.4580990789957475,
+                  18.2109711862894
+                ],
+                [
+                  -5.143401112035896,
+                  17.858041370669735
+                ],
+                [
+                  -8.827322155361742,
+                  18.12866693883583
+                ],
+                [
+                  -12.396629380635114,
+                  19.004739151119836
+                ],
+                [
+                  -15.749007399261595,
+                  20.440585435585323
+                ],
+                [
+                  -18.798806051849162,
+                  22.371153084488434
+                ],
+                [
+                  -21.47736067199646,
+                  24.721717247601973
+                ],
+                [
+                  -23.728221142431938,
+                  27.416001906945997
+                ],
+                [
+                  -25.498945030322,
+                  30.38066731126044
+                ],
+                [
+                  -26.73140959719844,
+                  33.54545897344542
+                ],
+                [
+                  -27.35236036122346,
+                  36.83928399880507
+                ],
+                [
+                  -27.26593518338361,
+                  40.18296921510945
+                ],
+                [
+                  -26.35111520020836,
+                  43.479764438992206
+                ],
+                [
+                  -24.470264154418192,
+                  46.60532907589865
+                ],
+                [
+                  -21.499252374301573,
+                  49.4006754383386
+                ],
+                [
+                  -17.389684961459057,
+                  51.6746057788446
+                ],
+                [
+                  -12.258032909015563,
+                  53.22459500337795
+                ],
+                [
+                  -6.455782574474057,
+                  53.88068910352247
+                ],
+                [
+                  -0.5382415167053707,
+                  53.559696186287596
+                ],
+                [
+                  4.898987102202839,
+                  52.29730251363063
+                ],
+                [
+                  9.413337021230715,
+                  50.233428926273014
+                ],
+                [
+                  12.800758826721305,
+                  47.56278346340886
+                ],
+                [
+                  15.054814525520646,
+                  44.48458029868973
+                ],
+                [
+                  16.27681748843036,
+                  41.172940799413176
+                ],
+                [
+                  16.601741427336176,
+                  37.76850134205091
+                ],
+                [
+                  16.157408392800136,
+                  34.38272640794323
+                ]
+              ]
+            ],
+            "type": "Polygon"
+          },
+          "radius": "2000 km"
+        },
+        {
+          "coordinate_array_sedona": [
+            5.524716980461578,
+            35.62313063784341
+          ],
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  5.524716980461578,
+                  35.62313063784341
+                ],
+                [
+                  5.140801868474378,
+                  33.89678592142478
+                ],
+                [
+                  4.388425312672303,
+                  32.258062362821335
+                ],
+                [
+                  3.30861962111616,
+                  30.761340912884734
+                ],
+                [
+                  1.9465628912375972,
+                  29.455669642085798
+                ],
+                [
+                  0.3513399567676979,
+                  28.38402438033212
+                ],
+                [
+                  -1.4240813998780908,
+                  27.582118931788106
+                ],
+                [
+                  -3.3231527363736277,
+                  27.076936770108286
+                ],
+                [
+                  -5.286592019883076,
+                  26.88531513113832
+                ],
+                [
+                  -7.25377968032741,
+                  27.012959184585934
+                ],
+                [
+                  -9.164473026128,
+                  27.454176590397335
+                ],
+                [
+                  -10.960471528555722,
+                  28.19242633520231
+                ],
+                [
+                  -12.586872768170226,
+                  29.20154188835301
+                ],
+                [
+                  -13.992704956323765,
+                  30.447305682413198
+                ],
+                [
+                  -15.130953269711723,
+                  31.888983417258736
+                ],
+                [
+                  -15.958243253648506,
+                  33.480487201576835
+                ],
+                [
+                  -16.434651623597315,
+                  35.17099707249198
+                ],
+                [
+                  -16.524255975813535,
+                  36.90508424556669
+                ],
+                [
+                  -16.19708803905279,
+                  38.62260540722438
+                ],
+                [
+                  -15.433061768451536,
+                  40.25884402794711
+                ],
+                [
+                  -14.228083443074423,
+                  41.745522751852974
+                ],
+                [
+                  -12.601760329824623,
+                  43.013326444593744
+                ],
+                [
+                  -10.604885907946672,
+                  43.99634323130944
+                ],
+                [
+                  -8.323596810891127,
+                  44.63825289760533
+                ],
+                [
+                  -5.876760212921433,
+                  44.89923363598729
+                ],
+                [
+                  -3.4048449239250744,
+                  44.761788938472094
+                ],
+                [
+                  -1.0521598484916346,
+                  44.23359117141911
+                ],
+                [
+                  1.0521601585708482,
+                  43.346316320025906
+                ],
+                [
+                  2.8083388567994474,
+                  42.15092668922036
+                ],
+                [
+                  4.151904110223539,
+                  40.71105823094893
+                ],
+                [
+                  5.051894603441839,
+                  39.096443368301124
+                ],
+                [
+                  5.504383334747325,
+                  37.377724435801326
+                ],
+                [
+                  5.524716980461578,
+                  35.62313063784341
+                ]
+              ]
+            ],
+            "type": "Polygon"
+          },
+          "radius": "1000 km"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.022893692381819018,
+            35.88831630137839
+          ],
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  0.022893692381819018,
+                  35.88831630137839
+                ],
+                [
+                  -0.11496463335595214,
+                  35.01253542585629
+                ],
+                [
+                  -0.45242524139889667,
+                  34.17453180365297
+                ],
+                [
+                  -0.9718777309941595,
+                  33.40475701331287
+                ],
+                [
+                  -1.6507997291675998,
+                  32.730626814538766
+                ],
+                [
+                  -2.462691782386769,
+                  32.17579815344049
+                ],
+                [
+                  -3.3779092730223588,
+                  31.759524125300576
+                ],
+                [
+                  -4.364450216308865,
+                  31.496099174546654
+                ],
+                [
+                  -5.3887436204213275,
+                  31.394428316905483
+                ],
+                [
+                  -6.416455679143732,
+                  31.457760768326658
+                ],
+                [
+                  -7.413303787134485,
+                  31.683618318986817
+                ],
+                [
+                  -8.345852213411918,
+                  32.06392610370788
+                ],
+                [
+                  -9.182264398046774,
+                  32.58532648645416
+                ],
+                [
+                  -9.89300513599863,
+                  33.22963548477337
+                ],
+                [
+                  -10.451515213926964,
+                  33.97439347802498
+                ],
+                [
+                  -10.834910902587941,
+                  34.79347131191356
+                ],
+                [
+                  -11.02477872670925,
+                  35.65771729537087
+                ],
+                [
+                  -11.008130134404327,
+                  36.535663118904246
+                ],
+                [
+                  -10.778541480456488,
+                  37.39433725378113
+                ],
+                [
+                  -10.337427895933859,
+                  38.20025128665348
+                ],
+                [
+                  -9.695291327223764,
+                  38.920616902062356
+                ],
+                [
+                  -8.872666435711253,
+                  39.524811558481495
+                ],
+                [
+                  -7.900406734545886,
+                  39.9860402349149
+                ],
+                [
+                  -6.818963353602596,
+                  40.28305275781062
+                ],
+                [
+                  -5.676452924402037,
+                  40.4016989416313
+                ],
+                [
+                  -4.525581868358552,
+                  40.33607176820172
+                ],
+                [
+                  -3.419812202471011,
+                  40.08902756925909
+                ],
+                [
+                  -2.4093897110662374,
+                  39.67198041388453
+                ],
+                [
+                  -1.537898969654759,
+                  39.10401202841866
+                ],
+                [
+                  -0.8398401725554201,
+                  38.41046679128997
+                ],
+                [
+                  -0.33942199381397076,
+                  37.621270251611
+                ],
+                [
+                  -0.0504640641935406,
+                  36.769204991187614
+                ],
+                [
+                  0.022893692381819018,
+                  35.88831630137839
+                ]
+              ]
+            ],
+            "type": "Polygon"
+          },
+          "radius": "500 km"
+        }
+      ],
+      "extruded": true,
+      "getElevation": 0,
+      "getFillColor": "@@=[51, 65, 85, 12]",
+      "getLineColor": "@@=[51, 65, 85, 255]",
+      "getLineWidth": 3,
+      "id": "20e3aad2-711b-4c3f-8fc3-3797cb16685b",
+      "opacity": 0.4,
+      "pickable": true,
+      "stroked": true
+    },
+    {
+      "@@type": "ScatterplotLayer",
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            -0.3,
+            35.85
+          ],
+          "distance_km": 471.1,
+          "geometry": {
+            "coordinates": [
+              -0.3,
+              35.85
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Arzew",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -7.4,
+            37.183333
+          ],
+          "distance_km": 220.7,
+          "geometry": {
+            "coordinates": [
+              -7.4,
+              37.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vila Real De S Antonio",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.866667,
+            35.1
+          ],
+          "distance_km": 342.8,
+          "geometry": {
+            "coordinates": [
+              -1.866667,
+              35.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Ghazaouet",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.55,
+            37.4
+          ],
+          "distance_km": 391.8,
+          "geometry": {
+            "coordinates": [
+              -1.55,
+              37.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Hornillo",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.316667,
+            35.9
+          ],
+          "distance_km": 18.1,
+          "geometry": {
+            "coordinates": [
+              -5.316667,
+              35.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Ceuta",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.3,
+            36.533333
+          ],
+          "distance_km": 99.5,
+          "geometry": {
+            "coordinates": [
+              -6.3,
+              36.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Cadiz",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.95,
+            37.25
+          ],
+          "distance_km": 197.2,
+          "geometry": {
+            "coordinates": [
+              -6.95,
+              37.25
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Huelva",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.433333,
+            36.133333
+          ],
+          "distance_km": 27.0,
+          "geometry": {
+            "coordinates": [
+              -5.433333,
+              36.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Algeciras",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.516667,
+            36.75
+          ],
+          "distance_km": 202.8,
+          "geometry": {
+            "coordinates": [
+              -3.516667,
+              36.75
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Motril",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.466667,
+            36.833333
+          ],
+          "distance_km": 292.6,
+          "geometry": {
+            "coordinates": [
+              -2.466667,
+              36.833333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Almeria",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.25,
+            35.816667
+          ],
+          "distance_km": 475.7,
+          "geometry": {
+            "coordinates": [
+              -0.25,
+              35.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Arzew El Djedid",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.033333,
+            36.733333
+          ],
+          "distance_km": 241.4,
+          "geometry": {
+            "coordinates": [
+              -3.033333,
+              36.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Adra",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.566667,
+            37.4
+          ],
+          "distance_km": 390.4,
+          "geometry": {
+            "coordinates": [
+              -1.566667,
+              37.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Aguilas",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.683333,
+            37.966667
+          ],
+          "distance_km": 487.8,
+          "geometry": {
+            "coordinates": [
+              -0.683333,
+              37.966667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Torrevieja",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.816667,
+            37.183333
+          ],
+          "distance_km": 360.6,
+          "geometry": {
+            "coordinates": [
+              -1.816667,
+              37.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Puerto De Garrucha",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.333333,
+            36.616667
+          ],
+          "distance_km": 108.2,
+          "geometry": {
+            "coordinates": [
+              -6.333333,
+              36.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Rota",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.0,
+            37.366667
+          ],
+          "distance_km": 168.4,
+          "geometry": {
+            "coordinates": [
+              -6.0,
+              37.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Sevilla",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.166667,
+            38.7
+          ],
+          "distance_km": 448.6,
+          "geometry": {
+            "coordinates": [
+              -9.166667,
+              38.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Lisboa",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -7.933333,
+            37.033333
+          ],
+          "distance_km": 250.5,
+          "geometry": {
+            "coordinates": [
+              -7.933333,
+              37.033333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Faro",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.9,
+            38.516667
+          ],
+          "distance_km": 417.7,
+          "geometry": {
+            "coordinates": [
+              -8.9,
+              38.516667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Setubal",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.866667,
+            37.95
+          ],
+          "distance_km": 375.3,
+          "geometry": {
+            "coordinates": [
+              -8.866667,
+              37.95
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Sines",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.897222,
+            36.983611
+          ],
+          "distance_km": 346.0,
+          "geometry": {
+            "coordinates": [
+              -1.897222,
+              36.983611
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Puerto De Carboneras",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.416667,
+            36.716667
+          ],
+          "distance_km": 134.1,
+          "geometry": {
+            "coordinates": [
+              -4.416667,
+              36.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Malaga",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.383333,
+            35.3
+          ],
+          "distance_km": 380.4,
+          "geometry": {
+            "coordinates": [
+              -1.383333,
+              35.3
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Beni Saf",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.633333,
+            35.7
+          ],
+          "distance_km": 441.9,
+          "geometry": {
+            "coordinates": [
+              -0.633333,
+              35.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Oran",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.983333,
+            37.583333
+          ],
+          "distance_km": 445.8,
+          "geometry": {
+            "coordinates": [
+              -0.983333,
+              37.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Cartagena",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.65,
+            37.65
+          ],
+          "distance_km": 475.8,
+          "geometry": {
+            "coordinates": [
+              -0.65,
+              37.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": null,
+          "port_name": "Islas Hormigas",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.35,
+            36.133333
+          ],
+          "distance_km": 29.9,
+          "geometry": {
+            "coordinates": [
+              -5.35,
+              36.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Europa Point",
+          "source_country_name": "Gibraltar"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.7,
+            35.733333
+          ],
+          "distance_km": 435.6,
+          "geometry": {
+            "coordinates": [
+              -0.7,
+              35.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Mers El Kebir",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.616667,
+            37.1
+          ],
+          "distance_km": 308.0,
+          "geometry": {
+            "coordinates": [
+              -8.616667,
+              37.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Lagos",
+          "source_country_name": "Portugal"
+        }
+      ],
+      "filled": true,
+      "getFillColor": "@@=[185, 28, 28, 220]",
+      "getPosition": "@@=coordinate_array_sedona",
+      "getRadius": 1,
+      "id": "abda7ff1-9c3b-40ee-83c7-bb26a160500a",
+      "opacity": 0.8,
+      "pickable": true,
+      "radiusMaxPixels": 11,
+      "radiusMinPixels": 3,
+      "radiusScale": 1
+    },
+    {
+      "@@type": "ScatterplotLayer",
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            -8.666667,
+            41.15
+          ],
+          "distance_km": 644.2,
+          "geometry": {
+            "coordinates": [
+              -8.666667,
+              41.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Oporto",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.083333,
+            35.933333
+          ],
+          "distance_km": 505.4,
+          "geometry": {
+            "coordinates": [
+              0.083333,
+              35.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Mostaganem",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.483333,
+            38.333333
+          ],
+          "distance_km": 522.4,
+          "geometry": {
+            "coordinates": [
+              -0.483333,
+              38.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Alicante",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.066667,
+            36.766667
+          ],
+          "distance_km": 776.3,
+          "geometry": {
+            "coordinates": [
+              3.066667,
+              36.766667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Alger",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.916667,
+            36.916667
+          ],
+          "distance_km": 853.3,
+          "geometry": {
+            "coordinates": [
+              3.916667,
+              36.916667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Dellys",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.316667,
+            36.533333
+          ],
+          "distance_km": 618.3,
+          "geometry": {
+            "coordinates": [
+              1.316667,
+              36.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Tenes",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.233333,
+            43.483333
+          ],
+          "distance_km": 873.5,
+          "geometry": {
+            "coordinates": [
+              -8.233333,
+              43.483333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Ferrol",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.666667,
+            43.55
+          ],
+          "distance_km": 849.5,
+          "geometry": {
+            "coordinates": [
+              -5.666667,
+              43.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Gijon",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.466667,
+            43.5
+          ],
+          "distance_km": 912.2,
+          "geometry": {
+            "coordinates": [
+              -1.466667,
+              43.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Bayonne",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.933333,
+            43.6
+          ],
+          "distance_km": 855.7,
+          "geometry": {
+            "coordinates": [
+              -5.933333,
+              43.6
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Aviles",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.016667,
+            39.966667
+          ],
+          "distance_km": 663.3,
+          "geometry": {
+            "coordinates": [
+              0.016667,
+              39.966667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "El Grao",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.45,
+            38.9
+          ],
+          "distance_km": 700.7,
+          "geometry": {
+            "coordinates": [
+              1.45,
+              38.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Ibiza",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.15,
+            39.0
+          ],
+          "distance_km": 586.2,
+          "geometry": {
+            "coordinates": [
+              -0.15,
+              39.0
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Puerto De Gandia",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.783333,
+            43.466667
+          ],
+          "distance_km": 853.1,
+          "geometry": {
+            "coordinates": [
+              -3.783333,
+              43.466667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Santander",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.05,
+            39.883333
+          ],
+          "distance_km": 653.0,
+          "geometry": {
+            "coordinates": [
+              -0.05,
+              39.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Burriana",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.85,
+            40.15
+          ],
+          "distance_km": 555.0,
+          "geometry": {
+            "coordinates": [
+              -8.85,
+              40.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Figueira Da Foz",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.7,
+            41.183333
+          ],
+          "distance_km": 648.7,
+          "geometry": {
+            "coordinates": [
+              -8.7,
+              41.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto De Leixoes",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.833333,
+            41.7
+          ],
+          "distance_km": 705.2,
+          "geometry": {
+            "coordinates": [
+              -8.833333,
+              41.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Viana Do Castelo",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.633333,
+            39.566667
+          ],
+          "distance_km": 825.2,
+          "geometry": {
+            "coordinates": [
+              2.633333,
+              39.566667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Palma De Mallorca",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.715556,
+            43.419167
+          ],
+          "distance_km": 868.6,
+          "geometry": {
+            "coordinates": [
+              -2.715556,
+              43.419167
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bermeo",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.933333,
+            43.333333
+          ],
+          "distance_km": 880.6,
+          "geometry": {
+            "coordinates": [
+              -1.933333,
+              43.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Puerto De Pasajes",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            5.083333,
+            36.75
+          ],
+          "distance_km": 956.0,
+          "geometry": {
+            "coordinates": [
+              5.083333,
+              36.75
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Bejaia",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.166667,
+            41.35
+          ],
+          "distance_km": 901.4,
+          "geometry": {
+            "coordinates": [
+              2.166667,
+              41.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Barcelona",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.65,
+            40.65
+          ],
+          "distance_km": 594.2,
+          "geometry": {
+            "coordinates": [
+              -8.65,
+              40.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Aveiro",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.7,
+            42.4
+          ],
+          "distance_km": 772.1,
+          "geometry": {
+            "coordinates": [
+              -8.7,
+              42.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Marin",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.266667,
+            39.883333
+          ],
+          "distance_km": 966.7,
+          "geometry": {
+            "coordinates": [
+              4.266667,
+              39.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Mahon",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.116667,
+            41.833333
+          ],
+          "distance_km": 996.7,
+          "geometry": {
+            "coordinates": [
+              3.116667,
+              41.833333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Palamos",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.05,
+            43.35
+          ],
+          "distance_km": 853.7,
+          "geometry": {
+            "coordinates": [
+              -3.05,
+              43.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Puerto De Bilbao",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -7.433333,
+            43.7
+          ],
+          "distance_km": 881.4,
+          "geometry": {
+            "coordinates": [
+              -7.433333,
+              43.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "San Ciprian",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.233333,
+            41.1
+          ],
+          "distance_km": 824.1,
+          "geometry": {
+            "coordinates": [
+              1.233333,
+              41.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Tarragona",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.133333,
+            39.833333
+          ],
+          "distance_km": 876.8,
+          "geometry": {
+            "coordinates": [
+              3.133333,
+              39.833333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Puerto De Alcudia",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.716667,
+            42.233333
+          ],
+          "distance_km": 755.5,
+          "geometry": {
+            "coordinates": [
+              -8.716667,
+              42.233333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Vigo",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.733333,
+            41.233333
+          ],
+          "distance_km": 865.3,
+          "geometry": {
+            "coordinates": [
+              1.733333,
+              41.233333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Villanueva Y Geltru",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.033333,
+            41.783333
+          ],
+          "distance_km": 987.8,
+          "geometry": {
+            "coordinates": [
+              3.033333,
+              41.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "San Feliu De Guixols",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.316667,
+            39.45
+          ],
+          "distance_km": 604.5,
+          "geometry": {
+            "coordinates": [
+              -0.316667,
+              39.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Valencia",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.766667,
+            42.6
+          ],
+          "distance_km": 794.8,
+          "geometry": {
+            "coordinates": [
+              -8.766667,
+              42.6
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Villagarcia De Arosa",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.216667,
+            39.65
+          ],
+          "distance_km": 625.3,
+          "geometry": {
+            "coordinates": [
+              -0.216667,
+              39.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Sagunto",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -7.033333,
+            43.533333
+          ],
+          "distance_km": 857.4,
+          "geometry": {
+            "coordinates": [
+              -7.033333,
+              43.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Ribadeo",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.4,
+            43.366667
+          ],
+          "distance_km": 865.0,
+          "geometry": {
+            "coordinates": [
+              -8.4,
+              43.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "La Coruna",
+          "source_country_name": "Spain"
+        }
+      ],
+      "filled": true,
+      "getFillColor": "@@=[234, 88, 12, 220]",
+      "getPosition": "@@=coordinate_array_sedona",
+      "getRadius": 1,
+      "id": "3daade8f-485c-49e5-a3e0-684af53cced8",
+      "opacity": 0.8,
+      "pickable": true,
+      "radiusMaxPixels": 11,
+      "radiusMinPixels": 3,
+      "radiusScale": 1
+    },
+    {
+      "@@type": "ScatterplotLayer",
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            14.031,
+            40.77
+          ],
+          "distance_km": 1788.1,
+          "geometry": {
+            "coordinates": [
+              14.031,
+              40.77
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Procida",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.614,
+            41.254
+          ],
+          "distance_km": 1765.3,
+          "geometry": {
+            "coordinates": [
+              13.614,
+              41.254
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Formia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.221,
+            43.724
+          ],
+          "distance_km": 1818.6,
+          "geometry": {
+            "coordinates": [
+              13.221,
+              43.724
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Senigallia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.506,
+            38.012
+          ],
+          "distance_km": 1619.5,
+          "geometry": {
+            "coordinates": [
+              12.506,
+              38.012
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Trapani",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.453,
+            44.265
+          ],
+          "distance_km": 1507.2,
+          "geometry": {
+            "coordinates": [
+              8.453,
+              44.265
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Rada Di Vado",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.075,
+            37.966
+          ],
+          "distance_km": 1581.5,
+          "geometry": {
+            "coordinates": [
+              12.075,
+              37.966
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Marettimo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.384,
+            39.194
+          ],
+          "distance_km": 1280.1,
+          "geometry": {
+            "coordinates": [
+              8.384,
+              39.194
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Vesme",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.65,
+            38.129
+          ],
+          "distance_km": 1895.7,
+          "geometry": {
+            "coordinates": [
+              15.65,
+              38.129
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Reggio Di Calabria",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.912,
+            40.752
+          ],
+          "distance_km": 1777.8,
+          "geometry": {
+            "coordinates": [
+              13.912,
+              40.752
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Casamicciola",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.408,
+            44.208
+          ],
+          "distance_km": 1780.3,
+          "geometry": {
+            "coordinates": [
+              12.408,
+              44.208
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Cesenatico",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.122,
+            42.44
+          ],
+          "distance_km": 1606.9,
+          "geometry": {
+            "coordinates": [
+              11.122,
+              42.44
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Santo Stefano",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.601,
+            35.494
+          ],
+          "distance_km": 1638.1,
+          "geometry": {
+            "coordinates": [
+              12.601,
+              35.494
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Lampedusa",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.297,
+            37.069
+          ],
+          "distance_km": 1865.9,
+          "geometry": {
+            "coordinates": [
+              15.297,
+              37.069
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Santa Panagia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.921,
+            42.362
+          ],
+          "distance_km": 1588.3,
+          "geometry": {
+            "coordinates": [
+              10.921,
+              42.362
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Giglio Porto",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.85,
+            36.716667
+          ],
+          "distance_km": 1828.0,
+          "geometry": {
+            "coordinates": [
+              14.85,
+              36.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Pozzallo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.075,
+            37.502
+          ],
+          "distance_km": 1668.1,
+          "geometry": {
+            "coordinates": [
+              13.075,
+              37.502
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Sciacca",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.074,
+            40.817
+          ],
+          "distance_km": 1792.6,
+          "geometry": {
+            "coordinates": [
+              14.074,
+              40.817
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Baia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.167,
+            45.759
+          ],
+          "distance_km": 1911.3,
+          "geometry": {
+            "coordinates": [
+              13.167,
+              45.759
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Nogaro",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.252,
+            44.677
+          ],
+          "distance_km": 1791.9,
+          "geometry": {
+            "coordinates": [
+              12.252,
+              44.677
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Porto Garibaldi",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.903,
+            43.928
+          ],
+          "distance_km": 1803.7,
+          "geometry": {
+            "coordinates": [
+              12.903,
+              43.928
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Pesaro",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.214,
+            41.772
+          ],
+          "distance_km": 1667.7,
+          "geometry": {
+            "coordinates": [
+              12.214,
+              41.772
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Fiumicino",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.307,
+            40.568
+          ],
+          "distance_km": 1314.6,
+          "geometry": {
+            "coordinates": [
+              8.307,
+              40.568
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Alghero",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.624,
+            40.993
+          ],
+          "distance_km": 1435.0,
+          "geometry": {
+            "coordinates": [
+              9.624,
+              40.993
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Golfo Aranci",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.511,
+            41.141
+          ],
+          "distance_km": 1431.3,
+          "geometry": {
+            "coordinates": [
+              9.511,
+              41.141
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Liscia Di Vacca",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.542,
+            41.088
+          ],
+          "distance_km": 1431.9,
+          "geometry": {
+            "coordinates": [
+              9.542,
+              41.088
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Cala Volpe",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -16.233333,
+            28.466667
+          ],
+          "distance_km": 1302.6,
+          "geometry": {
+            "coordinates": [
+              -16.233333,
+              28.466667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Santa Cruz De Tenerife",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -16.916667,
+            32.633333
+          ],
+          "distance_km": 1109.8,
+          "geometry": {
+            "coordinates": [
+              -16.916667,
+              32.633333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Funchal",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -15.416667,
+            28.15
+          ],
+          "distance_km": 1268.7,
+          "geometry": {
+            "coordinates": [
+              -15.416667,
+              28.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Las Palmas",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -13.533333,
+            28.95
+          ],
+          "distance_km": 1077.4,
+          "geometry": {
+            "coordinates": [
+              -13.533333,
+              28.95
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Arrecife",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.966667,
+            38.483333
+          ],
+          "distance_km": 1837.2,
+          "geometry": {
+            "coordinates": [
+              14.966667,
+              38.483333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Lipari",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.316667,
+            43.7
+          ],
+          "distance_km": 1396.5,
+          "geometry": {
+            "coordinates": [
+              7.316667,
+              43.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Villefranche",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.333333,
+            42.816667
+          ],
+          "distance_km": 1563.4,
+          "geometry": {
+            "coordinates": [
+              10.333333,
+              42.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Portoferraio",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.55,
+            39.866667
+          ],
+          "distance_km": 1311.7,
+          "geometry": {
+            "coordinates": [
+              8.55,
+              39.866667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Porto Di Oristano",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            5.916667,
+            43.1
+          ],
+          "distance_km": 1265.3,
+          "geometry": {
+            "coordinates": [
+              5.916667,
+              43.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Toulon",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -27.05,
+            38.716667
+          ],
+          "distance_km": 1929.7,
+          "geometry": {
+            "coordinates": [
+              -27.05,
+              38.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Praia De Vitoria",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.942,
+            36.838
+          ],
+          "distance_km": 1568.0,
+          "geometry": {
+            "coordinates": [
+              11.942,
+              36.838
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Pantelleria",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.416667,
+            42.35
+          ],
+          "distance_km": 1860.8,
+          "geometry": {
+            "coordinates": [
+              14.416667,
+              42.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ortona",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.033333,
+            39.083333
+          ],
+          "distance_km": 1332.7,
+          "geometry": {
+            "coordinates": [
+              9.033333,
+              39.083333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Sarroch Oil Terminal",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.102,
+            39.19
+          ],
+          "distance_km": 1340.8,
+          "geometry": {
+            "coordinates": [
+              9.102,
+              39.19
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Cagliari",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -25.666667,
+            37.733333
+          ],
+          "distance_km": 1805.8,
+          "geometry": {
+            "coordinates": [
+              -25.666667,
+              37.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ponta Delgada",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.098863445,
+            48.790299727
+          ],
+          "distance_km": 1445.5,
+          "geometry": {
+            "coordinates": [
+              -3.098863445,
+              48.790299727
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Lezardrieux",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.216667,
+            32.366667
+          ],
+          "distance_km": 1948.2,
+          "geometry": {
+            "coordinates": [
+              15.216667,
+              32.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Misratah",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.4,
+            52.75
+          ],
+          "distance_km": 1929.3,
+          "geometry": {
+            "coordinates": [
+              0.4,
+              52.75
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "King's Lynn",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.733333,
+            52.616667
+          ],
+          "distance_km": 1943.2,
+          "geometry": {
+            "coordinates": [
+              1.733333,
+              52.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Great Yarmouth",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.75,
+            52.483333
+          ],
+          "distance_km": 1929.7,
+          "geometry": {
+            "coordinates": [
+              1.75,
+              52.483333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Lowestoft",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.316667,
+            51.95
+          ],
+          "distance_km": 1863.8,
+          "geometry": {
+            "coordinates": [
+              1.316667,
+              51.95
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Felixstowe",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.283333,
+            51.95
+          ],
+          "distance_km": 1863.0,
+          "geometry": {
+            "coordinates": [
+              1.283333,
+              51.95
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Harwich",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.366667,
+            51.45
+          ],
+          "distance_km": 1790.2,
+          "geometry": {
+            "coordinates": [
+              0.366667,
+              51.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Gravesend",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.916667,
+            51.233333
+          ],
+          "distance_km": 1831.8,
+          "geometry": {
+            "coordinates": [
+              2.916667,
+              51.233333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Oostende",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.216667,
+            51.233333
+          ],
+          "distance_km": 1840.8,
+          "geometry": {
+            "coordinates": [
+              3.216667,
+              51.233333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bruges",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.733333,
+            51.066667
+          ],
+          "distance_km": 1840.3,
+          "geometry": {
+            "coordinates": [
+              3.733333,
+              51.066667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Ghent",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.35,
+            50.866667
+          ],
+          "distance_km": 1841.2,
+          "geometry": {
+            "coordinates": [
+              4.35,
+              50.866667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Bruxelles",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.4,
+            51.216667
+          ],
+          "distance_km": 1876.9,
+          "geometry": {
+            "coordinates": [
+              4.4,
+              51.216667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Antwerpen",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.65,
+            51.816667
+          ],
+          "distance_km": 1943.8,
+          "geometry": {
+            "coordinates": [
+              4.65,
+              51.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Dordrecht",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.566667,
+            44.866667
+          ],
+          "distance_km": 1080.2,
+          "geometry": {
+            "coordinates": [
+              -0.566667,
+              44.866667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Bordeaux",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.083333,
+            49.933333
+          ],
+          "distance_km": 1647.9,
+          "geometry": {
+            "coordinates": [
+              1.083333,
+              49.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Dieppe",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.85,
+            50.966667
+          ],
+          "distance_km": 1774.8,
+          "geometry": {
+            "coordinates": [
+              1.85,
+              50.966667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Calais",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.116667,
+            51.0
+          ],
+          "distance_km": 1785.4,
+          "geometry": {
+            "coordinates": [
+              2.116667,
+              51.0
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Gravelines",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.35,
+            51.066667
+          ],
+          "distance_km": 1798.7,
+          "geometry": {
+            "coordinates": [
+              2.35,
+              51.066667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Dunkerque Port Ouest",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.383333,
+            51.05
+          ],
+          "distance_km": 1797.9,
+          "geometry": {
+            "coordinates": [
+              2.383333,
+              51.05
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Dunkerque Port Est",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.333333,
+            51.116667
+          ],
+          "distance_km": 1777.1,
+          "geometry": {
+            "coordinates": [
+              1.333333,
+              51.116667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Dover Harbor",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.0500000000001,
+            50.783333
+          ],
+          "distance_km": 1712.8,
+          "geometry": {
+            "coordinates": [
+              0.0500000000001,
+              50.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Newhaven Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.533333,
+            50.783333
+          ],
+          "distance_km": 1701.2,
+          "geometry": {
+            "coordinates": [
+              -0.533333,
+              50.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Littlehampton Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.3,
+            50.766667
+          ],
+          "distance_km": 1686.0,
+          "geometry": {
+            "coordinates": [
+              -1.3,
+              50.766667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Cowes Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.516667,
+            50.4
+          ],
+          "distance_km": 1618.9,
+          "geometry": {
+            "coordinates": [
+              -3.516667,
+              50.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Brixham Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.616667,
+            50.35
+          ],
+          "distance_km": 1612.6,
+          "geometry": {
+            "coordinates": [
+              -3.616667,
+              50.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Dartmouth Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.633333,
+            50.333333
+          ],
+          "distance_km": 1605.1,
+          "geometry": {
+            "coordinates": [
+              -4.633333,
+              50.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Fowey Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.066667,
+            50.15
+          ],
+          "distance_km": 1583.5,
+          "geometry": {
+            "coordinates": [
+              -5.066667,
+              50.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Falmouth Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.416667,
+            50.183333
+          ],
+          "distance_km": 1586.8,
+          "geometry": {
+            "coordinates": [
+              -5.416667,
+              50.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Hayle",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.2,
+            51.033333
+          ],
+          "distance_km": 1684.6,
+          "geometry": {
+            "coordinates": [
+              -4.2,
+              51.033333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Bideford",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.633333,
+            51.466667
+          ],
+          "distance_km": 1744.8,
+          "geometry": {
+            "coordinates": [
+              -2.633333,
+              51.466667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Bristol",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.716667,
+            51.5
+          ],
+          "distance_km": 1747.6,
+          "geometry": {
+            "coordinates": [
+              -2.716667,
+              51.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Avonmouth",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.166667,
+            51.45
+          ],
+          "distance_km": 1737.8,
+          "geometry": {
+            "coordinates": [
+              -3.166667,
+              51.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Cardiff",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.266667,
+            51.4
+          ],
+          "distance_km": 1731.5,
+          "geometry": {
+            "coordinates": [
+              -3.266667,
+              51.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Barry",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.033333,
+            51.716667
+          ],
+          "distance_km": 1757.8,
+          "geometry": {
+            "coordinates": [
+              -5.033333,
+              51.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Milford Haven",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.266667,
+            53.483333
+          ],
+          "distance_km": 1970.3,
+          "geometry": {
+            "coordinates": [
+              -2.266667,
+              53.483333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Manchester",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.0,
+            53.416667
+          ],
+          "distance_km": 1956.4,
+          "geometry": {
+            "coordinates": [
+              -3.0,
+              53.416667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Liverpool",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.866667,
+            52.266667
+          ],
+          "distance_km": 1850.8,
+          "geometry": {
+            "coordinates": [
+              -9.866667,
+              52.266667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Fenit",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.05,
+            53.266667
+          ],
+          "distance_km": 1949.5,
+          "geometry": {
+            "coordinates": [
+              -9.05,
+              53.266667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Galway",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.45,
+            51.683333
+          ],
+          "distance_km": 1781.3,
+          "geometry": {
+            "coordinates": [
+              -9.45,
+              51.683333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bantry",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.9,
+            53.35
+          ],
+          "distance_km": 1949.9,
+          "geometry": {
+            "coordinates": [
+              -2.9,
+              53.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Garlston",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.266667,
+            53.15
+          ],
+          "distance_km": 1919.4,
+          "geometry": {
+            "coordinates": [
+              -4.266667,
+              53.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Caernarvon",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.6,
+            50.733333
+          ],
+          "distance_km": 1744.1,
+          "geometry": {
+            "coordinates": [
+              1.6,
+              50.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Boulogne-Sur-Mer",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.533333,
+            45.016667
+          ],
+          "distance_km": 1096.5,
+          "geometry": {
+            "coordinates": [
+              -0.533333,
+              45.016667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ambes",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.766667,
+            36.916667
+          ],
+          "distance_km": 1195.8,
+          "geometry": {
+            "coordinates": [
+              7.766667,
+              36.916667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Annaba",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.133333,
+            51.95
+          ],
+          "distance_km": 1940.4,
+          "geometry": {
+            "coordinates": [
+              4.133333,
+              51.95
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Hoek Van Holland",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.25,
+            32.666667
+          ],
+          "distance_km": 1851.7,
+          "geometry": {
+            "coordinates": [
+              14.25,
+              32.666667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Khoms",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            6.583333,
+            37.0
+          ],
+          "distance_km": 1090.8,
+          "geometry": {
+            "coordinates": [
+              6.583333,
+              37.0
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Collo",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            5.883333,
+            36.816667
+          ],
+          "distance_km": 1027.6,
+          "geometry": {
+            "coordinates": [
+              5.883333,
+              36.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Djen-Djen",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            5.783333,
+            36.833333
+          ],
+          "distance_km": 1018.8,
+          "geometry": {
+            "coordinates": [
+              5.783333,
+              36.833333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Jijel",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.25,
+            37.116667
+          ],
+          "distance_km": 1861.5,
+          "geometry": {
+            "coordinates": [
+              15.25,
+              37.116667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Melilli Oil Terminal",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.116667,
+            51.95
+          ],
+          "distance_km": 1939.9,
+          "geometry": {
+            "coordinates": [
+              4.116667,
+              51.95
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Europoort",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.25,
+            51.916667
+          ],
+          "distance_km": 1940.8,
+          "geometry": {
+            "coordinates": [
+              4.25,
+              51.916667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Maassluis",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.7,
+            51.433333
+          ],
+          "distance_km": 1795.6,
+          "geometry": {
+            "coordinates": [
+              0.7,
+              51.433333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Isle Of Grain",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.0833329999999,
+            51.5
+          ],
+          "distance_km": 1786.5,
+          "geometry": {
+            "coordinates": [
+              -0.0833329999999,
+              51.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "London",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.0166669999999,
+            52.966667
+          ],
+          "distance_km": 1944.9,
+          "geometry": {
+            "coordinates": [
+              -0.0166669999999,
+              52.966667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Boston",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.766667,
+            45.6
+          ],
+          "distance_km": 1944.5,
+          "geometry": {
+            "coordinates": [
+              13.766667,
+              45.6
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Muggia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            6.916667,
+            36.883333
+          ],
+          "distance_km": 1120.0,
+          "geometry": {
+            "coordinates": [
+              6.916667,
+              36.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Skikda",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.916667,
+            51.65
+          ],
+          "distance_km": 1784.6,
+          "geometry": {
+            "coordinates": [
+              -9.916667,
+              51.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Castletown Bearhaven",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.5,
+            52.633333
+          ],
+          "distance_km": 1885.6,
+          "geometry": {
+            "coordinates": [
+              -9.5,
+              52.633333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Kilrush",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.55,
+            53.533333
+          ],
+          "distance_km": 1965.5,
+          "geometry": {
+            "coordinates": [
+              -3.55,
+              53.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Liverpool Bay Terminal",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.983333,
+            52.016667
+          ],
+          "distance_km": 1791.2,
+          "geometry": {
+            "coordinates": [
+              -4.983333,
+              52.016667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Fishguard",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.833333,
+            51.633333
+          ],
+          "distance_km": 1753.2,
+          "geometry": {
+            "coordinates": [
+              -3.833333,
+              51.633333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Neath",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.55,
+            50.1
+          ],
+          "distance_km": 1577.5,
+          "geometry": {
+            "coordinates": [
+              -5.55,
+              50.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Newlyn",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.333333,
+            50.816667
+          ],
+          "distance_km": 1690.9,
+          "geometry": {
+            "coordinates": [
+              -1.333333,
+              50.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Fawley Marine Terminal",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.366667,
+            50.066667
+          ],
+          "distance_km": 1669.2,
+          "geometry": {
+            "coordinates": [
+              1.366667,
+              50.066667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Le Treport",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.666667,
+            45.133333
+          ],
+          "distance_km": 1104.1,
+          "geometry": {
+            "coordinates": [
+              -0.666667,
+              45.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Blaye",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.283333,
+            43.7
+          ],
+          "distance_km": 1394.3,
+          "geometry": {
+            "coordinates": [
+              7.283333,
+              43.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Nice",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.883333,
+            43.416667
+          ],
+          "distance_km": 1220.1,
+          "geometry": {
+            "coordinates": [
+              4.883333,
+              43.416667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Fos",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.616667,
+            52.633333
+          ],
+          "distance_km": 1875.3,
+          "geometry": {
+            "coordinates": [
+              -8.616667,
+              52.633333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Limerick",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.116667,
+            52.616667
+          ],
+          "distance_km": 1879.0,
+          "geometry": {
+            "coordinates": [
+              -9.116667,
+              52.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Foynes",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.266667,
+            53.316667
+          ],
+          "distance_km": 1943.4,
+          "geometry": {
+            "coordinates": [
+              -3.266667,
+              53.316667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Mostyn",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.566667,
+            47.2
+          ],
+          "distance_km": 1297.1,
+          "geometry": {
+            "coordinates": [
+              -1.566667,
+              47.2
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Nantes",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.066667,
+            47.3
+          ],
+          "distance_km": 1298.0,
+          "geometry": {
+            "coordinates": [
+              -2.066667,
+              47.3
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Donges",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.083333,
+            49.366667
+          ],
+          "distance_km": 1563.8,
+          "geometry": {
+            "coordinates": [
+              0.083333,
+              49.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Deauville",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.633333,
+            53.316667
+          ],
+          "distance_km": 1936.6,
+          "geometry": {
+            "coordinates": [
+              -4.633333,
+              53.316667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Holyhead",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.0,
+            51.133333
+          ],
+          "distance_km": 1704.4,
+          "geometry": {
+            "coordinates": [
+              -3.0,
+              51.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bridgwater",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.783333,
+            50.266667
+          ],
+          "distance_km": 1597.2,
+          "geometry": {
+            "coordinates": [
+              -4.783333,
+              50.266667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Mevagissey",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.75,
+            50.333333
+          ],
+          "distance_km": 1604.7,
+          "geometry": {
+            "coordinates": [
+              -4.75,
+              50.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Charlestown",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.766667,
+            50.716667
+          ],
+          "distance_km": 1660.9,
+          "geometry": {
+            "coordinates": [
+              -2.766667,
+              50.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bridport Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.2,
+            51.083333
+          ],
+          "distance_km": 1770.4,
+          "geometry": {
+            "coordinates": [
+              1.2,
+              51.083333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Folkestone Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.2,
+            49.733333
+          ],
+          "distance_km": 1560.1,
+          "geometry": {
+            "coordinates": [
+              -2.2,
+              49.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Alderney Harbour",
+          "source_country_name": "Guernsey"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.166667,
+            41.383333
+          ],
+          "distance_km": 1413.4,
+          "geometry": {
+            "coordinates": [
+              9.166667,
+              41.383333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bonifacio",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.916667,
+            47.866667
+          ],
+          "distance_km": 1335.7,
+          "geometry": {
+            "coordinates": [
+              -3.916667,
+              47.866667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Concarneau",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.0,
+            51.45
+          ],
+          "distance_km": 1886.7,
+          "geometry": {
+            "coordinates": [
+              4.0,
+              51.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Hansweert",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            2.75,
+            51.133333
+          ],
+          "distance_km": 1816.9,
+          "geometry": {
+            "coordinates": [
+              2.75,
+              51.133333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Nieuwpoort",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.55,
+            51.4
+          ],
+          "distance_km": 1788.8,
+          "geometry": {
+            "coordinates": [
+              0.55,
+              51.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Chatham Docks",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.916667,
+            51.883333
+          ],
+          "distance_km": 1847.8,
+          "geometry": {
+            "coordinates": [
+              0.916667,
+              51.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Colchester",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.366667,
+            49.766667
+          ],
+          "distance_km": 1612.5,
+          "geometry": {
+            "coordinates": [
+              0.366667,
+              49.766667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Fecamp",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.55,
+            45.783333
+          ],
+          "distance_km": 1938.9,
+          "geometry": {
+            "coordinates": [
+              13.55,
+              45.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Monfalcone",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.133333,
+            47.3
+          ],
+          "distance_km": 1296.8,
+          "geometry": {
+            "coordinates": [
+              -2.133333,
+              47.3
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Montoir",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.966667,
+            51.566667
+          ],
+          "distance_km": 1752.5,
+          "geometry": {
+            "coordinates": [
+              -2.966667,
+              51.566667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bird Port",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.983333,
+            51.55
+          ],
+          "distance_km": 1750.5,
+          "geometry": {
+            "coordinates": [
+              -2.983333,
+              51.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Newport",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.35,
+            49.183333
+          ],
+          "distance_km": 1534.4,
+          "geometry": {
+            "coordinates": [
+              -0.35,
+              49.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port De Caen",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            6.766667,
+            43.416667
+          ],
+          "distance_km": 1342.0,
+          "geometry": {
+            "coordinates": [
+              6.766667,
+              43.416667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Saint-Raphael",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.516667,
+            49.483333
+          ],
+          "distance_km": 1528.5,
+          "geometry": {
+            "coordinates": [
+              -2.516667,
+              49.483333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Saint Sampson",
+          "source_country_name": "Guernsey"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.25,
+            49.283333
+          ],
+          "distance_km": 1547.3,
+          "geometry": {
+            "coordinates": [
+              -0.25,
+              49.283333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Ouistreham",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.483333,
+            51.9
+          ],
+          "distance_km": 1946.6,
+          "geometry": {
+            "coordinates": [
+              4.483333,
+              51.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Rotterdam",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.95,
+            51.616667
+          ],
+          "distance_km": 1750.7,
+          "geometry": {
+            "coordinates": [
+              -3.95,
+              51.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Swansea",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -17.75,
+            28.683333
+          ],
+          "distance_km": 1401.0,
+          "geometry": {
+            "coordinates": [
+              -17.75,
+              28.683333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Santa Cruz De La Palma",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.15,
+            50.366667
+          ],
+          "distance_km": 1611.0,
+          "geometry": {
+            "coordinates": [
+              -4.15,
+              50.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Plymouth",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.983333,
+            43.4
+          ],
+          "distance_km": 1225.2,
+          "geometry": {
+            "coordinates": [
+              4.983333,
+              43.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port-de-Bouc",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.066667,
+            43.016667
+          ],
+          "distance_km": 1080.5,
+          "geometry": {
+            "coordinates": [
+              3.066667,
+              43.016667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port-La-Nouvelle",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.416667,
+            51.333333
+          ],
+          "distance_km": 1801.7,
+          "geometry": {
+            "coordinates": [
+              1.416667,
+              51.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ramsgate",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.1,
+            50.8
+          ],
+          "distance_km": 1692.9,
+          "geometry": {
+            "coordinates": [
+              -1.1,
+              50.8
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Portsmouth Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.816667,
+            51.583333
+          ],
+          "distance_km": 1747.8,
+          "geometry": {
+            "coordinates": [
+              -3.816667,
+              51.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port Talbot",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.916667,
+            41.616667
+          ],
+          "distance_km": 1961.9,
+          "geometry": {
+            "coordinates": [
+              15.916667,
+              41.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Manfredonia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.771,
+            42.102
+          ],
+          "distance_km": 1644.2,
+          "geometry": {
+            "coordinates": [
+              11.771,
+              42.102
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Civitavecchia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.25,
+            50.816667
+          ],
+          "distance_km": 1710.2,
+          "geometry": {
+            "coordinates": [
+              -0.25,
+              50.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Shoreham Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.403,
+            41.208
+          ],
+          "distance_km": 1425.2,
+          "geometry": {
+            "coordinates": [
+              9.403,
+              41.208
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Maddalena",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.033333,
+            43.883333
+          ],
+          "distance_km": 1455.8,
+          "geometry": {
+            "coordinates": [
+              8.033333,
+              43.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Imperia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.533333,
+            50.466667
+          ],
+          "distance_km": 1626.2,
+          "geometry": {
+            "coordinates": [
+              -3.533333,
+              50.466667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Torquay Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.433333,
+            37.783333
+          ],
+          "distance_km": 1612.1,
+          "geometry": {
+            "coordinates": [
+              12.433333,
+              37.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Marsala",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.35,
+            51.9
+          ],
+          "distance_km": 1942.3,
+          "geometry": {
+            "coordinates": [
+              4.35,
+              51.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vlaardingen",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.592,
+            37.644
+          ],
+          "distance_km": 1625.7,
+          "geometry": {
+            "coordinates": [
+              12.592,
+              37.644
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Mazara Del Vallo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.4,
+            51.9
+          ],
+          "distance_km": 1943.9,
+          "geometry": {
+            "coordinates": [
+              4.4,
+              51.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Schiedam",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.75,
+            45.2
+          ],
+          "distance_km": 1108.3,
+          "geometry": {
+            "coordinates": [
+              -0.75,
+              45.2
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Pauillac",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.333333,
+            51.466667
+          ],
+          "distance_km": 1791.3,
+          "geometry": {
+            "coordinates": [
+              0.333333,
+              51.466667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Tilbury",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.7,
+            51.433333
+          ],
+          "distance_km": 1795.6,
+          "geometry": {
+            "coordinates": [
+              0.7,
+              51.433333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Thamesport",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.533333,
+            49.45
+          ],
+          "distance_km": 1524.6,
+          "geometry": {
+            "coordinates": [
+              -2.533333,
+              49.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Saint Peter Port",
+          "source_country_name": "Guernsey"
+        },
+        {
+          "coordinate_array_sedona": [
+            -10.3,
+            51.933333
+          ],
+          "distance_km": 1821.4,
+          "geometry": {
+            "coordinates": [
+              -10.3,
+              51.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Valentia",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.433333,
+            50.583333
+          ],
+          "distance_km": 1650.0,
+          "geometry": {
+            "coordinates": [
+              -2.433333,
+              50.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Portland Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.15,
+            52.666667
+          ],
+          "distance_km": 1915.7,
+          "geometry": {
+            "coordinates": [
+              0.15,
+              52.666667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Wisbech",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -5.533333,
+            50.116667
+          ],
+          "distance_km": 1579.4,
+          "geometry": {
+            "coordinates": [
+              -5.533333,
+              50.116667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Penzance",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.766667,
+            50.933333
+          ],
+          "distance_km": 1744.4,
+          "geometry": {
+            "coordinates": [
+              0.766667,
+              50.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Rye Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -9.366667,
+            52.583333
+          ],
+          "distance_km": 1878.4,
+          "geometry": {
+            "coordinates": [
+              -9.366667,
+              52.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Tarbert",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.5,
+            50.55
+          ],
+          "distance_km": 1635.6,
+          "geometry": {
+            "coordinates": [
+              -3.5,
+              50.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Teignmouth Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.6,
+            51.45
+          ],
+          "distance_km": 1874.2,
+          "geometry": {
+            "coordinates": [
+              3.6,
+              51.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Vlissingen",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.933333,
+            50.55
+          ],
+          "distance_km": 1628.3,
+          "geometry": {
+            "coordinates": [
+              -4.933333,
+              50.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Padstow",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.033333,
+            51.366667
+          ],
+          "distance_km": 1796.1,
+          "geometry": {
+            "coordinates": [
+              1.033333,
+              51.366667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Whitstable",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.816667,
+            51.35
+          ],
+          "distance_km": 1871.0,
+          "geometry": {
+            "coordinates": [
+              3.816667,
+              51.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Terneuzen",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.616667,
+            50.183333
+          ],
+          "distance_km": 1688.0,
+          "geometry": {
+            "coordinates": [
+              1.616667,
+              50.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Saint-Valery-Sur-Somme",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.316667,
+            49.916667
+          ],
+          "distance_km": 1558.5,
+          "geometry": {
+            "coordinates": [
+              -6.316667,
+              49.916667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "St. Mary's (Scilly Isl.)",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.433333,
+            45.333333
+          ],
+          "distance_km": 1978.5,
+          "geometry": {
+            "coordinates": [
+              14.433333,
+              45.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Rijeka Luka",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.516667,
+            45.433333
+          ],
+          "distance_km": 1918.7,
+          "geometry": {
+            "coordinates": [
+              13.516667,
+              45.433333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Umag",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.7,
+            50.35
+          ],
+          "distance_km": 1606.7,
+          "geometry": {
+            "coordinates": [
+              -4.7,
+              50.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Par",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.45,
+            50.616667
+          ],
+          "distance_km": 1653.5,
+          "geometry": {
+            "coordinates": [
+              -2.45,
+              50.616667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Weymouth Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.75,
+            51.45
+          ],
+          "distance_km": 1798.4,
+          "geometry": {
+            "coordinates": [
+              0.75,
+              51.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Sheerness",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.5,
+            50.7
+          ],
+          "distance_km": 1675.6,
+          "geometry": {
+            "coordinates": [
+              -1.5,
+              50.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Yarmouth Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.95,
+            50.683333
+          ],
+          "distance_km": 1667.2,
+          "geometry": {
+            "coordinates": [
+              -1.95,
+              50.683333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Poole Harbour",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.633333,
+            49.65
+          ],
+          "distance_km": 1559.6,
+          "geometry": {
+            "coordinates": [
+              -1.633333,
+              49.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Rade De Cherbourg",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.95,
+            45.933333
+          ],
+          "distance_km": 1178.2,
+          "geometry": {
+            "coordinates": [
+              -0.95,
+              45.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Rochefort",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.2,
+            51.333333
+          ],
+          "distance_km": 1850.3,
+          "geometry": {
+            "coordinates": [
+              3.2,
+              51.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Zeebrugge",
+          "source_country_name": "Belgium"
+        },
+        {
+          "coordinate_array_sedona": [
+            -0.9,
+            45.933333
+          ],
+          "distance_km": 1179.6,
+          "geometry": {
+            "coordinates": [
+              -0.9,
+              45.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Tonnay Charente",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.4,
+            50.9
+          ],
+          "distance_km": 1698.9,
+          "geometry": {
+            "coordinates": [
+              -1.4,
+              50.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Southampton",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.266667,
+            52.1
+          ],
+          "distance_km": 1959.4,
+          "geometry": {
+            "coordinates": [
+              4.266667,
+              52.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Scheveningen",
+          "source_country_name": "Netherlands"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.333333,
+            51.183333
+          ],
+          "distance_km": 1707.0,
+          "geometry": {
+            "coordinates": [
+              -3.333333,
+              51.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Watchet Harbor",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            16.292,
+            41.334
+          ],
+          "distance_km": 1986.6,
+          "geometry": {
+            "coordinates": [
+              16.292,
+              41.334
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Di Barletta",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.483333,
+            51.716667
+          ],
+          "distance_km": 1773.8,
+          "geometry": {
+            "coordinates": [
+              -2.483333,
+              51.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Sharpness",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.983333,
+            48.733333
+          ],
+          "distance_km": 1431.0,
+          "geometry": {
+            "coordinates": [
+              -3.983333,
+              48.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Port De Roscoff-Bloscon",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.066667,
+            49.45
+          ],
+          "distance_km": 1597.5,
+          "geometry": {
+            "coordinates": [
+              1.066667,
+              49.45
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Port Of Rouen",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.494,
+            43.629
+          ],
+          "distance_km": 1835.1,
+          "geometry": {
+            "coordinates": [
+              13.494,
+              43.629
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ancona",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.275,
+            40.833
+          ],
+          "distance_km": 1809.6,
+          "geometry": {
+            "coordinates": [
+              14.275,
+              40.833
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Napoli",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.637,
+            41.446
+          ],
+          "distance_km": 1691.4,
+          "geometry": {
+            "coordinates": [
+              12.637,
+              41.446
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Anzio - Nettuno",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.577,
+            41.223
+          ],
+          "distance_km": 1761.5,
+          "geometry": {
+            "coordinates": [
+              13.577,
+              41.223
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Gaeta",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.746,
+            45.651
+          ],
+          "distance_km": 1945.7,
+          "geometry": {
+            "coordinates": [
+              13.746,
+              45.651
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Trieste",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.266667,
+            51.85
+          ],
+          "distance_km": 1785.6,
+          "geometry": {
+            "coordinates": [
+              -8.266667,
+              51.85
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Cork",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.25,
+            53.35
+          ],
+          "distance_km": 1940.0,
+          "geometry": {
+            "coordinates": [
+              -6.25,
+              53.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Dublin",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.95,
+            52.383333
+          ],
+          "distance_km": 1835.0,
+          "geometry": {
+            "coordinates": [
+              -6.95,
+              52.383333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "New Ross",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.3,
+            53.716667
+          ],
+          "distance_km": 1980.9,
+          "geometry": {
+            "coordinates": [
+              -6.3,
+              53.716667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Drogheda",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -8.3,
+            51.85
+          ],
+          "distance_km": 1785.9,
+          "geometry": {
+            "coordinates": [
+              -8.3,
+              51.85
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Cobh",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -6.333333,
+            52.25
+          ],
+          "distance_km": 1817.9,
+          "geometry": {
+            "coordinates": [
+              -6.333333,
+              52.25
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Rosslare",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            -7.116667,
+            52.266667
+          ],
+          "distance_km": 1823.0,
+          "geometry": {
+            "coordinates": [
+              -7.116667,
+              52.266667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Waterford",
+          "source_country_name": "Ireland"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.7,
+            39.933333
+          ],
+          "distance_km": 1408.8,
+          "geometry": {
+            "coordinates": [
+              9.7,
+              39.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Arbatax",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.047,
+            44.027
+          ],
+          "distance_km": 1602.7,
+          "geometry": {
+            "coordinates": [
+              10.047,
+              44.027
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Marina Di Carrara",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.146202479,
+            48.709507583
+          ],
+          "distance_km": 1436.0,
+          "geometry": {
+            "coordinates": [
+              -3.146202479,
+              48.709507583
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Pontrieux",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.45,
+            43.35
+          ],
+          "distance_km": 1597.0,
+          "geometry": {
+            "coordinates": [
+              10.45,
+              43.35
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vada",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.283333,
+            37.05
+          ],
+          "distance_km": 1864.7,
+          "geometry": {
+            "coordinates": [
+              15.283333,
+              37.05
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Siracusa",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.45,
+            40.75
+          ],
+          "distance_km": 1822.4,
+          "geometry": {
+            "coordinates": [
+              14.45,
+              40.75
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Torre Annunziata",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.433333,
+            45.416667
+          ],
+          "distance_km": 1842.8,
+          "geometry": {
+            "coordinates": [
+              12.433333,
+              45.416667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Porto Di Lido-Venezia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.75,
+            40.666667
+          ],
+          "distance_km": 1845.6,
+          "geometry": {
+            "coordinates": [
+              14.75,
+              40.666667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Salerno",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.38,
+            38.119
+          ],
+          "distance_km": 1696.7,
+          "geometry": {
+            "coordinates": [
+              13.38,
+              38.119
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Porto Di Palermo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.557,
+            42.933
+          ],
+          "distance_km": 1585.3,
+          "geometry": {
+            "coordinates": [
+              10.557,
+              42.933
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Portovecchio Di Piombino",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.716667,
+            32.8
+          ],
+          "distance_km": 1709.7,
+          "geometry": {
+            "coordinates": [
+              12.716667,
+              32.8
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Az Zawiya",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            -25.15,
+            36.933333
+          ],
+          "distance_km": 1761.5,
+          "geometry": {
+            "coordinates": [
+              -25.15,
+              36.933333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vila Do Porto",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.516667,
+            35.9
+          ],
+          "distance_km": 1805.4,
+          "geometry": {
+            "coordinates": [
+              14.516667,
+              35.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Valletta Harbors",
+          "source_country_name": "Malta"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.019666667,
+            51.804333333
+          ],
+          "distance_km": 1841.8,
+          "geometry": {
+            "coordinates": [
+              1.019666667,
+              51.804333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Brightlingsea",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            1.166667,
+            52.05
+          ],
+          "distance_km": 1870.9,
+          "geometry": {
+            "coordinates": [
+              1.166667,
+              52.05
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ipswich",
+          "source_country_name": "United Kingdom"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.467778,
+            39.055556
+          ],
+          "distance_km": 1284.1,
+          "geometry": {
+            "coordinates": [
+              8.467778,
+              39.055556
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Ponte Romano",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.733333,
+            45.55
+          ],
+          "distance_km": 1939.7,
+          "geometry": {
+            "coordinates": [
+              13.733333,
+              45.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Koper",
+          "source_country_name": "Slovenia"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.89,
+            38.444
+          ],
+          "distance_km": 1917.5,
+          "geometry": {
+            "coordinates": [
+              15.89,
+              38.444
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Gioia Tauro",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.46,
+            39.066
+          ],
+          "distance_km": 1283.6,
+          "geometry": {
+            "coordinates": [
+              8.46,
+              39.066
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Sant'Antioco",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.861389,
+            44.406667
+          ],
+          "distance_km": 1543.0,
+          "geometry": {
+            "coordinates": [
+              8.861389,
+              44.406667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Genova",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.979,
+            42.756
+          ],
+          "distance_km": 1839.6,
+          "geometry": {
+            "coordinates": [
+              13.979,
+              42.756
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Giulianova",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.548333,
+            35.826667
+          ],
+          "distance_km": 1809.1,
+          "geometry": {
+            "coordinates": [
+              14.548333,
+              35.826667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Marsaxlokk",
+          "source_country_name": "Malta"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.066667,
+            35.5
+          ],
+          "distance_km": 1499.7,
+          "geometry": {
+            "coordinates": [
+              11.066667,
+              35.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Mahdia",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.644722,
+            35.824722
+          ],
+          "distance_km": 1458.1,
+          "geometry": {
+            "coordinates": [
+              10.644722,
+              35.824722
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Sousse",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.530833,
+            41.135278
+          ],
+          "distance_km": 1432.7,
+          "geometry": {
+            "coordinates": [
+              9.530833,
+              41.135278
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Porto Cervo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.9,
+            33.783333
+          ],
+          "distance_km": 1608.0,
+          "geometry": {
+            "coordinates": [
+              11.9,
+              33.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Didon Terminal",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.116667,
+            33.9
+          ],
+          "distance_km": 1444.4,
+          "geometry": {
+            "coordinates": [
+              10.116667,
+              33.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Gabes",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.3,
+            36.8
+          ],
+          "distance_km": 1421.6,
+          "geometry": {
+            "coordinates": [
+              10.3,
+              36.8
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "La Goulette",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.25,
+            36.8
+          ],
+          "distance_km": 1417.2,
+          "geometry": {
+            "coordinates": [
+              10.25,
+              36.8
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Tunis",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.566667,
+            45.533333
+          ],
+          "distance_km": 1927.2,
+          "geometry": {
+            "coordinates": [
+              13.566667,
+              45.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Piran",
+          "source_country_name": "Slovenia"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.116667,
+            33.5
+          ],
+          "distance_km": 1545.0,
+          "geometry": {
+            "coordinates": [
+              11.116667,
+              33.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Zarzis",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.3,
+            36.816667
+          ],
+          "distance_km": 1421.6,
+          "geometry": {
+            "coordinates": [
+              10.3,
+              36.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Rades",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.533333,
+            45.3
+          ],
+          "distance_km": 1984.0,
+          "geometry": {
+            "coordinates": [
+              14.533333,
+              45.3
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Bakar",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.25,
+            38.216667
+          ],
+          "distance_km": 1860.9,
+          "geometry": {
+            "coordinates": [
+              15.25,
+              38.216667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Milazzo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.158,
+            40.81
+          ],
+          "distance_km": 1799.4,
+          "geometry": {
+            "coordinates": [
+              14.158,
+              40.81
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Bagnoli",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.833333,
+            44.1
+          ],
+          "distance_km": 1591.8,
+          "geometry": {
+            "coordinates": [
+              9.833333,
+              44.1
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "La Spezia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.933333,
+            42.633333
+          ],
+          "distance_km": 1450.9,
+          "geometry": {
+            "coordinates": [
+              8.933333,
+              42.633333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "L'ile Rousse",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            5.366667,
+            43.316667
+          ],
+          "distance_km": 1243.7,
+          "geometry": {
+            "coordinates": [
+              5.366667,
+              43.316667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Marseille",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -27.216667,
+            38.65
+          ],
+          "distance_km": 1943.9,
+          "geometry": {
+            "coordinates": [
+              -27.216667,
+              38.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Angra Do Heroismo",
+          "source_country_name": "Portugal"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.15,
+            46.15
+          ],
+          "distance_km": 1195.6,
+          "geometry": {
+            "coordinates": [
+              -1.15,
+              46.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "La Rochelle",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.216667,
+            46.166667
+          ],
+          "distance_km": 1195.6,
+          "geometry": {
+            "coordinates": [
+              -1.216667,
+              46.166667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "La Pallice",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.183333,
+            41.866667
+          ],
+          "distance_km": 1003.3,
+          "geometry": {
+            "coordinates": [
+              3.183333,
+              41.866667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": null,
+          "port_name": "Las Hormigas",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.476,
+            40.7
+          ],
+          "distance_km": 1823.5,
+          "geometry": {
+            "coordinates": [
+              14.476,
+              40.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Castellammare Di Stabia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.936,
+            37.092
+          ],
+          "distance_km": 1744.8,
+          "geometry": {
+            "coordinates": [
+              13.936,
+              37.092
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Licata",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.133333,
+            43.583333
+          ],
+          "distance_km": 1377.0,
+          "geometry": {
+            "coordinates": [
+              7.133333,
+              43.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Antibes",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.45,
+            42.7
+          ],
+          "distance_km": 1492.3,
+          "geometry": {
+            "coordinates": [
+              9.45,
+              42.7
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bastia",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.75,
+            42.566667
+          ],
+          "distance_km": 1434.2,
+          "geometry": {
+            "coordinates": [
+              8.75,
+              42.566667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Calvi",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.317,
+            39.147
+          ],
+          "distance_km": 1273.4,
+          "geometry": {
+            "coordinates": [
+              8.317,
+              39.147
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Carloforte",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.25,
+            37.066667
+          ],
+          "distance_km": 1772.8,
+          "geometry": {
+            "coordinates": [
+              14.25,
+              37.066667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Gela",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.1,
+            37.5
+          ],
+          "distance_km": 1847.1,
+          "geometry": {
+            "coordinates": [
+              15.1,
+              37.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Catania",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.05,
+            45.033333
+          ],
+          "distance_km": 1937.1,
+          "geometry": {
+            "coordinates": [
+              14.05,
+              45.033333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Brsica",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.833333,
+            48.583333
+          ],
+          "distance_km": 1415.6,
+          "geometry": {
+            "coordinates": [
+              -3.833333,
+              48.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Morlaix",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            6.95,
+            36.883333
+          ],
+          "distance_km": 1123.0,
+          "geometry": {
+            "coordinates": [
+              6.95,
+              36.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port Methanier",
+          "source_country_name": "Algeria"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.5,
+            32.816667
+          ],
+          "distance_km": 1689.8,
+          "geometry": {
+            "coordinates": [
+              12.5,
+              32.816667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Marsa Sabratah",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.15,
+            49.65
+          ],
+          "distance_km": 1595.1,
+          "geometry": {
+            "coordinates": [
+              0.15,
+              49.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port Du Havre-Antifer",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.383333,
+            34.283333
+          ],
+          "distance_km": 1549.5,
+          "geometry": {
+            "coordinates": [
+              11.383333,
+              34.283333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ashtart Oil Terminal",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.8,
+            37.15
+          ],
+          "distance_km": 1377.3,
+          "geometry": {
+            "coordinates": [
+              9.8,
+              37.15
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Menzel Bourguiba",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.316667,
+            45.333333
+          ],
+          "distance_km": 1830.4,
+          "geometry": {
+            "coordinates": [
+              12.316667,
+              45.333333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Di Malamocco",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.216667,
+            49.416667
+          ],
+          "distance_km": 1572.2,
+          "geometry": {
+            "coordinates": [
+              0.216667,
+              49.416667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Honfleur",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.6,
+            48.833333
+          ],
+          "distance_km": 1471.9,
+          "geometry": {
+            "coordinates": [
+              -1.6,
+              48.833333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Granville",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.8,
+            46.5
+          ],
+          "distance_km": 1217.4,
+          "geometry": {
+            "coordinates": [
+              -1.8,
+              46.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Les Sables D' Olonne",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.016667,
+            43.55
+          ],
+          "distance_km": 1367.1,
+          "geometry": {
+            "coordinates": [
+              7.016667,
+              43.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Cannes",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.528,
+            40.925
+          ],
+          "distance_km": 1425.0,
+          "geometry": {
+            "coordinates": [
+              9.528,
+              40.925
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Olbia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.55,
+            45.216667
+          ],
+          "distance_km": 1981.4,
+          "geometry": {
+            "coordinates": [
+              14.55,
+              45.216667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Omisalj",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.566667,
+            38.2
+          ],
+          "distance_km": 1888.5,
+          "geometry": {
+            "coordinates": [
+              15.566667,
+              38.2
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Messina",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.75,
+            48.533333
+          ],
+          "distance_km": 1421.5,
+          "geometry": {
+            "coordinates": [
+              -2.75,
+              48.533333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Le Legue",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.2,
+            47.283333
+          ],
+          "distance_km": 1293.9,
+          "geometry": {
+            "coordinates": [
+              -2.2,
+              47.283333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "St Nazaire",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.066667,
+            45.05
+          ],
+          "distance_km": 1939.1,
+          "geometry": {
+            "coordinates": [
+              14.066667,
+              45.05
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Zaliv Rasa",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            4.816667,
+            43.383333
+          ],
+          "distance_km": 1213.6,
+          "geometry": {
+            "coordinates": [
+              4.816667,
+              43.383333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port Saint Louis Du Rhone",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.75,
+            41.916667
+          ],
+          "distance_km": 1403.6,
+          "geometry": {
+            "coordinates": [
+              8.75,
+              41.916667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port D' Ajaccio",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            0.116667,
+            49.483333
+          ],
+          "distance_km": 1576.8,
+          "geometry": {
+            "coordinates": [
+              0.116667,
+              49.483333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Port Of Le Havre",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.9,
+            41.683333
+          ],
+          "distance_km": 1404.9,
+          "geometry": {
+            "coordinates": [
+              8.9,
+              41.683333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Port De Propriano",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.233333,
+            37.216667
+          ],
+          "distance_km": 1859.6,
+          "geometry": {
+            "coordinates": [
+              15.233333,
+              37.216667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Augusta",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.65,
+            33.9
+          ],
+          "distance_km": 1672.7,
+          "geometry": {
+            "coordinates": [
+              12.65,
+              33.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Bouri Oil Field",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.183333,
+            32.9
+          ],
+          "distance_km": 1748.5,
+          "geometry": {
+            "coordinates": [
+              13.183333,
+              32.9
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Mina Tarabulus (Tripoli)",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.883333,
+            37.283333
+          ],
+          "distance_km": 1385.0,
+          "geometry": {
+            "coordinates": [
+              9.883333,
+              37.283333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Banzart",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.85,
+            33.883333
+          ],
+          "distance_km": 1510.8,
+          "geometry": {
+            "coordinates": [
+              10.85,
+              33.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Houmt Souk",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.766667,
+            34.733333
+          ],
+          "distance_km": 1484.6,
+          "geometry": {
+            "coordinates": [
+              10.766667,
+              34.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Mersa Sfax",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.766667,
+            36.966667
+          ],
+          "distance_km": 1285.0,
+          "geometry": {
+            "coordinates": [
+              8.766667,
+              36.966667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Tabarka",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            -4.5,
+            48.383333
+          ],
+          "distance_km": 1389.1,
+          "geometry": {
+            "coordinates": [
+              -4.5,
+              48.383333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Rade De Brest",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.35,
+            47.75
+          ],
+          "distance_km": 1328.3,
+          "geometry": {
+            "coordinates": [
+              -3.35,
+              47.75
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Lorient",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.05,
+            48.783333
+          ],
+          "distance_km": 1445.2,
+          "geometry": {
+            "coordinates": [
+              -3.05,
+              48.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Paimpol",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.786,
+            43.817
+          ],
+          "distance_km": 1435.2,
+          "geometry": {
+            "coordinates": [
+              7.786,
+              43.817
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "San Remo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.216667,
+            44.116667
+          ],
+          "distance_km": 1983.8,
+          "geometry": {
+            "coordinates": [
+              15.216667,
+              44.116667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Zadar",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.116667,
+            42.516667
+          ],
+          "distance_km": 1045.6,
+          "geometry": {
+            "coordinates": [
+              3.116667,
+              42.516667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Port-Vendres",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -3.233333,
+            48.783333
+          ],
+          "distance_km": 1443.2,
+          "geometry": {
+            "coordinates": [
+              -3.233333,
+              48.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Treguier",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.633333,
+            45.083333
+          ],
+          "distance_km": 1909.8,
+          "geometry": {
+            "coordinates": [
+              13.633333,
+              45.083333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Rovinj",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            6.633333,
+            43.266667
+          ],
+          "distance_km": 1323.7,
+          "geometry": {
+            "coordinates": [
+              6.633333,
+              43.266667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Saint-Tropez",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.1,
+            34.283333
+          ],
+          "distance_km": 1433.7,
+          "geometry": {
+            "coordinates": [
+              10.1,
+              34.283333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Skhira",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.716667,
+            42.116667
+          ],
+          "distance_km": 1877.8,
+          "geometry": {
+            "coordinates": [
+              14.716667,
+              42.116667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vasto",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.283333,
+            41.583333
+          ],
+          "distance_km": 1430.4,
+          "geometry": {
+            "coordinates": [
+              9.283333,
+              41.583333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Vecchio",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.016667,
+            48.65
+          ],
+          "distance_km": 1445.0,
+          "geometry": {
+            "coordinates": [
+              -2.016667,
+              48.65
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Saint-Malo",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.8,
+            44.883333
+          ],
+          "distance_km": 1912.2,
+          "geometry": {
+            "coordinates": [
+              13.8,
+              44.883333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Pula",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            -13.85,
+            28.5
+          ],
+          "distance_km": 1135.1,
+          "geometry": {
+            "coordinates": [
+              -13.85,
+              28.5
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Puerto Del Rosario",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.5,
+            44.316667
+          ],
+          "distance_km": 1513.4,
+          "geometry": {
+            "coordinates": [
+              8.5,
+              44.316667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Savona",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.7,
+            43.4
+          ],
+          "distance_km": 1147.1,
+          "geometry": {
+            "coordinates": [
+              3.7,
+              43.4
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Sete",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            -2.116667,
+            49.183333
+          ],
+          "distance_km": 1501.4,
+          "geometry": {
+            "coordinates": [
+              -2.116667,
+              49.183333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Saint Helier Harbour",
+          "source_country_name": "Jersey"
+        },
+        {
+          "coordinate_array_sedona": [
+            3.183333,
+            42.266667
+          ],
+          "distance_km": 1031.5,
+          "geometry": {
+            "coordinates": [
+              3.183333,
+              42.266667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Rosas",
+          "source_country_name": "Spain"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.366667,
+            40.783333
+          ],
+          "distance_km": 1816.1,
+          "geometry": {
+            "coordinates": [
+              14.366667,
+              40.783333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Torre Del Greco",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.9,
+            44.983333
+          ],
+          "distance_km": 1996.1,
+          "geometry": {
+            "coordinates": [
+              14.9,
+              44.983333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Senj",
+          "source_country_name": "Croatia"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.683333,
+            36.6
+          ],
+          "distance_km": 1545.8,
+          "geometry": {
+            "coordinates": [
+              11.683333,
+              36.6
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Tazerka Oil Terminal",
+          "source_country_name": "Tunisia"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.29,
+            43.542
+          ],
+          "distance_km": 1594.8,
+          "geometry": {
+            "coordinates": [
+              10.29,
+              43.542
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Large",
+          "port_name": "Livorno",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            7.416667,
+            43.733333
+          ],
+          "distance_km": 1405.2,
+          "geometry": {
+            "coordinates": [
+              7.416667,
+              43.733333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Monaco",
+          "source_country_name": "Monaco"
+        },
+        {
+          "coordinate_array_sedona": [
+            -1.05,
+            45.55
+          ],
+          "distance_km": 1135.6,
+          "geometry": {
+            "coordinates": [
+              -1.05,
+              45.55
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Le Verdon",
+          "source_country_name": "France"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.816667,
+            33.066667
+          ],
+          "distance_km": 1620.6,
+          "geometry": {
+            "coordinates": [
+              11.816667,
+              33.066667
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Abu Khammash",
+          "source_country_name": "Libya"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.091097256,
+            40.788158156
+          ],
+          "distance_km": 1793.4,
+          "geometry": {
+            "coordinates": [
+              14.091097256,
+              40.788158156
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Miseno",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.863,
+            35.855
+          ],
+          "distance_km": 1657.3,
+          "geometry": {
+            "coordinates": [
+              12.863,
+              35.855
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Scalo Vecchio",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.3,
+            45.233333
+          ],
+          "distance_km": 1823.9,
+          "geometry": {
+            "coordinates": [
+              12.3,
+              45.233333
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Di Chioggia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.734,
+            43.316
+          ],
+          "distance_km": 1840.9,
+          "geometry": {
+            "coordinates": [
+              13.734,
+              43.316
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Civitanova Marche",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.341,
+            37.987
+          ],
+          "distance_km": 1604.9,
+          "geometry": {
+            "coordinates": [
+              12.341,
+              37.987
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Levanzo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.291,
+            44.495
+          ],
+          "distance_km": 1785.7,
+          "geometry": {
+            "coordinates": [
+              12.291,
+              44.495
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Medium",
+          "port_name": "Porto Di Corsini",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.298,
+            45.697
+          ],
+          "distance_km": 1917.0,
+          "geometry": {
+            "coordinates": [
+              13.298,
+              45.697
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Grado",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.944,
+            40.748
+          ],
+          "distance_km": 1780.4,
+          "geometry": {
+            "coordinates": [
+              13.944,
+              40.748
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ischia",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.63,
+            38.222
+          ],
+          "distance_km": 1894.1,
+          "geometry": {
+            "coordinates": [
+              15.63,
+              38.222
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Villa San Giovanni",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            16.423705752,
+            41.283420643
+          ],
+          "distance_km": 1996.4,
+          "geometry": {
+            "coordinates": [
+              16.423705752,
+              41.283420643
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Trani",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.574,
+            44.081
+          ],
+          "distance_km": 1786.5,
+          "geometry": {
+            "coordinates": [
+              12.574,
+              44.081
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Rimini",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.964,
+            40.895
+          ],
+          "distance_km": 1703.0,
+          "geometry": {
+            "coordinates": [
+              12.964,
+              40.895
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Ponza",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            16.13,
+            38.723
+          ],
+          "distance_km": 1939.6,
+          "geometry": {
+            "coordinates": [
+              16.13,
+              38.723
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Vibo Valentia Marina",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.736,
+            38.181
+          ],
+          "distance_km": 1640.7,
+          "geometry": {
+            "coordinates": [
+              12.736,
+              38.181
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "San Vito Lo Capo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            11.213,
+            42.404
+          ],
+          "distance_km": 1612.4,
+          "geometry": {
+            "coordinates": [
+              11.213,
+              42.404
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Porto Ercole",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.273,
+            37.828
+          ],
+          "distance_km": 1862.2,
+          "geometry": {
+            "coordinates": [
+              15.273,
+              37.828
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Giardini Naxos",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.723,
+            37.985
+          ],
+          "distance_km": 1726.2,
+          "geometry": {
+            "coordinates": [
+              13.723,
+              37.985
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Termini Imerese",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.017,
+            43.857
+          ],
+          "distance_km": 1809.0,
+          "geometry": {
+            "coordinates": [
+              13.017,
+              43.857
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Fano",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.258,
+            41.283
+          ],
+          "distance_km": 1737.1,
+          "geometry": {
+            "coordinates": [
+              13.258,
+              41.283
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Terracina",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.892,
+            42.96
+          ],
+          "distance_km": 1839.9,
+          "geometry": {
+            "coordinates": [
+              13.892,
+              42.96
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "San Benedetto Del Tronto",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            9.326,
+            44.305
+          ],
+          "distance_km": 1568.4,
+          "geometry": {
+            "coordinates": [
+              9.326,
+              44.305
+            ],
+            "type": "Point"
+          },
+          "harbor_size": null,
+          "port_name": "Chiavari - Lavagna",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            10.234,
+            43.862
+          ],
+          "distance_km": 1607.2,
+          "geometry": {
+            "coordinates": [
+              10.234,
+              43.862
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Viareggio",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.097,
+            41.226
+          ],
+          "distance_km": 1722.5,
+          "geometry": {
+            "coordinates": [
+              13.097,
+              41.226
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "San Felice Circeo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            16.529,
+            39.672
+          ],
+          "distance_km": 1981.2,
+          "geometry": {
+            "coordinates": [
+              16.529,
+              39.672
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Corigliano Calabro",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            15.209,
+            37.735
+          ],
+          "distance_km": 1856.6,
+          "geometry": {
+            "coordinates": [
+              15.209,
+              37.735
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Riposta",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.885,
+            38.032
+          ],
+          "distance_km": 1652.9,
+          "geometry": {
+            "coordinates": [
+              12.885,
+              38.032
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Castellammare Del Golfo",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.11,
+            40.824
+          ],
+          "distance_km": 1795.8,
+          "geometry": {
+            "coordinates": [
+              14.11,
+              40.824
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Pozzuoli",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.852,
+            35.864
+          ],
+          "distance_km": 1656.2,
+          "geometry": {
+            "coordinates": [
+              12.852,
+              35.864
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Cala Pozzolana",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.859,
+            40.742
+          ],
+          "distance_km": 1773.2,
+          "geometry": {
+            "coordinates": [
+              13.859,
+              40.742
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Forio",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            8.396,
+            40.852
+          ],
+          "distance_km": 1332.2,
+          "geometry": {
+            "coordinates": [
+              8.396,
+              40.852
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Porto Torres",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            13.528,
+            37.278
+          ],
+          "distance_km": 1708.2,
+          "geometry": {
+            "coordinates": [
+              13.528,
+              37.278
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Very Small",
+          "port_name": "Porto Empedocle",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            14.236,
+            42.464
+          ],
+          "distance_km": 1850.1,
+          "geometry": {
+            "coordinates": [
+              14.236,
+              42.464
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Pescara",
+          "source_country_name": "Italy"
+        },
+        {
+          "coordinate_array_sedona": [
+            12.324,
+            37.933
+          ],
+          "distance_km": 1603.2,
+          "geometry": {
+            "coordinates": [
+              12.324,
+              37.933
+            ],
+            "type": "Point"
+          },
+          "harbor_size": "Small",
+          "port_name": "Favignana",
+          "source_country_name": "Italy"
+        }
+      ],
+      "filled": true,
+      "getFillColor": "@@=[217, 119, 6, 220]",
+      "getPosition": "@@=coordinate_array_sedona",
+      "getRadius": 1,
+      "id": "bd90a8e8-8df1-448d-b61d-57481f0b8bd0",
+      "opacity": 0.8,
+      "pickable": true,
+      "radiusMaxPixels": 11,
+      "radiusMinPixels": 3,
+      "radiusScale": 1
+    },
+    {
+      "@@type": "ScatterplotLayer",
+      "data": [
+        {
+          "coordinate_array_sedona": [
+            -5.516667,
+            35.9
+          ],
+          "geometry": {
+            "coordinates": [
+              -5.516667,
+              35.9
+            ],
+            "type": "Point"
+          },
+          "port_name": "Tangier-Mediterranean"
+        }
+      ],
+      "filled": true,
+      "getFillColor": "@@=[29, 78, 216, 220]",
+      "getPosition": "@@=coordinate_array_sedona",
+      "getRadius": 1,
+      "id": "1e8cd844-28c0-49e4-a610-e65e0e0f014a",
+      "opacity": 0.8,
+      "pickable": true,
+      "radiusMaxPixels": 15,
+      "radiusMinPixels": 7,
+      "radiusScale": 1
+    }
+  ],
+  "mapProvider": "carto",
+  "mapStyle": "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json",
+  "views": [
+    {
+      "@@type": "MapView",
+      "controller": true
+    }
+  ]
+};
+    const tooltip = true;
+    const customLibraries = null;
+    const configuration = null;
+
+    const deckInstance = createDeck({
+                  container,
+      jsonInput,
+      tooltip,
+      customLibraries,
+      configuration,
+          });
+
+  </script>
+</html>

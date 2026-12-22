@@ -1,0 +1,7 @@
+dataset,rows_in_scope,rows_cleaned,rows_excluded,notes
+BACI,10580049,10580049,0,2024 only; HS6 string; missing quantity kept
+WGI,1281,1281,0,208 economies with six available dimensions
+WDI,1330,1085,245,Economies only; LPI 2022; missing values preserved
+GeoDist,50176,50176,0,dist (km) primary; weighted distances nullable
+Natural Earth,258,258,0,1 geometries reviewed; ADM0_A3 preserved
+WPI,3807,3807,0,3806 representative sites; unresolved codes retained

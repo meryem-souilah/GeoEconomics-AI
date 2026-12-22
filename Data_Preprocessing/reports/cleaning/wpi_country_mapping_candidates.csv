@@ -1,0 +1,196 @@
+country_name,port_count,iso3_candidate,mapping_method
+United States,666,USA,pycountry_lookup
+Canada,285,CAN,pycountry_lookup
+United Kingdom,186,GBR,pycountry_lookup
+Japan,163,JPN,pycountry_lookup
+Norway,141,NOR,pycountry_lookup
+Italy,123,ITA,pycountry_lookup
+Indonesia,123,IDN,pycountry_lookup
+Sweden,92,SWE,pycountry_lookup
+Philippines,71,PHL,pycountry_lookup
+Denmark,69,DNK,pycountry_lookup
+Russia,68,RUS,documented_alias
+Australia,66,AUS,pycountry_lookup
+France,66,FRA,pycountry_lookup
+China,66,CHN,pycountry_lookup
+Greece,57,GRC,pycountry_lookup
+India,55,IND,pycountry_lookup
+Turkey,54,TUR,documented_alias
+Spain,52,ESP,pycountry_lookup
+Brazil,45,BRA,pycountry_lookup
+Iceland,43,ISL,pycountry_lookup
+Chile,39,CHL,pycountry_lookup
+Argentina,37,ARG,pycountry_lookup
+Finland,37,FIN,pycountry_lookup
+Germany,36,DEU,pycountry_lookup
+Malaysia,35,MYS,pycountry_lookup
+Mexico,35,MEX,pycountry_lookup
+Cuba,34,CUB,pycountry_lookup
+Egypt,32,EGY,pycountry_lookup
+Venezuela,31,VEN,documented_alias
+Nigeria,28,NGA,pycountry_lookup
+Ukraine,26,UKR,pycountry_lookup
+Greenland,23,GRL,pycountry_lookup
+Papua New Guinea,22,PNG,pycountry_lookup
+New Zealand,22,NZL,pycountry_lookup
+Thailand,21,THA,pycountry_lookup
+Angola,21,AGO,pycountry_lookup
+Ireland,21,IRL,pycountry_lookup
+Peru,20,PER,pycountry_lookup
+United Arab Emirates,20,ARE,pycountry_lookup
+Estonia,19,EST,pycountry_lookup
+Portugal,18,PRT,pycountry_lookup
+Iran,18,IRN,documented_alias
+Netherlands,18,NLD,pycountry_lookup
+Dominican Republic,17,DOM,pycountry_lookup
+Algeria,17,DZA,pycountry_lookup
+Vietnam,16,VNM,documented_alias
+Croatia,16,HRV,pycountry_lookup
+Tunisia,16,TUN,pycountry_lookup
+Saudi Arabia,16,SAU,pycountry_lookup
+South Korea,14,KOR,documented_alias
+Puerto Rico,14,PRI,pycountry_lookup
+Colombia,14,COL,pycountry_lookup
+Libya,14,LBY,pycountry_lookup
+Madagascar,13,MDG,pycountry_lookup
+Morocco,12,MAR,pycountry_lookup
+Panama,12,PAN,pycountry_lookup
+Mozambique,11,MOZ,pycountry_lookup
+Jamaica,11,JAM,pycountry_lookup
+Romania,11,ROU,pycountry_lookup
+North Korea,10,PRK,documented_alias
+Poland,10,POL,pycountry_lookup
+Trinidad and Tobago,10,TTO,pycountry_lookup
+Gabon,10,GAB,pycountry_lookup
+Yemen,10,YEM,pycountry_lookup
+Faroe Islands,9,FRO,pycountry_lookup
+Antarctica,8,ATA,pycountry_lookup
+Tanzania,8,TZA,documented_alias
+Honduras,8,HND,pycountry_lookup
+Uruguay,8,URY,pycountry_lookup
+Taiwan,8,TWN,documented_alias
+South Africa,8,ZAF,pycountry_lookup
+Oman,7,OMN,pycountry_lookup
+Belgium,7,BEL,pycountry_lookup
+Cameroon,7,CMR,pycountry_lookup
+Equatorial Guinea,7,GNQ,pycountry_lookup
+Qatar,7,QAT,pycountry_lookup
+Burma,7,MMR,documented_alias
+Solomon Islands,6,SLB,pycountry_lookup
+Costa Rica,6,CRI,pycountry_lookup
+Sri Lanka,6,LKA,pycountry_lookup
+Somalia,6,SOM,pycountry_lookup
+Ecuador,6,ECU,pycountry_lookup
+French Polynesia,6,PYF,pycountry_lookup
+Iraq,6,IRQ,pycountry_lookup
+Cyprus,6,CYP,pycountry_lookup
+Kuwait,6,KWT,pycountry_lookup
+U.S. Virgin Islands,6,VIR,documented_alias
+The Bahamas,6,BHS,documented_alias
+Senegal,6,SEN,pycountry_lookup
+Israel,5,ISR,pycountry_lookup
+Nicaragua,5,NIC,pycountry_lookup
+Latvia,5,LVA,pycountry_lookup
+Fiji,5,FJI,pycountry_lookup
+Singapore,5,SGP,pycountry_lookup
+Haiti,5,HTI,pycountry_lookup
+Lebanon,5,LBN,pycountry_lookup
+Brunei,5,BRN,documented_alias
+Cote D'Ivoire,5,CIV,documented_alias
+Kenya,4,KEN,pycountry_lookup
+Guinea,4,GIN,pycountry_lookup
+Sudan,4,SDN,pycountry_lookup
+"Saint Helena, Ascension, and Tristan da Cunha",4,SHN,documented_alias
+Reunion,4,REU,documented_alias
+Bahrain,4,BHR,pycountry_lookup
+Congo (Brazzaville),4,COG,documented_alias
+Liberia,4,LBR,pycountry_lookup
+Federated States of Micronesia,4,FSM,documented_alias
+Guadeloupe,4,GLP,pycountry_lookup
+Comoros,4,COM,pycountry_lookup
+Montenegro,4,MNE,pycountry_lookup
+Albania,4,ALB,pycountry_lookup
+Suriname,4,SUR,pycountry_lookup
+Bermuda,4,BMU,pycountry_lookup
+Curacao,4,CUW,documented_alias
+Ghana,4,GHA,pycountry_lookup
+Caribbean Netherlands,4,BES,documented_alias
+Syria,3,SYR,documented_alias
+Guatemala,3,GTM,pycountry_lookup
+Guernsey,3,GGY,pycountry_lookup
+Marshall Islands,3,MHL,pycountry_lookup
+Northern Mariana Islands,3,MNP,pycountry_lookup
+Svalbard,3,SJM,documented_alias
+El Salvador,3,SLV,pycountry_lookup
+New Caledonia,3,NCL,pycountry_lookup
+Tonga,3,TON,pycountry_lookup
+Sierra Leone,3,SLE,pycountry_lookup
+Saint Lucia,3,LCA,pycountry_lookup
+South Georgia and South Sandwich Islands,3,,unmatched
+Kiribati,3,KIR,pycountry_lookup
+Congo (Kinshasa),3,COD,documented_alias
+Turks and Caicos Islands,3,TCA,pycountry_lookup
+Guyana,3,GUY,pycountry_lookup
+Pakistan,3,PAK,pycountry_lookup
+Georgia,3,GEO,pycountry_lookup
+Vanuatu,3,VUT,pycountry_lookup
+Aruba,2,ABW,pycountry_lookup
+Togo,2,TGO,pycountry_lookup
+Mauritius,2,MUS,pycountry_lookup
+Mauritania,2,MRT,pycountry_lookup
+Sint Maarten,2,SXM,documented_alias
+Cambodia,2,KHM,pycountry_lookup
+Malta,2,MLT,pycountry_lookup
+Slovenia,2,SVN,pycountry_lookup
+Cabo Verde,2,CPV,pycountry_lookup
+Sao Tome and Principe,2,STP,pycountry_lookup
+Belize,2,BLZ,pycountry_lookup
+Cayman Islands,2,CYM,pycountry_lookup
+Djibouti,2,DJI,pycountry_lookup
+Western Sahara,2,ESH,pycountry_lookup
+Dominica,2,DMA,pycountry_lookup
+Namibia,2,NAM,pycountry_lookup
+Saint Kitts and Nevis,2,KNA,pycountry_lookup
+Lithuania,2,LTU,pycountry_lookup
+Saint Pierre and Miquelon,2,SPM,pycountry_lookup
+Guinea-Bissau,2,GNB,pycountry_lookup
+Bulgaria,2,BGR,pycountry_lookup
+Isle of Man,2,IMN,pycountry_lookup
+Eritrea,2,ERI,pycountry_lookup
+Bangladesh,2,BGD,pycountry_lookup
+Monaco,1,MCO,pycountry_lookup
+Gibraltar,1,GIB,pycountry_lookup
+British Virgin Islands,1,VGB,pycountry_lookup
+Jersey,1,JEY,pycountry_lookup
+Christmas Island,1,CXR,pycountry_lookup
+Johnson Atoll,1,,requires_review
+Palau,1,PLW,pycountry_lookup
+Jordan,1,JOR,pycountry_lookup
+Bosnia and Herzegovina,1,BIH,pycountry_lookup
+Norfolk Island,1,NFK,pycountry_lookup
+Hong Kong,1,HKG,pycountry_lookup
+Macau,1,MAC,documented_alias
+French Guiana,1,GUF,pycountry_lookup
+Barbados,1,BRB,pycountry_lookup
+Grenada,1,GRD,pycountry_lookup
+Falkland Islands (Islas Malvinas),1,FLK,documented_alias
+Paraguay,1,PRY,pycountry_lookup
+Tuvalu,1,TUV,pycountry_lookup
+Guam,1,GUM,pycountry_lookup
+Nauru,1,NRU,pycountry_lookup
+British Indian Ocean Territory,1,IOT,pycountry_lookup
+Martinique,1,MTQ,pycountry_lookup
+Samoa,1,WSM,pycountry_lookup
+Saint Vincent and the Grenadines (Windward Islands),1,VCT,documented_alias
+Wake Island,1,,requires_review
+Cook Islands,1,COK,pycountry_lookup
+Midway Islands,1,,requires_review
+Wallis and Futuna,1,WLF,pycountry_lookup
+Timor-Leste,1,TLS,pycountry_lookup
+The Gambia,1,GMB,documented_alias
+American Samoa,1,ASM,pycountry_lookup
+Niue,1,NIU,pycountry_lookup
+Antigua and Barbuda,1,ATG,pycountry_lookup
+Maldives,1,MDV,pycountry_lookup
+Benin,1,BEN,pycountry_lookup
+Seychelles,1,SYC,pycountry_lookup

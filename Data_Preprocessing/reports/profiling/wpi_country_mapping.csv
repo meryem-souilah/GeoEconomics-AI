@@ -1,0 +1,196 @@
+country_name,port_count,iso3_candidate,matched
+Albania,4,ALB,True
+Algeria,17,DZA,True
+American Samoa,1,ASM,True
+Angola,21,AGO,True
+Antarctica,8,ATA,True
+Antigua and Barbuda,1,ATG,True
+Argentina,37,ARG,True
+Aruba,2,ABW,True
+Australia,66,AUS,True
+Bahrain,4,BHR,True
+Bangladesh,2,BGD,True
+Barbados,1,BRB,True
+Belgium,7,BEL,True
+Belize,2,BLZ,True
+Benin,1,BEN,True
+Bermuda,4,BMU,True
+Bosnia and Herzegovina,1,BIH,True
+Brazil,45,BRA,True
+British Indian Ocean Territory,1,IOT,True
+British Virgin Islands,1,VGB,True
+Brunei,5,,False
+Bulgaria,2,BGR,True
+Burma,7,,False
+Cabo Verde,2,CPV,True
+Cambodia,2,KHM,True
+Cameroon,7,CMR,True
+Canada,285,CAN,True
+Caribbean Netherlands,4,,False
+Cayman Islands,2,CYM,True
+Chile,39,CHL,True
+China,66,CHN,True
+Christmas Island,1,CXR,True
+Colombia,14,COL,True
+Comoros,4,COM,True
+Congo (Brazzaville),4,,False
+Congo (Kinshasa),3,,False
+Cook Islands,1,COK,True
+Costa Rica,6,CRI,True
+Cote D'Ivoire,5,,False
+Croatia,16,HRV,True
+Cuba,34,CUB,True
+Curacao,4,,False
+Cyprus,6,CYP,True
+Denmark,69,DNK,True
+Djibouti,2,DJI,True
+Dominica,2,DMA,True
+Dominican Republic,17,DOM,True
+Ecuador,6,ECU,True
+Egypt,32,EGY,True
+El Salvador,3,SLV,True
+Equatorial Guinea,7,GNQ,True
+Eritrea,2,ERI,True
+Estonia,19,EST,True
+Falkland Islands (Islas Malvinas),1,,False
+Faroe Islands,9,FRO,True
+Federated States of Micronesia,4,FSM,True
+Fiji,5,FJI,True
+Finland,37,FIN,True
+France,66,FRA,True
+French Guiana,1,GUF,True
+French Polynesia,6,PYF,True
+Gabon,10,GAB,True
+Georgia,3,GEO,True
+Germany,36,DEU,True
+Ghana,4,GHA,True
+Gibraltar,1,GIB,True
+Greece,57,GRC,True
+Greenland,23,GRL,True
+Grenada,1,GRD,True
+Guadeloupe,4,GLP,True
+Guam,1,GUM,True
+Guatemala,3,GTM,True
+Guernsey,3,GGY,True
+Guinea,4,GIN,True
+Guinea-Bissau,2,GNB,True
+Guyana,3,GUY,True
+Haiti,5,HTI,True
+Honduras,8,HND,True
+Hong Kong,1,HKG,True
+Iceland,43,ISL,True
+India,55,IND,True
+Indonesia,123,IDN,True
+Iran,18,IRN,True
+Iraq,6,IRQ,True
+Ireland,21,IRL,True
+Isle of Man,2,IMN,True
+Israel,5,ISR,True
+Italy,123,ITA,True
+Jamaica,11,JAM,True
+Japan,163,JPN,True
+Jersey,1,JEY,True
+Johnson Atoll,1,,False
+Jordan,1,JOR,True
+Kenya,4,KEN,True
+Kiribati,3,KIR,True
+Kuwait,6,KWT,True
+Latvia,5,LVA,True
+Lebanon,5,LBN,True
+Liberia,4,LBR,True
+Libya,14,LBY,True
+Lithuania,2,LTU,True
+Macau,1,,False
+Madagascar,13,MDG,True
+Malaysia,35,MYS,True
+Maldives,1,MDV,True
+Malta,2,MLT,True
+Marshall Islands,3,MHL,True
+Martinique,1,MTQ,True
+Mauritania,2,MRT,True
+Mauritius,2,MUS,True
+Mexico,35,MEX,True
+Midway Islands,1,,False
+Monaco,1,MCO,True
+Montenegro,4,MNE,True
+Morocco,12,MAR,True
+Mozambique,11,MOZ,True
+Namibia,2,NAM,True
+Nauru,1,NRU,True
+Netherlands,18,NLD,True
+New Caledonia,3,NCL,True
+New Zealand,22,NZL,True
+Nicaragua,5,NIC,True
+Nigeria,28,NGA,True
+Niue,1,NIU,True
+Norfolk Island,1,NFK,True
+North Korea,10,PRK,True
+Northern Mariana Islands,3,MNP,True
+Norway,141,NOR,True
+Oman,7,OMN,True
+Pakistan,3,PAK,True
+Palau,1,PLW,True
+Panama,12,PAN,True
+Papua New Guinea,22,PNG,True
+Paraguay,1,PRY,True
+Peru,20,PER,True
+Philippines,71,PHL,True
+Poland,10,POL,True
+Portugal,18,PRT,True
+Puerto Rico,14,PRI,True
+Qatar,7,QAT,True
+Reunion,4,,False
+Romania,11,ROU,True
+Russia,68,,False
+"Saint Helena, Ascension, and Tristan da Cunha",4,,False
+Saint Kitts and Nevis,2,KNA,True
+Saint Lucia,3,LCA,True
+Saint Pierre and Miquelon,2,SPM,True
+Saint Vincent and the Grenadines (Windward Islands),1,,False
+Samoa,1,WSM,True
+Sao Tome and Principe,2,STP,True
+Saudi Arabia,16,SAU,True
+Senegal,6,SEN,True
+Seychelles,1,SYC,True
+Sierra Leone,3,SLE,True
+Singapore,5,SGP,True
+Sint Maarten,2,,False
+Slovenia,2,SVN,True
+Solomon Islands,6,SLB,True
+Somalia,6,SOM,True
+South Africa,8,ZAF,True
+South Georgia and South Sandwich Islands,3,,False
+South Korea,14,KOR,True
+Spain,52,ESP,True
+Sri Lanka,6,LKA,True
+Sudan,4,SDN,True
+Suriname,4,SUR,True
+Svalbard,3,,False
+Sweden,92,SWE,True
+Syria,3,SYR,True
+Taiwan,8,TWN,True
+Tanzania,8,TZA,True
+Thailand,21,THA,True
+The Bahamas,6,,False
+The Gambia,1,,False
+Timor-Leste,1,TLS,True
+Togo,2,TGO,True
+Tonga,3,TON,True
+Trinidad and Tobago,10,TTO,True
+Tunisia,16,TUN,True
+Turkey,54,,False
+Turks and Caicos Islands,3,TCA,True
+Tuvalu,1,TUV,True
+U.S. Virgin Islands,6,,False
+Ukraine,26,UKR,True
+United Arab Emirates,20,ARE,True
+United Kingdom,186,GBR,True
+United States,666,USA,True
+Uruguay,8,URY,True
+Vanuatu,3,VUT,True
+Venezuela,31,VEN,True
+Vietnam,16,VNM,True
+Wake Island,1,,False
+Wallis and Futuna,1,WLF,True
+Western Sahara,2,ESH,True
+Yemen,10,YEM,True

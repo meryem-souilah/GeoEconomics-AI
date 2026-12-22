@@ -1,0 +1,31 @@
+continent,subregion,territories,territories_with_ports,ports_strict,ports_inclusive,large_medium,share_world_ports_pct
+North America,Northern America,5,5,639,971,55,25.512348922753546
+Europe,Northern Europe,15,15,351,624,42,16.395165528113505
+Europe,Southern Europe,17,11,129,280,25,7.3568050446663165
+Asia,South-Eastern Asia,13,10,133,269,14,7.067787703625854
+Asia,Eastern Asia,8,7,132,261,36,6.857593273778245
+South America,South America,15,12,131,208,16,5.465055176037835
+Europe,Western Europe,9,5,97,141,30,3.704676826064109
+Asia,Western Asia,22,17,54,141,8,3.704676826064109
+North America,Caribbean,28,23,68,130,15,3.415659485023647
+Europe,Eastern Europe,10,5,77,116,16,3.047819232790331
+Africa,Northern Africa,8,6,43,92,12,2.417235943247504
+Oceania,Australia and New Zealand,5,3,45,89,13,2.3384130320546506
+Asia,Southern Asia,9,5,36,82,8,2.1544929059379925
+North America,Central America,8,8,40,73,7,1.9180241723594325
+Africa,Eastern Africa,17,9,19,49,1,1.2874408828166053
+Africa,Western Africa,16,13,27,47,4,1.2348922753547031
+Oceania,Melanesia,5,5,18,36,0,0.9458749343142406
+Africa,Middle Africa,9,7,12,32,1,0.8407777193904361
+Oceania,Polynesia,9,8,7,15,0,0.3941145559642669
+Oceania,Micronesia,7,7,6,15,0,0.3941145559642669
+Africa,Southern Africa,5,2,3,10,1,0.2627430373095113
+Antarctica,Antarctica,1,1,2,6,0,0.1576458223857068
+Seven seas (open ocean),Western Africa,1,1,1,4,1,0.10509721492380451
+Seven seas (open ocean),Seven seas (open ocean),4,2,3,4,0,0.10509721492380451
+North America,Seven seas (open ocean),1,1,0,3,0,0.0788229111928534
+Seven seas (open ocean),Eastern Africa,2,2,2,3,0,0.0788229111928534
+Seven seas (open ocean),Southern Asia,1,1,1,1,0,0.02627430373095113
+Asia,Seven seas (open ocean),1,1,0,1,0,0.02627430373095113
+Asia,Central Asia,6,0,0,0,0,0.0
+Seven seas (open ocean),Central America,1,0,0,0,0,0.0

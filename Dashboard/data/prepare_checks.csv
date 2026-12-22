@@ -1,0 +1,8 @@
+check,passed,detail
+produits_couverts,True,511 / 511 produits prioritaires ont des fournisseurs extraits
+valeur_par_produit,True,écart relatif max 1.11e-16 entre la somme extraite et total_value_usd (phase 07)
+fournisseur_dominant,True,511 / 511 produits : 1er fournisseur extrait = fournisseur dominant (phase 07)
+cr1,True,écart max 1.42e-14 point entre la part extraite et cr1_pct (phase 07)
+nombre_fournisseurs,True,511 / 511 produits : même nombre de fournisseurs que la phase 07
+total_produits_prioritaires,True,"47,641,250,373 USD extraits pour 47,641,250,373 USD en phase 07"
+noms_francais,True,240 / 249 entités avec un nom NAME_FR ; sans nom français (nom BACI conservé) : TKL

@@ -1,0 +1,2 @@
+input_rows,output_rows,invalid_rows,exact_duplicates_removed,conflicting_key_groups,conflicting_rows,quantity_unusable_before,quantity_null_after,total_value_1000_usd,year,reconciled
+10580049,10580049,0,0,0,0,339564,339564,22833026180.541225,2024,True

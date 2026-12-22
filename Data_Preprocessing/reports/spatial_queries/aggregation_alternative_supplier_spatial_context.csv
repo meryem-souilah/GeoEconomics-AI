@@ -1,0 +1,70 @@
+candidate_entity_key,candidate_name,candidate_country_key,shortlisted_products,rank1_products,mean_score_balanced,cepii_distance_km,listed_port_sites_phase05,assigned_ports,nearest_port_to_reference_km,ports_within_2000km,strategic_zone_ports,strategic_zones,port_context
+ITA,Italy,ITA,389,36,79.88125818353443,1903.561,123.0,122,1273.364078248984,111.0,0.0,,ports_within_2000km_of_reference
+NLD,Netherlands,NLD,367,56,80.92761596373603,2243.923,18.0,22,1870.987867127472,11.0,0.0,,ports_within_2000km_of_reference
+ESP,Spain,ESP,311,177,82.88293045291341,762.6525,52.0,54,18.055472963522945,54.0,12.0,gibraltar,ports_within_2000km_of_reference
+DEU,Germany,DEU,206,15,77.70243525988278,2237.169,36.0,36,2161.572807273548,0.0,0.0,,distant_ports_only
+PRT,Portugal,PRT,182,153,83.44271946216206,561.6362,18.0,17,250.45447310641782,15.0,0.0,,ports_within_2000km_of_reference
+CHE,Switzerland,CHE,179,32,84.16620002013734,1872.268,,0,,,,,no_referenced_port (transit via third-country ports)
+BEL,Belgium,BEL,176,3,80.13602676255492,2078.484,7.0,7,1816.8761270609027,7.0,0.0,,ports_within_2000km_of_reference
+DNK,Denmark,DNK,93,2,80.0411744592698,2832.958,69.0,67,2413.5133800453964,0.0,0.0,,distant_ports_only
+AUT,Austria,AUT,79,1,79.49638594416874,2488.828,,0,,,,,no_referenced_port (transit via third-country ports)
+FRA,France,FRA,77,5,75.59066718062257,1816.853,66.0,75,912.2090871405684,65.0,26.0,english_channel,ports_within_2000km_of_reference
+GBR,United Kingdom,GBR,60,1,78.5357685546628,2017.175,186.0,185,1558.4763751852706,70.0,41.0,english_channel,ports_within_2000km_of_reference
+TUR,Türkiye,TUR,43,6,69.27091204680004,3230.062,54.0,54,2823.3009077166903,0.0,16.0,bosphorus,distant_ports_only
+IRL,Ireland,IRL,42,0,80.13177616334065,2148.598,21.0,21,1781.33110765975,16.0,0.0,,ports_within_2000km_of_reference
+USA,United States,USA,38,4,68.68103331617918,5840.309,666.0,661,5186.11106535916,0.0,0.0,,distant_ports_only
+LUX,Luxembourg,LUX,37,4,82.15235084993112,2034.186,,0,,,,,no_referenced_port (transit via third-country ports)
+CHN,China,CHN,27,4,62.75479037630398,9951.105,66.0,64,9876.561321642206,0.0,0.0,,distant_ports_only
+POL,Poland,POL,20,1,74.95468578518638,3003.534,10.0,10,2496.242473886637,0.0,0.0,,distant_ports_only
+IND,India,IND,18,0,63.09292195509917,7782.559,55.0,55,7237.729472082659,0.0,0.0,,distant_ports_only
+CZE,Czechia,CZE,17,1,76.6857314218323,2490.774,,0,,,,,no_referenced_port (transit via third-country ports)
+CAN,Canada,CAN,15,1,70.97102981155054,6177.698,285.0,284,4063.358841212265,0.0,0.0,,distant_ports_only
+JPN,Japan,JPN,13,1,61.02927749641607,11534.55,163.0,163,10561.060515795883,0.0,0.0,,distant_ports_only
+KOR,"Korea, Republic of",KOR,10,1,58.85621365688422,10750.38,14.0,14,10506.272001567337,0.0,0.0,,distant_ports_only
+HUN,Hungary,HUN,9,0,74.2718646061797,2628.122,,0,,,,,no_referenced_port (transit via third-country ports)
+FIN,Finland,FIN,9,0,77.85543365894678,3705.295,37.0,32,3350.0881874738498,0.0,0.0,,distant_ports_only
+ARE,United Arab Emirates,ARE,7,3,71.63215394520546,5957.76,20.0,14,5678.828922392542,0.0,10.0,hormuz,distant_ports_only
+LTU,Lithuania,LTU,7,0,76.65758051958848,3387.249,2.0,2,2986.2264379907756,0.0,0.0,,distant_ports_only
+SWE,Sweden,SWE,7,0,78.51317266013173,3355.988,92.0,91,2588.8808548879447,0.0,0.0,,distant_ports_only
+HKG,Hong Kong,HKG,6,0,64.19628902174169,11190.01,1.0,1,10981.68423489349,0.0,0.0,,distant_ports_only
+ROU,Romania,ROU,6,1,75.25338000035103,3042.643,11.0,11,2986.623519969617,0.0,0.0,,distant_ports_only
+VNM,Viet Nam,VNM,6,1,58.70991424955604,10642.98,16.0,15,10513.226603160725,0.0,0.0,,distant_ports_only
+EGY,Egypt,EGY,6,0,69.34353965973138,3601.095,32.0,32,3065.8154669677338,0.0,22.0,suez,distant_ports_only
+UZB,Uzbekistan,UZB,6,0,65.19305371849357,6536.154,,0,,,,,no_referenced_port (transit via third-country ports)
+AUS,Australia,AUS,5,1,65.9559701312673,18008.29,66.0,66,14033.726296277604,0.0,0.0,,distant_ports_only
+RUS,Russian Federation,RUS,5,1,66.58715712528631,4156.454,68.0,76,2852.28621993094,0.0,0.0,,distant_ports_only
+BRA,Brazil,BRA,5,0,63.053875459080224,7665.229,45.0,44,5559.005372071014,0.0,0.0,,distant_ports_only
+MYS,Malaysia,MYS,4,0,65.84526152421509,11514.28,35.0,34,10955.278935454528,0.0,16.0,malacca,distant_ports_only
+ZAF,South Africa,ZAF,4,0,66.21133239873993,8012.916,8.0,8,8013.485074762057,0.0,0.0,,distant_ports_only
+MLT,Malta,MLT,4,0,80.76464139977719,1957.426,2.0,2,1805.3653306375702,2.0,0.0,,ports_within_2000km_of_reference
+HRV,Croatia,HRV,3,0,77.30058820940376,2333.773,16.0,16,1909.7736355470051,10.0,0.0,,ports_within_2000km_of_reference
+SAU,Saudi Arabia,SAU,3,0,62.99005386468303,5246.646,16.0,15,3925.954137699311,0.0,0.0,,distant_ports_only
+THA,Thailand,THA,3,0,60.335534546017925,10701.82,21.0,17,10517.49269906127,0.0,1.0,malacca,distant_ports_only
+ISR,Israel,ISR,3,0,70.67871072326217,3861.431,5.0,5,3710.0676112406754,0.0,1.0,suez,distant_ports_only
+GRC,Greece,GRC,3,0,77.74668463621393,2775.634,57.0,57,2272.3103220907774,0.0,0.0,,distant_ports_only
+SVN,Slovenia,SVN,3,0,79.71695598670603,2246.859,2.0,2,1927.2473090795552,2.0,0.0,,ports_within_2000km_of_reference
+SGP,Singapore,SGP,3,0,70.99119675064712,11828.8,5.0,5,11652.302877457201,0.0,5.0,malacca,distant_ports_only
+ARG,Argentina,ARG,2,0,61.86968273893239,9348.923,37.0,36,9249.330474743248,0.0,0.0,,distant_ports_only
+CHL,Chile,CHL,2,0,64.19051328533814,10042.32,39.0,39,9093.37793402091,0.0,0.0,,distant_ports_only
+BLR,Belarus,BLR,2,0,70.10460426273488,3470.514,,0,,,,,no_referenced_port (transit via third-country ports)
+BGR,Bulgaria,BGR,2,0,75.56132181924224,2783.637,2.0,2,2923.023754677286,0.0,0.0,,distant_ports_only
+QAT,Qatar,QAT,2,0,65.7498006419826,5656.952,7.0,4,5492.3796718355115,0.0,0.0,,distant_ports_only
+KWT,Kuwait,KWT,2,0,70.7211695674375,5159.944,6.0,6,4993.329618103087,0.0,0.0,,distant_ports_only
+NOR,Norway,NOR,2,0,78.799497506157,3152.955,141.0,144,2626.50480581235,0.0,0.0,,distant_ports_only
+SLV,El Salvador,SLV,2,0,56.02978501289784,8472.048,3.0,3,8469.699649736951,0.0,0.0,,distant_ports_only
+UKR,Ukraine,UKR,2,0,70.1662129975289,3524.49,26.0,17,3022.265791218334,0.0,0.0,,distant_ports_only
+IRN,"Iran, Islamic Republic of",IRN,1,0,61.807220224711344,5246.054,18.0,16,4983.3208527634915,0.0,5.0,hormuz,distant_ports_only
+IDN,Indonesia,IDN,1,0,60.18826140157637,12569.47,123.0,113,10600.542970656963,0.0,17.0,malacca,distant_ports_only
+GHA,Ghana,GHA,1,0,71.55344176994825,3242.511,4.0,4,3399.182679211344,0.0,0.0,,distant_ports_only
+BFA,Burkina Faso,BFA,1,0,67.37625846771058,2471.663,,0,,,,,no_referenced_port (transit via third-country ports)
+BEN,Benin,BEN,1,0,71.71078971194243,3223.293,1.0,1,3371.588896874413,0.0,0.0,,distant_ports_only
+BIH,Bosnia and Herzegovina,BIH,1,0,74.42051841978093,2433.354,1.0,1,2129.294386284267,0.0,0.0,,distant_ports_only
+DZA,Algeria,DZA,1,0,65.40011195707673,945.4926,17.0,17,342.82611316846663,17.0,0.0,,ports_within_2000km_of_reference
+ISL,Iceland,ISL,1,0,78.26583135413436,3507.608,42.0,42,3220.7380926150736,0.0,0.0,,distant_ports_only
+OMN,Oman,OMN,1,0,70.00872675885293,6384.613,7.0,7,5894.653365504047,0.0,2.0,hormuz,distant_ports_only
+LBR,Liberia,LBR,1,0,70.60085907551361,3109.274,4.0,4,3320.429452479496,0.0,0.0,,distant_ports_only
+LAO,Lao People's Democratic Republic,LAO,1,0,27.61336549177123,10592.3,,0,,,,,no_referenced_port (transit via third-country ports)
+NAM,Namibia,NAM,1,0,67.88965623295469,6790.838,2.0,2,6846.237461902724,0.0,0.0,,distant_ports_only
+SDN,Sudan,SDN,1,0,61.93077799433818,4441.3,4.0,4,4540.679574340035,0.0,0.0,,distant_ports_only
+SVK,Slovakia,SVK,1,0,78.04939524000054,2537.356,,0,,,,,no_referenced_port (transit via third-country ports)
+TGO,Togo,TGO,1,0,68.82952373297994,3214.571,2.0,2,3366.521117278063,0.0,0.0,,distant_ports_only

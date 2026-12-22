@@ -1,0 +1,6 @@
+indicator,source_year,observations,available,missing,missing_pct
+fdi,2024,217,201,16,7.3733
+gdp,2024,217,200,17,7.8341
+gdp_growth,2024,217,200,17,7.8341
+inflation,2024,217,176,41,18.894
+lpi,2022,217,138,79,36.4055

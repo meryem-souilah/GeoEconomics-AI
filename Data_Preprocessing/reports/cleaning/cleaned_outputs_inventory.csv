@@ -1,0 +1,8 @@
+dataset,path,expected_rows,actual_rows,size_MiB,readback_ok
+BACI,cleaned/baci/trade_2024.parquet,10580049,10580049,115.835,True
+WGI,cleaned/wgi/governance_2024.parquet,1281,1281,0.055,True
+WDI,cleaned/wdi/economic_indicators_reference_2024.parquet,1085,1085,0.019,True
+GeoDist,cleaned/geodist/bilateral_distances.parquet,50176,50176,1.198,True
+Natural Earth,cleaned/countries/world_boundaries.parquet,258,258,6.439,True
+WPI records,cleaned/ports/ports_records.parquet,3807,3807,0.428,True
+WPI sites,cleaned/ports/ports_sites.parquet,3806,3806,0.427,True

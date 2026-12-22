@@ -1,0 +1,110 @@
+column,explicit_missing,implicit_missing,total_missing,missing_percentage
+IHO S-130 Sea Area,0,3807,3807,100.0
+IHO S-57 Electronic Navigational Chart,0,3807,3807,100.0
+IHO S-101 Electronic Navigational Chart,0,3807,3807,100.0
+Underkeel Clearance Management System,28,3774,3802,99.8687
+Chemical Holding Tank Disposal,0,3796,3796,99.7111
+Services -Diving,0,3779,3779,99.2645
+Search and Rescue,0,3776,3776,99.1857
+Supplies - Aviation Fuel,0,3774,3774,99.1332
+Services - Ice Breaking,0,3773,3773,99.1069
+Facilities - Dangerous Cargo Anchorage,0,3770,3770,99.0281
+Cranes Container,0,3764,3764,98.8705
+Facilities - Ice Mooring,0,3740,3740,98.2401
+Traffic Separation Scheme,0,3739,3739,98.2138
+Degaussing,0,3728,3728,97.9249
+Vessel Traffic Service,0,3711,3711,97.4783
+Facilities - Beach Mooring,0,3673,3673,96.4802
+Facilities - Other,0,3656,3656,96.0336
+Port Security,0,3509,3509,92.1723
+Harbor Use,0,3473,3473,91.2267
+Facilities - Oil Terminal,0,3438,3438,90.3073
+Facilities - LNG Terminal,0,3420,3420,89.8345
+Facilities - Med Mooring,0,3392,3392,89.099
+Lifts - 100+ Tons,0,3307,3307,86.8663
+Pilotage - Local Assistance,0,3287,3287,86.341
+Services -Steam,0,3262,3262,85.6843
+Facilities - Ro-Ro,0,3258,3258,85.5792
+Facilities - Container,0,3233,3233,84.9225
+Facilities - Solid Bulk,0,3196,3196,83.9506
+Facilities - Liquid Bulk,0,3180,3180,83.5303
+Cranes - Floating,0,3145,3145,82.611
+Facilities - Breakbulk,0,3127,3127,82.1382
+Lifts - 50-100 Tons,0,3047,3047,80.0368
+Dry Dock,77,2969,3046,80.0105
+Services - Navigation Equipment,0,3035,3035,79.7216
+Alternate Port Name,0,2940,2940,77.2262
+Services - Electrical Repair,0,2904,2904,76.2805
+Services - Electricity,0,2796,2796,73.4437
+Quarantine - Other,0,2694,2694,70.7644
+Lifts - 25-49 Tons,0,2691,2691,70.6856
+Tugs - Salvage,0,2625,2625,68.9519
+Supplies - Deck,0,2491,2491,65.4321
+Supplies - Engine,0,2486,2486,65.3008
+Pilotage - Advisable,0,2483,2483,65.222
+Turning Area,0,2456,2456,64.5127
+Communications - Telefax,0,2452,2452,64.4077
+Cranes - Fixed,0,2420,2420,63.5671
+Quarantine - Sanitation,0,2352,2352,61.7809
+Railway,40,2285,2325,61.0717
+Communications - Radiotelephone,0,2229,2229,58.55
+Garbage Disposal,0,2172,2172,57.0528
+Lifts - 0-24 Tons,0,2150,2150,56.4749
+Cranes - Mobile,0,2141,2141,56.2385
+Facilities - Anchorage,0,2033,2033,53.4016
+Communications - Rail,0,1988,1988,52.2196
+Overhead Limits,0,1920,1920,50.4334
+Good Holding Ground,0,1882,1882,49.4353
+Services - Longshoremen,0,1857,1857,48.7786
+Quarantine - Pratique,0,1816,1816,47.7016
+Communications - Telephone,0,1769,1769,46.467
+Communications - Airport,0,1675,1675,43.9979
+US Representative,0,1560,1560,40.9771
+Supplies - Provisions,0,1544,1544,40.5569
+First Port of Entry,0,1538,1538,40.3993
+Supplies - Diesel Oil,0,1531,1531,40.2154
+Repairs,304,1039,1343,35.2771
+Communications - Radio,0,1223,1223,32.125
+Dirty Ballast Disposal,0,1205,1205,31.6522
+Pilotage - Available,0,1204,1204,31.626
+Entrance Restriction - Ice,0,1132,1132,29.7347
+Tugs - Assistance,0,1097,1097,28.8153
+Supplies - Fuel Oil,0,1096,1096,28.7891
+Entrance Restriction - Tide,0,1070,1070,28.1061
+Facilities - Wharves,0,1044,1044,27.4232
+Medical Facilities,0,988,988,25.9522
+Entrance Restriction - Heavy Swell,0,981,981,25.7683
+Pilotage - Compulsory,0,845,845,22.196
+Entrance Restriction - Other,0,764,764,20.0683
+Estimated Time of Arrival Message,0,725,725,19.0439
+Standard Nautical Chart,0,701,701,18.4134
+Supplies - Potable Water,0,650,650,17.0738
+UN/LOCODE,0,459,459,12.0567
+Shelter Afforded,35,220,255,6.6982
+Harbor Type,0,179,179,4.7019
+Harbor Size,0,127,127,3.336
+Region Name,0,92,92,2.4166
+Oil Terminal Depth (m),0,0,0,0.0
+Liquified Natural Gas Terminal Depth (m),0,0,0,0.0
+Tidal Range (m),0,0,0,0.0
+Digital Nautical Chart,0,0,0,0.0
+Channel Depth (m),0,0,0,0.0
+Offshore Maximum Vessel Draft (m),0,0,0,0.0
+Publication Link,0,0,0,0.0
+Sailing Direction or Publication,0,0,0,0.0
+World Water Body,0,0,0,0.0
+Main Port Name,0,0,0,0.0
+OID_,0,0,0,0.0
+World Port Index Number,0,0,0,0.0
+Country Code,0,0,0,0.0
+Anchorage Depth (m),0,0,0,0.0
+Cargo Pier Depth (m),0,0,0,0.0
+Entrance Width (m),0,0,0,0.0
+Maximum Vessel Draft (m),0,0,0,0.0
+Offshore Maximum Vessel Length (m),0,0,0,0.0
+Maximum Vessel Beam (m),0,0,0,0.0
+Maximum Vessel Length (m),0,0,0,0.0
+Offshore Maximum Vessel Beam (m),0,0,0,0.0
+NAVAREA,0,0,0,0.0
+Latitude,0,0,0,0.0
+Longitude,0,0,0,0.0

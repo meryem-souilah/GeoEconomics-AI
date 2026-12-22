@@ -1,0 +1,6 @@
+metric,value
+ports_with_source_key,12
+ports_within_case_polygon,9
+source_key_and_within_polygon,9
+source_key_outside_polygon,3
+within_polygon_other_source_key,0

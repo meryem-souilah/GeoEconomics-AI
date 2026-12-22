@@ -1,0 +1,2 @@
+dataset,year,total_rows,columns,years,exporting_countries,importing_countries,products,trade_partners,duplicate_keys,extra_rows,negative_trade_values,negative_quantities,invalid_product_codes,same_exporter_importer,unexpected_years,non_numeric_trade_values,non_numeric_quantities,missing_quantities,missing_quantities_pct
+BACI,2024,10580049,6,1,226,226,4637,29875,0,0,0,0,0,0,0,0,0,339564,3.2095

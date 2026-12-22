@@ -1,6 +1,6 @@
 # GeoEconomics AI — Geospatial Trade Dependency and Supply Chain Risk Analysis
 
-Mini-projet *Spatial Big Data* (Apache Spark 4.0.1, Apache Sedona, PySpark, GeoPandas, Docker) — **Meryem Souilah · [Nom du binôme]**.
+*Spatial Big Data* (Apache Spark 4.0.1, Apache Sedona, PySpark, GeoPandas, Docker) .
 
 Le projet mesure la dépendance commerciale d'une économie, produit par produit, puis :
 - identifie des fournisseurs alternatifs ;

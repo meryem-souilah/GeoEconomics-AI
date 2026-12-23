@@ -16,4 +16,4 @@ Un sous-dossier par phase. Chacun contient un fichier `*_checks.csv` qui recense
 | `crisis/` | 11 | Hypothèses, résultats par scénario et par produit, sensibilité |
 | `recommendations/` | 12 | Scores de risque, recommandations, `knowledge_base.json` |
 
-Le tableau de bord (`Dashboard/`) et le rapport (`Report/`) lisent ces fichiers.
+L'application web (`App/`, via `App/build/build_data.py`) et le rapport (`Report/`) lisent ces fichiers.

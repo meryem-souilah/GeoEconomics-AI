@@ -5,6 +5,6 @@
 - des règles de recommandation A1 à A7 ;
 - un assistant de questions-réponses déterministe, ancré dans les résultats, avec un contrôle anti-invention des nombres.
 
-L'assistant est réutilisé par le tableau de bord (`Dashboard/assistant.py`).
+L'assistant reste disponible dans le notebook. L'application web (`App/`) réutilise le score, les classes et les règles A1 à A7, mais pas l'assistant.
 
 Sorties : `Data_Preprocessing/reports/recommendations` (dont `knowledge_base.json`), `Data_Preprocessing/analysis/recommendations`.

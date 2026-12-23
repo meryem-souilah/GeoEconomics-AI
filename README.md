@@ -28,7 +28,7 @@ GeoEconomics-AI/
 ├── Performance_Analysis/     10 performance spatiale (index, partitionnement, broadcast, cache, plans, shuffle)
 ├── Crisis_Simulation/        11 simulation de crises (5 scénarios, hypothèses H1–H8, sensibilité)
 ├── Risk_Analysis/            12 score de risque, moteur de recommandation et assistant ancré
-├── Dashboard/                Plateforme Streamlit d'intelligence géoéconomique (7 modules, lit les rapports, ne recalcule rien)
+├── App/                      Atlas web GeoEconomics AI (Vue d'ensemble, Explorer, Simuler, Analyse spatiale, Méthodologie ; MapLibre)
 └── Report/                   Rapport technique (Markdown source + Word)
 ```
 
@@ -54,10 +54,10 @@ L'environnement est un conteneur Docker `geoeconomics-sedona` (Spark 4.0.1, Sedo
 docker exec geoeconomics-sedona bash -lc "cd /opt/workspace/Risk_Analysis && \
   jupyter nbconvert --to notebook --execute --inplace 12_ai_recommendation_engine.ipynb"
 
-# tableau de bord (port 8085)
-# tableau de bord (port 8085) : installation unique, voir Dashboard/README.md, puis :
-docker exec -d -w /opt/workspace/Dashboard geoeconomics-sedona \
-  /opt/dashboard-venv/bin/streamlit run app.py --server.port 8085 --server.address 0.0.0.0
+# atlas web (port 8085), voir App/README.md
+docker exec -w /opt/workspace/App/build geoeconomics-sedona python3 build_data.py          # après une ré-exécution des notebooks
+docker exec -w /opt/workspace/App/build geoeconomics-sedona python3 build_simulations.py   # grille de simulations (moteur du notebook 11)
+docker exec -d -w /opt/workspace/App geoeconomics-sedona python3 -m http.server 8085 --bind 0.0.0.0
 ```
 
 Exécuter les notebooks dans l'ordre (00 → 12), un seul noyau Spark à la fois : la mémoire est limitée et Spark tourne en `local[1]`.
